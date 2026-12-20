@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>16002</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>true</disabletopbar>
+<controls>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control>
+		<description>Back button</description>
+		<type>button</type>
+		<id>2</id>
+		<posX>85</posX>
+		<posY>10</posY>
+		<width>40</width>
+		<height>40</height>
+		<label>-</label>
+		<textureFocus>rewind_button_focus.png</textureFocus>
+		<textureNoFocus>rewind_button_nofocus.png</textureNoFocus>
+		<onright>3</onright>
+		<onleft>8</onleft>
+		<ondown>2</ondown>
+		<onup>2</onup>
+	</control>
+
+	<control>
+		<description>Forward button</description>
+		<type>button</type>
+		<id>3</id>
+		<posX>180</posX>
+		<posY>10</posY>
+		<label>-</label>
+		<width>40</width>
+		<height>40</height>
+		<textureFocus>forward_button_focus.png</textureFocus>
+		<textureNoFocus>forward_button_nofocus.png</textureNoFocus>
+		<onright>4</onright>
+		<onleft>2</onleft>
+		<ondown>3</ondown>
+		<onup>3</onup>
+	</control>
+
+	<control>
+		<description>Refresh button</description>
+		<type>button</type>
+		<id>4</id>
+		<posX>275</posX>
+		<posY>10</posY>
+		<width>40</width>
+		<height>40</height>
+		<label>-</label>
+		<textureFocus>refresh_button_focus.png</textureFocus>
+		<textureNoFocus>refresh_button_nofocus.png</textureNoFocus>
+		<onright>5</onright>
+		<onleft>3</onleft>
+		<ondown>4</ondown>
+		<onup>4</onup>
+	</control>
+
+	<control>
+		<description>Stop button</description>
+		<type>button</type>
+		<id>5</id>
+		<posX>369</posX>
+		<posY>10</posY>
+		<width>40</width>
+		<height>40</height>
+		<label>-</label>
+		<textureFocus>exit_button_focus.png</textureFocus>
+		<textureNoFocus>exit_button_nofocus.png</textureNoFocus>
+		<onright>6</onright>
+		<onleft>4</onleft>
+		<ondown>5</ondown>
+		<onup>5</onup>
+	</control>
+
+	<control>
+		<description>Home button</description>
+		<type>button</type>
+		<id>6</id>
+		<posX>464</posX>
+		<posY>10</posY>
+		<width>40</width>
+		<height>40</height>
+		<label>-</label>
+		<textureFocus>basichome_button_focus.png</textureFocus>
+		<textureNoFocus>basichome_button_nofocus.png</textureNoFocus>
+		<onright>7</onright>
+		<onleft>5</onleft>
+		<ondown>6</ondown>
+		<onup>6</onup>
+	</control>
+
+	<control>
+		<description>Favorites Button</description>
+		<type>button</type>
+		<id>7</id>
+		<posX>559</posX>
+		<posY>10</posY>
+		<width>40</width>
+		<height>40</height>
+		<label>-</label>
+		<textureFocus>fav_button_focus.png</textureFocus>
+		<textureNoFocus>fav_button_nofocus.png</textureNoFocus>
+		<onright>8</onright>
+		<onleft>6</onleft>
+		<ondown>7</ondown>
+		<onup>7</onup>
+	</control>
+
+	<control>
+		<description>URL button</description>
+		<type>button</type>
+		<id>8</id>
+		<posX>654</posX>
+		<posY>10</posY>
+		<label>-</label>
+		<textureFocus>url_button_focus.png</textureFocus>
+		<textureNoFocus>url_button_nofocus.png</textureNoFocus>
+		<onright>2</onright>
+		<onleft>7</onleft>
+		<width>40</width>
+		<height>40</height>
+		<ondown>8</ondown>
+		<onup>8</onup>
+	</control>
+
+	<control>
+		<description>Status label</description>
+		<type>label</type>
+		<id>9</id>
+		<posX>7</posX>
+		<posY>690</posY>
+		<label>#geckobrowser.status</label>
+	</control>
+
+	<control>
+		<description>Link id label</description>
+		<type>label</type>
+		<id>9</id>
+		<posX>900</posX>
+		<posY>690</posY>
+		<label>#geckobrowser.linkid</label>
+	</control>
+
+	<control Style="Title16">
+		<description>URL label</description>
+		<type>label</type>
+		<id>11</id>
+		<posX>749</posX>
+		<posY>16</posY>
+		<label>#geckobrowser.link.shorturl</label>
+	</control>
+
+</controls>
+</window>

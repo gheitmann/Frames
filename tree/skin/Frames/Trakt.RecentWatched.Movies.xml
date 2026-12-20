@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87284</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#Fanart.1:#Trakt.RecentWatchedMovies.Fanart.1</define>
+  <define>#Fanart.2:#Trakt.RecentWatchedMovies.Fanart.2</define>
+  <controls>    
+		
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+		
+	<import>Trakt.Common.Fanart.xml</import>
+	<import>common.fanart.overlay.xml</import>
+	<import>common.time.xml</import>		
+		    
+	<control Style="Header">
+		<description>trakt header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Trakt</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>trakt header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_trakt.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>facadeview.list+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current View</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>#Trakt.Translation.RecentWatchedMovies.Label | #Trakt.RecentWatched.CurrentUser</label>
+		<textcolor>ffb1b1b1</textcolor>
+		<animation effect="fade" time="150">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+   
+	<import>Trakt.Common.Facade.xml</import>
+    
+		<!-- Hidden Menu -->
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>-</label>
+					<onup>21</onup>
+					<onleft>2</onleft>
+					<onright>50</onright>
+					<ondown>99</ondown>
+				</control>
+
+			</control>
+      		</control>
+	</control>
+
+	<import>Trakt.Common.Properties.Movies.xml</import>
+
+	<control>
+		<description>Info Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>50</posX>
+		<posY>668</posY>
+		<width>22</width>
+		<height>22</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.contains(#SkinTranslation.Translations.info.button.Label,.Label)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Info label</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>80</posX>
+		<posY>668</posY>
+		<width>420</width>
+		<label>#SkinTranslation.Translations.info.button.Label</label>
+		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.contains(#SkinTranslation.Translations.info.button.Label,.Label)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    
+  </controls>
+</window>

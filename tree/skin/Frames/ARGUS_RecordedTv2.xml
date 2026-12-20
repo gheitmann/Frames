@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>603</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>television header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>604</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>television header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my tv.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>4201</id>
+		<posX>200</posX>
+		<posY>668</posY>
+		<width>180</width>
+		<height>30</height>
+		<texture>ARGUS_logo.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<id>24</id>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      				<control>
+        				<type>menubutton</type>
+        				<description>View-As button</description>
+        				<id>2</id>
+        				<onleft>2</onleft>
+        				<onright>50</onright>
+        				<onup>17</onup>
+        				<ondown>5</ondown>
+        				<label></label>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+      				</control>
+
+      				<control>
+        				<type>menubutton</type>
+        				<description>Channel button</description>
+        				<id>5</id>
+        				<onleft>5</onleft>
+        				<onright>50</onright>
+        				<onup>2</onup>
+        				<ondown>3</ondown>
+        				<label></label>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>97</valuePrefixText>
+      				</control>
+
+				<control>
+					<type>sortbutton</type>
+					<id>3</id>
+					<onleft>3</onleft>
+					<onright>50</onright>
+					<onup>5</onup>
+					<ondown>6</ondown>
+					<label>620</label>
+				</control>
+
+				<control>
+					<type>button</type>
+					<id>6</id>
+					<onleft>6</onleft>
+					<onright>50</onright>
+					<onup>3</onup>
+					<ondown>99</ondown>
+					<label>624</label>
+				</control>
+
+			</control>
+		</control>
+	</control>
+
+	<control>
+		<id>500</id>
+		<type>image</type>
+		<posX>223</posX>
+		<posY>80</posY>
+		<width>267</width>
+		<height>150</height>
+		<texture>#selectedthumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<label>#selecteditem</label>
+		<align>center</align>
+		<visible>facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Selected channel thumb</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>80</posY>
+		<width>153</width>
+		<height>150</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>#TV.RecordedTV.thumb</texture>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Selected channel</description>
+		<type>label</type>
+		<id>0</id>
+		<width>300</width>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>435</width>
+		<label>#TV.RecordedTV.Channel</label>
+		<align>left</align>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current program time</description>
+		<id>0</id>
+		<type>label</type>
+		<width>300</width>
+		<posX>60</posX>
+		<posY>275</posY>
+		<label>#TV.RecordedTV.Time</label>
+		<align>left</align>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Current program title</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>240</posY>
+		<width>440</width>
+		<label>#TV.RecordedTV.Title</label>
+		<align>left</align>
+		<visible>facadeview.list + Control.HasFocus(50)+string.equals(#TV.RecordedTV.PercentageWatched,)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Current program title</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>240</posY>
+		<width>440</width>
+		<label>#TV.RecordedTV.Title (#TV.RecordedTV.PercentageWatched%)</label>
+		<align>left</align>
+		<visible>facadeview.list + Control.HasFocus(50)+!string.equals(#TV.RecordedTV.PercentageWatched,)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+ 		<posX>50</posX>
+		<posY>300</posY>
+		<width>445</width>
+		<texture>seperator.png</texture>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>EPG description</description>
+		<type>textboxscrollup</type>
+		<id>15</id>
+		<posY>305</posY>
+		<width>440</width>
+		<height>330</height>
+		<label>#TV.RecordedTV.Description</label>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Disk Used</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>HDD #TV.RecordedTV.Diskinfo.PercentageUsed % (HD: #TV.RecordedTV.Diskinfo.FreeHoursHD - SD: #TV.RecordedTV.Diskinfo.FreeHoursSD)</label>
+		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>#TV.RecordedTV.Diskinfo.PercentageUsed</visible>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.facade.tv.xml</import>
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>15634330</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>streamradio header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>StreamRadio</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>streamradio header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my streamradio.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control Style="Title16">
+      		<description>stations label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>567</posX>
+      		<posY>104</posY>
+      		<align>left</align>
+      		<width>600</width>
+      		<label>666</label>
+		<visible>facadeview.list</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+        			<control>
+          				<description>View-As</description>
+          				<type>button</type>
+          				<id>2</id>
+          				<label>100</label>
+          				<onright>50</onright>
+          				<onup>17</onup>
+        			</control>
+
+        			<control>
+          				<description>Sort</description>
+          				<type>sortbutton</type>
+          				<id>3</id>
+          				<onright>50</onright>
+        			</control>
+
+        			<control>
+          				<description>Record</description>
+          				<type>checkbutton</type>
+          				<id>9</id>
+          				<label>601</label>
+          				<onright>50</onright>
+        			</control>
+    
+        			<control>
+	 				<description>my recordings</description>
+	 				<type>button</type>
+	 				<id>11</id>
+	 				<label>914</label>
+	 				<onright>50</onright>
+        			</control>
+
+				<control>
+					<description>MPEIUPDATE:98e3e22c_1c11_420a_9716_25fdf5212128</description>
+					<type>button</type>
+					<id>99999</id>
+					<label>#MPEI.Translation.UpdateAvailable.Label</label>
+					<ondown>99</ondown>
+					<visible>string.equals(#mpei.98e3e22c_1c11_420a_9716_25fdf5212128.haveupdate,true)</visible>
+				</control>
+    			</control>
+		</control>
+	</control>
+
+    	<control>
+      		<id>500</id>
+      		<type>image</type>
+      		<posX>175</posX>
+      		<posY>100</posY>
+      		<width>200</width>
+      		<height>200</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+      		<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      		<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title14">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<width>435</width>
+      		<label>#selecteditem</label>
+      		<align>left</align>
+      		<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>290</posX>
+      		<posY>125</posY>
+      		<width>700</width>
+      		<label>#selecteditem</label>
+      		<align>center</align>
+      		<visible>facadeview.smallicons | facadeview.largeicons</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:98e3e22c_1c11_420a_9716_25fdf5212128</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.98e3e22c_1c11_420a_9716_25fdf5212128.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <import>common.overlay.xml</import>		
+    <import>common.facade.music.xml</import>
+
+  </controls>
+</window>

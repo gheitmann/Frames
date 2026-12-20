@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>3009</id>
+<defaultcontrol>35</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+    <include condition="#skin.guide.rows">TVMiniGuide_10rows.xml</include>
+    <include condition="#(not(#skin.guide.rows))">TVMiniGuide_8rows.xml</include>
+
+</controls>
+</window>

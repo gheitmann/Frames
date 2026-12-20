@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+		<!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the main view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(101)</visible>". 
+		-->
+
+       <control>
+            	<id>0</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+		<visible>Control.IsVisible(101)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control Style="Title16">
+      		<description>subheader label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>#SubCentral.Header.Label</label>
+      		<visible>Control.IsVisible(101)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>		
+
+	<control>
+		<type>textbox</type>
+		<id>912</id>
+		<posX>470</posX>
+		<posY>155</posY>
+		<width>730</width>
+		<height>420</height>
+		<label>#SubCentral.About</label>
+		<onup>912</onup>
+		<ondown>912</ondown>
+		<onleft>202</onleft>
+		<onright>50</onright>
+    		<spinPosX>470</spinPosX>
+    		<spinPosY>585</spinPosY>
+		<visible>Control.IsVisible(101)</visible>
+		<animation effect="fade" time="250">visiblechange</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Dummy Button</description>
+		<type>button</type>
+		<id>500</id>
+		<label>-</label>
+		<onup>500</onup>
+		<ondown>500</ondown>
+		<onleft>202</onleft>
+		<onright>50</onright>
+		<textureFocus>-</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<visible>no</visible>
+	</control>
+		
+	</controls>
+</window>

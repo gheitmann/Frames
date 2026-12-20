@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3002</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    	<control>
+      		<description>rec logo</description>
+      		<type>image</type>
+      		<id>4</id>
+      		<posX>1210</posX>
+      		<posY>655</posY>
+      		<width>54</width>
+      		<height>25</height>
+      		<texture>common_record_button.png</texture>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+    	</control>
+
+	<control>
+		<description>Rec Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1235</posX>
+		<posY>655</posY>
+		<align>left</align>
+		<label>rec</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+	</control>
+
+  </controls>
+</window>

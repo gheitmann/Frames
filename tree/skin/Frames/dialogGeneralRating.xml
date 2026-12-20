@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>28380</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+
+  <controls>
+    <import>common.dialog.xml</import>
+    <control>
+			<description>1 Star</description>
+			<type>checkbutton</type>
+			<id>100</id>
+			<posX>460</posX>
+			<posY>375</posY>
+			<width>25</width>
+			<height>20</height>
+			<onup>101</onup>
+			<textureFocus>UserRatingStarOn.png</textureFocus>
+			<textureNoFocus>UserRatingStarOn.png</textureNoFocus>
+			<AltTextureFocus>UserRatingStarOff.png</AltTextureFocus>
+			<AltTextureNoFocus>UserRatingStarOff.png</AltTextureNoFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+			<description>2 Star</description>
+			<type>checkbutton</type>
+			<id>101</id>
+			<posX>490</posX>
+			<posY>375</posY>
+			<width>25</width>
+			<height>20</height>
+			<onup>102</onup>
+			<textureFocus>UserRatingStarOn.png</textureFocus>
+			<textureNoFocus>UserRatingStarOn.png</textureNoFocus>
+			<AltTextureFocus>UserRatingStarOff.png</AltTextureFocus>
+			<AltTextureNoFocus>UserRatingStarOff.png</AltTextureNoFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+			<description>3 Star</description>
+			<type>checkbutton</type>
+			<id>102</id>
+			<posX>520</posX>
+			<posY>375</posY>
+			<width>25</width>
+			<height>20</height>
+			<onup>103</onup>
+			<textureFocus>UserRatingStarOn.png</textureFocus>
+			<textureNoFocus>UserRatingStarOn.png</textureNoFocus>
+			<AltTextureFocus>UserRatingStarOff.png</AltTextureFocus>
+			<AltTextureNoFocus>UserRatingStarOff.png</AltTextureNoFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+			<description>4 Star</description>
+			<type>checkbutton</type>
+			<id>103</id>
+			<posX>550</posX>
+			<posY>375</posY>
+			<width>25</width>
+			<height>20</height>
+			<onup>104</onup>
+			<textureFocus>UserRatingStarOn.png</textureFocus>
+			<textureNoFocus>UserRatingStarOn.png</textureNoFocus>
+			<AltTextureFocus>UserRatingStarOff.png</AltTextureFocus>
+			<AltTextureNoFocus>UserRatingStarOff.png</AltTextureNoFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	
+    <control>
+			<description>5 Star</description>
+			<type>checkbutton</type>
+			<id>104</id>
+			<posX>580</posX>
+			<posY>375</posY>
+			<width>25</width>
+			<height>20</height>		
+			<textureFocus>UserRatingStarOn.png</textureFocus>
+			<textureNoFocus>UserRatingStarOn.png</textureNoFocus>
+			<AltTextureFocus>UserRatingStarOff.png</AltTextureFocus>
+			<AltTextureNoFocus>UserRatingStarOff.png</AltTextureNoFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+	
+	<control>
+		<description>dialog text</description>
+		<type>label</type>
+		<id>7</id>
+		<posX>620</posX>
+		<posY>375</posY>
+		<align>left</align>
+		<width>250</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+		
+  </controls>
+</window>

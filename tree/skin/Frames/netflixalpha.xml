@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>18764</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+  <controls>
+
+
+	
+		<!--            :: BACKGROUNDS :: MOVIE BACKDROP :: OVERLAYS ::            -->
+
+		<control>
+		  <description>Default Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>Background_moving.png</texture>
+			<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+		</control>
+
+		<control>
+			<description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>#MovingPictures.Backdrop</texture>
+			<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+			<animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+			<!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above 
+			   defines for conditional visibility if you dont want to use fan-art only specific views. -->
+		</control>
+
+		<import>common.fanart.overlay.xml</import>
+
+		<!-- VIEWS -->
+		<import>common.time.xml</import>
+		<import>netflixalpha.facade.xml</import>
+		<import>netflixalpha.listview.xml</import>
+		<import>netflixalpha.details.xml</import>
+		<import>common.overlay.xml</import>
+
+		<!-- Top Bar Controls -->
+
+	<control Style="Header">
+		<description>netflix header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+      		<label>NetFlixAlpha</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>netflix header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_netflix.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control Style="Title16">
+			<description>Current Category</description>
+			<type>label</type>
+			<id>16</id>
+			<posX>572</posX>
+			<posY>104</posY>
+			<width>620</width>
+			<label>#MovingPictures.CurrentNode.name</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>control.isvisible(50)+facadeview.list</visible>
+		</control>
+
+
+	<control>
+		<description>MPEIUPDATE:a8a75d2f-f3df-4554-8df7-a8362a1d5323</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.a8a75d2f-f3df-4554-8df7-a8362a1d5323.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	</controls>
+</window>

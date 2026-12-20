@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+    	<control>
+      		<type>image</type>
+      		<id>0</id>
+      		<width>1280</width>
+      		<height>720</height>
+      		<texture>black.png</texture>
+      		<colordiffuse>60ffffff</colordiffuse>
+    	</control>
+
+	<control>
+		<description>background image</description>
+		<type>image</type>
+		<id>0</id>
+		<texture>miniguide10_background.png</texture>
+		<width>900</width>
+		<height>557</height>
+		<posX>190</posX>
+		<posY>70</posY>
+	</control>
+
+	<control Style="Title14">
+		<description>time label</description>
+		<id>0</id>
+		<type>label</type>
+		<posX>1013</posX>
+		<posY>78</posY>
+		<align>right</align>
+		<label>#time</label>
+	</control>
+
+	<control>
+		<description>list to show channels without channel state logos</description>
+		<type>listcontrol</type>
+		<id>35</id>
+		<posX>192</posX>
+		<posY>110</posY>
+		<width>896</width>
+		<height>520</height>
+		<spinPosY>600</spinPosY>
+		<spinPosX>955</spinPosX>
+		<textXOff>8</textXOff>
+		<textYOff>23</textYOff>
+		<textXOff2>885</textXOff2>
+		<textYOff2>23</textYOff2>
+		<textXOff3>58</textXOff3>
+		<textYOff3>1</textYOff3>
+		<IconXOff>8</IconXOff>
+		<IconYOff>3</IconYOff>
+		<PinIconXOff>4</PinIconXOff>
+		<PinIconYOff>4</PinIconYOff>
+		<itemWidth>40</itemWidth>
+		<itemHeight>40</itemHeight>
+		<spaceBetweenItems>2</spaceBetweenItems>
+		<textureHeight>46</textureHeight>
+		<keepaspectratio>yes</keepaspectratio>
+		<font>font10</font>
+		<font2>font10</font2>
+		<font3>font13</font3>
+		<onleft>36</onleft>
+		<onright>34</onright>
+		<textcolor>ffb1b1b1</textcolor>
+		<textcolor2>ffb1b1b1</textcolor2>
+		<textcolor3>FFFFFFFF</textcolor3>
+	</control>
+
+	<control>
+		<description>list to show channels with channel state logos</description>
+		<type>listcontrol</type>
+		<id>37</id>
+		<posX>192</posX>
+		<posY>110</posY>
+		<width>896</width>
+		<height>520</height>
+		<spinPosY>600</spinPosY>
+		<spinPosX>955</spinPosX>
+		<textXOff>8</textXOff>
+		<textYOff>23</textYOff>
+		<textXOff2>828</textXOff2>
+		<textYOff2>23</textYOff2>
+		<textXOff3>58</textXOff3>
+		<textYOff3>1</textYOff3>
+		<IconXOff>8</IconXOff>
+		<IconYOff>3</IconYOff>
+		<PinIconXOff>842</PinIconXOff>
+		<PinIconYOff>5</PinIconYOff>
+		<PinIconWidth>40</PinIconWidth>
+		<PinIconHeight>40</PinIconHeight>
+		<itemWidth>40</itemWidth>
+		<itemHeight>40</itemHeight>
+		<spaceBetweenItems>2</spaceBetweenItems>
+		<textureHeight>46</textureHeight>
+		<keepaspectratio>yes</keepaspectratio>
+		<font>font10</font>
+		<font2>font10</font2>
+		<font3>font13</font3>
+		<onleft>36</onleft>
+		<onright>34</onright>
+		<textcolor>ffb1b1b1</textcolor>
+		<textcolor2>ffb1b1b1</textcolor2>
+		<textcolor3>FFFFFFFF</textcolor3>
+	</control>
+
+	<control>
+		<description>groups spin control</description>
+		<type>spincontrol</type>
+		<id>36</id>
+		<posX>250</posX>
+		<posY>600</posY>
+		<showrange>no</showrange>
+		<orientation>horizontal</orientation>
+		<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>
+		<ondown>35</ondown>
+		<onup>36</onup>
+		<onright>34</onright>
+		<onleft>36</onleft>
+		<align>center</align>
+		<font>font10</font>
+	</control>
+
+	<control Style="Title16">
+		<description>GFX-Heading "menu" text label</description>
+		<type>label</type>
+		<id>5</id>
+		<posX>250</posX>
+		<posY>74</posY>
+		<label>10105</label>
+	</control>
+
+</controls>
+</window>

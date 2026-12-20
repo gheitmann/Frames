@@ -1,0 +1,486 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- English (US) -->
+<!-- Last Updated: 7 November 2012 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+
+<strings>
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="album.information">Albuminformation</string>
+
+	<!-- B -->
+
+	<!-- C -->
+
+	<!-- D -->
+
+	<!-- E -->
+
+	<!-- F -->
+	<string Field="format">Format:</string>
+	
+	<!-- G -->
+	<string Field="global.search.musicsearch">Music search</string>
+	<string Field="global.search.lastplayed">Last played</string>
+	<string Field="global.search.filename">Filename</string>
+	<string Field="global.search.playcount">Playcount</string>
+	<string Field="global.search.Searchphrase">Searchphrase</string>
+	<string Field="global.search.Searchhistory">Search history</string>
+	<string Field="global.search.Searchfields">Search fields</string>
+	<string Field="global.search.Casesensitive">Case sensitive</string>
+	<string Field="global.search.Searchtype">Searchtype</string>
+	<string Field="skinsettings.infotags">Display Info tags</string>
+	<string Field="skinsettings.osd">Expanded OSD</string>
+	<string Field="skinsettings.fanart">Disable all Fanart</string>
+	<string Field="skinsettings.rows">Guides: 10 rows</string>
+	<string Field="skinsettings.albumview">Albumview: 8 rows</string>
+	<string Field="skinsettings.largethumb">Large albumcovers</string>
+	<string Field="skinsettings.infoframe">Display no listinfo</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string Field="info.music">Press F3/Yellow button for more Artist/Album info or F9/Info button for options</string>
+	<string Field="info.fullscreen">Press red or OK/Enter button for fullscreen</string>
+	<string Field="info.video">Press F3/Yellow button for IMDb info or F9/Info button for options</string>
+	<string Field="info.actor">Press F3/Yellow button for Actor IMDb info</string>
+	<string Field="info.button">Press F9/Info button for options</string>
+	<string Field="info.pics">Press F3/Yellow button for picture info or F9/Info button for options</string>
+	<string Field="info.playlist">Select arrows to change track level or select cross to remove a track</string>
+	<string Field="info.menu.tvguide">Displays Electronic Program Guide (EPG) data for viewing program names, air times, descriptions, genres, etc. and for scheduling recordings or setting reminders.
+Tip: Press 'Guide' button on remote control for direct access to TV Guide</string>
+	<string Field="info.menu.recordings">Browse, watch and manage all your recordings</string>
+	<string Field="info.menu.recordnow">Start/Stop recording of actual program</string>
+	<string Field="info.menu.activerecordings">View all the programs currently recording on either a single or multiple TV card(s)</string>
+	<string Field="info.menu.tvonoff">Switch TV on or off.
+Goto Settings-->TV to enable autostart of TV when entering TV</string>
+	<string Field="info.menu.channel">Displays the Mini Guide, to view channels by channel groups</string>
+	<string Field="info.menu.activestreams">Displays a list of all currently tuned TV-Channels. It allows you to use the existing timeshift buffer of these channels.</string>
+	<string Field="info.menu.scheduled">Browse and manage all programs you have scheduled for recording</string>
+	<string Field="info.menu.search">Searches all programs listed in your Guide</string>
+	<string Field="info.menu.teletext">Shows Teletext of the current channel</string>
+	<string Field="info.menu.tvseries">Will open the TV Series plugin. Browse, manage and play your TV episodes from inside MP in a nice graphical layout.</string>
+	<string Field="info.menu.layout">Change the layout to a List, Icons, Album, Filmstrip, or Coverflow layout.
+Not all layouts are available in all windows. However, in most windows, the List, Icons, and Filmstrip layouts are available.</string>
+	<string Field="info.menu.sort">Select the arrow button to toggle between ascending and descending sort order. Press the Sort by: button to select sort options in a context menu.</string>
+	<string Field="info.menu.view">Switch view between Shares View or Database Views.
+Shares View - for browsing your folders/files like in Windows Explorer or Database Views - for viewing data you have scanned into a database.</string>
+	<string Field="info.menu.cleanup">Delete all the recordings on your hard drive</string>
+	<string Field="info.menu.schedulenew">Add new programs to scheduled recordings</string>
+	<string Field="info.menu.scheduleseries">Displays scheduled programs to record more than once, such as Every week at the same time</string>
+	<string Field="info.menu.schedulecleanup">Delete all scheduled recordings</string>
+	<string Field="info.menu.schedulesearch">Open a search window to search by Title, Keyword or Genre</string>
+	<string Field="info.menu.advanced">Display a dialog to select which channel to record and when to record it</string>
+	<string Field="info.menu.startswith">Search programs starting with a specific letter of the alphabet</string>
+	<string Field="info.menu.searchtitle">Search for programs containing text in the Title using the on screen virtual keyboard.</string>
+	<string Field="info.menu.searchdescription">Search for programs containing text in the Description using the on screen virtual keyboard.</string>
+	<string Field="info.menu.record">Record (or don't) the highlighted program or episode</string>
+	<string Field="info.menu.keep">Choose how long to retain the recorded file</string>
+	<string Field="info.menu.quality">Specify the bit rate for the recording</string>
+	<string Field="info.menu.episodes">Manage episodes to record</string>
+	<string Field="info.menu.pre">Since broadcast times may not match the clock, add extra time to the begin of the recording</string>
+	<string Field="info.menu.post">Since broadcast times may not match the clock, add extra time to the end of the recording</string>
+	<string Field="info.menu.playcd">Play the music CD disk inserted in the CD drive</string>
+	<string Field="info.menu.nowplaying">Display the Now Playing window.
+The Now Playing Music window is a special window designed to display music information, albumart and fanart while music is playing.</string>
+	<string Field="info.menu.currentplaylist">Display and manage the current playlist.
+Add items to the playlist by pressing play button, OK button or Info/F9 button.</string>
+	<string Field="info.menu.playlists">Load existing, or externally created playlists in several formats: .m3u, .pls and .b4s.</string>
+	<string Field="info.menu.radio">Opens the Radio plugin.
+Play live radio, browse and change radio channels or channel groups or browse the radioguide</string>
+	<string Field="info.menu.lyrics">Displays the lyric of the currently played song.
+The plugin can show LRC's and plain lyrics. It uses music tags and online access in its search. You can even create your very own LRC file from a plain lyric with the built-in LRC editor.</string>
+	<string Field="info.menu.musicsearch">Search through your complete music library (including lyrics if available) and provides functionality to control what you want to do with the search results.</string>
+	<string Field="info.menu.lastfm">Opens the Last.fm plugin.
+Listen to recommendations based on your play history, tune into similarly tagged music, or listen to favorite tracks of your Last.fm friends and neighbours.</string>
+	<string Field="info.menu.shuffle">Shuffle the order of items in the playlist</string>
+	<string Field="info.menu.repeat">Repeat or loop the playlist</string>
+	<string Field="info.menu.save">Save the current playlist</string>
+	<string Field="info.menu.clear">Clear the playlist</string>
+	<string Field="info.menu.scrobble">Turn scrobbling on or off</string>
+	<string Field="info.menu.scrobblemode">Choose the type of scrobbling.
+When play music, the current playlist will be automatically filled with the type of tracks choosen in scrobblemode</string>
+	<string Field="info.menu.scrobbleuser">Last.fm account used for scrobbling</string>
+	<string Field="info.menu.previous">Changes channel to the radio station/stream one above the current station in the list as sorted by name.</string>
+	<string Field="info.menu.next">Changes channel to the radio station/stream one below the current station in the list as sorted by name.</string>
+	<string Field="info.menu.radioguide">Access the Radio Guide to display any EPG data configured for Radio</string>
+	<string Field="info.menu.playdvd">Play the DVD disk inserted in the DVD drive</string>
+	<string Field="info.menu.currentvideoplaylist">Display and manage the current playlist.
+Add items to the playlist via the context menu by pressing Info/F9 button.</string>
+	<string Field="info.menu.videoplaylists">Load an existing created playlist</string>
+	<string Field="info.menu.videonew">Scan for new videos</string>
+	<string Field="info.menu.trailers">Watch the trailer of the selected movie from the IMDb Movie Trailers site</string>
+	<string Field="info.menu.subtitles">Download and manage subtitles for the movie selected with the SubCentral plugin</string>
+	<string Field="info.menu.slideshow">Show the pictures in the folder currently open as slide show</string>
+	<string Field="info.menu.recursive">Show the pictures in the folder currently open as well the pictures in subfolders as slide show</string>
+	<string Field="info.menu.general">The General section contains settings that affect MediaPortal as a whole like volume settings, dynamic refresh rate and start/resume</string>
+	<string Field="info.menu.gui">The GUI section allows you to configure settings that affect the Graphic User Interface (GUI) like skin selection, language settings, thumbnails, screensaver, on-screen display and skip steps</string>
+	<string Field="info.menu.bluray">Change/select the most common settings for using Blu-Ray like codecs, region, enable subtitles and subtitle/audio language</string>
+	<string Field="info.menu.weather">Here you can configure the settings for using the Weather feature in MediaPortal like city and refresh interval</string>
+	<string Field="info.menu.pin">Enable PIN protection to protect the settings against unwanted changes</string>
+	<string Field="info.menu.screen">Change scroll speed and calibrate your screen or user interface</string>
+	<string Field="info.menu.tv">Change/select the most common settings for using TV like codecs, aspect ratio, enable tv guide coloring or automatically turn on TV</string>
+	<string Field="info.menu.pictures">Change/select the most common settings for using Pictures like slideshow speed and effects</string>
+	<string Field="info.menu.video">Change/select the most common settings for using Videos like codecs, aspect ratio, enable subtitles and subtitle language</string>
+	<string Field="info.menu.dvd">Change/select the most common settings for using DVD like codecs, aspect ratio, enable subtitles and subtitle/audio language</string>
+	<string Field="info.menu.music">Change/select the most common settings for using Music like shuffle playlist on load, enable ID3 tags, updating music database or delete album info</string>
+	<string Field="info.menu.stream">Display a menu of options which are based on your settings on the Last.fm website to start/select a stream</string>
+	<string Field="info.menu.artist">Choose similar tracks (can be disabled in Audioscrobbler Configuration)</string>
+	<string Field="info.menu.tag">Select songs based on your Tags on the Last.fm site</string>
+	<string Field="info.menu.friend">Select songs based on your friends on Last.fm site</string>
+	<string Field="info.menu.submit">Add songs played to your profile</string>
+	<string Field="info.menu.skin">Choose between installed skins and change the look to your liking. A preview of the selected skin is shown in the window to the right. The selected skin will immediately be loaded.</string>
+	<string Field="info.menu.theme">Choose between installed skin themes for the selected skin. The selected skin theme will immediately be loaded.</string>
+	<string Field="info.menu.language">Select what language to use in the GUI. MediaPortal currently supports more than 20 languages.
+(Default: English)</string>
+	<string Field="info.menu.prefix">Adds "My" to the start of most strings on the Homepage.
+(Default: disabled)</string>
+	<string Field="info.menu.rows">Select this option to show a 10 rows TV, Radio and TVMiniGuide instead of the default 8 rows guides</string>
+	<string Field="info.menu.infotags">This option will enable a short description of the highlighted button in the left menu</string>
+	<string Field="info.menu.expanded">This option will enable an expanded OSD (Description) when the info button is used in fullscreen TV or Video without extra click</string>
+	<string Field="info.menu.nofanart">This option will disable all Fanart used in the skin like eg. in MyMusic, MyVideos or Moving Pictures</string>
+	<string Field="info.menu.albumview">This option will enable a 8 rows albumview instead of the default 4 rows</string>
+	<string Field="info.menu.largethumb">This option will enable large albumcovers without mirror effect in the infoframe</string>
+	<string Field="info.menu.infoframe">This option will disable the list information on the left and expands the facade to fullscreen (Listview only)</string>
+	<string Field="info.menu.calibration">Adjust the window size and positions for MediaPortal display on your monitor or TV.</string>
+	<string Field="info.menu.screencalibration">Screen Calibration allows you to compensate for Overscan on some TVs.</string>
+	<string Field="info.menu.scroll">Select how fast text scrolls vertically and horizontally on your screen as well as your maximum frames per second (FPS)</string>
+	<string Field="info.menu.guiskin">Choose between installed skins and change the look to your liking, used language and other skin options.</string>
+	<string Field="info.menu.guigeneral">Choose general GUI settings like sound effects, file cache, or remember last focused items.</string>
+	<string Field="info.menu.screensaver">Select options to save your screen or reduce power consumption when MediaPortal is idle.</string>
+	<string Field="info.menu.thumbnails">Select the settings you can use to improve and manage your thumbnail images (thumbs) in MediaPortal.</string>
+	<string Field="info.menu.filemenu">Enable the File menu to move delete or rename files and folders from within MediaPortal.</string>
+	<string Field="info.menu.osd">Choose OSD settings like display timeout or zap delay.</string>
+	<string Field="info.menu.skipsteps">Determine the amount of time you can skip forward and backward when watching a video, movie, recorded TV program or timeshifted TV program.</string>
+	<string Field="info.menu.filepin">Protect the file menu with a pin code.</string>
+	<string Field="info.menu.settings.playlist">Set the playlist folder and enable loop/repeat mode.</string>
+	<string Field="info.menu.settings.behaviour">Set Play all behaviour for videos inside folder (play order).</string>
+	<string Field="info.menu.settings.folders">Select the folders from your system as Video Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.database">The Video Database settings allow you almost complete control over your Video Database.
+You can control what data is downloaded for your movies from IMDB and what images display, including whether you wish to download and use fanart or not.  You can even edit your Video database.</string>
+	<string Field="info.menu.settings.extensions">Here you can specify, by file extension, what files you want MediaPortal to show in the folders.</string>
+	<string Field="info.menu.settings.video">Select the video codecs, renderer and language you wish to use for Video.</string>
+	<string Field="info.menu.settings.audio">Select the audio codecs, renderer and language you wish to use for Audio.</string>
+	<string Field="info.menu.settings.nowplaying">The Now Playing window is a special window for an eye candy, fullscreen display while music is playing. With this option you can customize several features.</string>
+	<string Field="info.menu.settings.audiofolders">Select the folders from your system as Music Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.audiodatabase">The Music Database is the key to using the Music features in MediaPortal. Here's how you scan your music and add to to the MediaPortal Music Database.</string>
+	<string Field="info.menu.settings.albumbutton">Select an Album to delete.</string>
+	<string Field="info.menu.settings.albuminfo">Select an album to delete all album info.</string>
+	<string Field="info.menu.settings.other">Select the general settings for video playback like ComSkip and audio/video delay.</string>
+	<string Field="info.menu.settings.slideshow">These settings allow you to customize the display when Using or Viewing Pictures in MediaPortal like several options for slideshow effects and transitions, as well as rotation settings.</string>
+	<string Field="info.menu.settings.picturefolders">Select the folders from your system as Picture Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.picturedatabase">The Picture Database not only improves performance but also records information to enable sorting by date.</string>
+	<string Field="info.menu.settings.subtitles">Check this if you want to show subtitles.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.cc">Check this if you want to show closed captions.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.dxva">Check this to turn DXVA (DirectX Video Acceleration) off 
+DXVA enables hardware acceleration which can offload video processing to your GPU (Graphics Processing Unit) or video card if it supports hardware acceleration.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.region">Select the region you live in (or the region of your Blu-ray discs). The colors in the world map should give you an idea what setting you should choose here.</string>
+	<string Field="info.menu.settings.audiotype">Select the preferred Audio Type here. If the selected Audio Type isn't available on your disc, the first Audio Stream on the disc will be used.
+Note: Audio Type selection only works in Title Mode.</string>
+	<string Field="info.menu.settings.age">Set the Parental control age limit. for playing Blu-Ray disks (99 is no limit).</string>
+
+	<!-- L -->
+	<string Field="lyrics">Lyrics</string>
+	<string Field="lrc.lyrics">LRC Lyric</string>
+	
+	<!-- M -->
+	<string Field="mylyrics">My Lyrics</string>
+	<string Field="music.songs">Songs:</string>
+	
+	<!-- N -->
+
+	<!-- O -->
+
+	<!-- P -->
+	
+	<!-- R -->
+	<string Field="rockstar.popular">Popular Songs</string>
+
+	<!-- S -->
+
+	<string Field="settings.general.mp.log">Sets the detail level of the log files that are stored in the log folder underneath the MediaPortal application folder.
+(Default: Debug for Alpha/Beta release - Information for final release)</string>
+	<string Field="settings.general.mp.process">Sets the priority of MediaPortal, higher gives MediaPortal more system resources, too high can make the system unstable or crash when MediaPortal crashes.
+(Default: Normal)</string>
+	<string Field="settings.general.mp.watchdog">Watchdog is the MediaPortal Debug tool. It can monitor MediaPortal and automatically gather the log files, zip them to your desktop and restart MediaPortal for you, if you choose.
+Note: You can also run Watchdog by using the MediaPortal Debug-Mode Shortcut which you will find on your Windows Programs menu under Team-MediaPortal > MediaPortal.</string>
+	<string Field="settings.general.mp.restart">Automatically restart MediaPortal after a crash with a delay in seconds</string>
+	<string Field="settings.general.refresh.enable">Switches Dynamic Refresh Rate ON or OFF</string>
+	<string Field="settings.general.refresh.notify">You can specify if you wish to be notified of change of refresh rate</string>
+	<string Field="settings.general.refresh.reset">If the refreshrate changing methode provokes a device reset, enable this option.</string>
+	<string Field="settings.general.refresh.force">Disable detection of current refreshrate and force change to specified rate</string>
+	<string Field="settings.general.refresh.presets">Add, remove and edit Dynamic Refresh Rate presets.
+Note! It is important that your display device (eg. TV) is able to utilize these different refresh rates. eg. 24Hz is often called 24p mode.</string>
+	<string Field="settings.general.refresh.default">When playback of a media file is stopped, the refresh rate will go back to original refresh rate before changing.
+Options are "CINEMA", "PAL", "HDTV", "NTSC" and "TV"</string>
+	<string Field="settings.general.startup.fullscreen">With this option you can configure MediaPortal to start in full-screen mode. If unselected MediaPortal will start in a window.
+(Default: enabled)</string>
+	<string Field="settings.general.startup.splash">With this option set, when in fullscreen mode, the splash screen on startup of MediaPortal will also cover the full screen instead of a small box in the middle of the desktop.
+Note: This setting only takes effect when MediaPortal starts in fullscreen mode.
+(Default: enabled)</string>
+	<string Field="settings.general.startup.ontop">Note that not only does this keep MediaPortal on top of other windows, it also prevents other windows from getting (keyboard) focus. With this setting on, you cannot control any other application until you've closed MediaPortal.
+(Default: disabled)</string>
+	<string Field="settings.general.startup.taskbar">This will make sure you will not see the Windows taskbar when using MediaPortal in fullscreen mode.
+(Default: disabled)</string>
+	<string Field="settings.general.startup.startup">Automatically start MediaPortal when Windows starts.
+(Default: disabled)</string>
+	<string Field="settings.general.startup.traystartup">When starting MediaPortal, instead of showing the application, this hides it in the system tray. Useful if you have scheduled recordings with the classic inbuilt TV-Engine that requires MediaPortal to be running, or when you want to be able to quickly start MediaPortal.
+(Default: disabled)</string>
+	<string Field="settings.general.startup.trayexit">When clicking the 'X' icon, MediaPortal will not close but will be minimized to the system tray. MediaPortal can be closed by choosing Exit from the File menu or Exit from the tray icon context menu. Enable this if you use the classic inbuilt TV-Engine.
+(Default: disabled)</string>
+	<string Field="settings.general.startup.focusloss">This option allows MediaPortal to minimize to the Notification Area when focus is lost (for example when pressing Alt + Tab). Right click on the icon and select Restore to return to MediaPortal.
+(Default: disabled)</string>
+	<string Field="settings.general.resume.turnoff">Turns off the monitor when MediaPortal is idle for more than 1 minute. Is only effective when a supported monitor/TV can handle the signals via the cable connection. This is an ideal setting if you are energy wise.
+(Default: disabled)</string>
+	<string Field="settings.general.resume.turnon">Some videocards and or monitors/televisions will not initiate when the PC wakes from resume. So the computer will resume but the screen stays on standby. Enable this if your TV or monitor will not wake up from standby.
+(Default: enabled)</string>
+	<string Field="settings.general.resume.stopplayback">Users may experience playback issues if a TV or receiver is connected by HDMI. The audio renderer is lost if the receiver is turned off, or the computer is put to sleep while playing music. You should enable this option if you want MediaPortal to stop playback when the audio renderer is disconnected.
+(Default: enabled)</string>
+	<string Field="settings.general.resume.module">MediaPortal will automatically show the last module, or screen, that was in use prior to the computer going into standby mode or exited.
+(Default: disabled)</string>
+	<string Field="settings.general.resume.start">If Use screenselector to choose on which screen MP should start is enabled, this allows you to select the screen you want MediaPortal to start on from the dropdown box.</string>
+	<string Field="settings.general.resume.screen">When enabled, the screen chosen in the drop down box below will be the screen that MediaPortal will start on by default. Enable this if you use multiple outputs on your video card and would like MediaPortal to start on the secondary screen. You must also specify which screen you want to use.
+(Default: disabled)</string>
+	<string Field="settings.general.resume.delay">Delay Startup - select a value to delay startup of MediaPortal then select if you wish the setting to apply to:
+MediaPortal startup
+MediaPortal resume</string>
+	<string Field="settings.general.volume.remark">Due to different OS behaviours, not all options will be available</string>
+	<string Field="settings.general.volume.master">Windows provides independent volume control for several different sources (often these include Wave, MIDI, CD Audio) and a Master Volume control. When changing the volume on system level, for example through the volume control on a multi-media keyboard or though the speaker icon in the system tray, you typically change the Master Volume. When changing the volume inside an application, for example an audio player or a game, you typically change the Wave volume. MediaPortal allows you to choose which of these to control.</string>
+	<string Field="settings.general.volume.xp">Windows XP SP2 and later provide a default volume taper to allow applications to use the same volume taper as the operating system.</string>
+	<string Field="settings.general.volume.classic">Based on MediaPortal's original method of changing volume. This volume taper consists of 10 linear steps.</string>
+	<string Field="settings.general.volume.log">In human perception, a certain increase in volume at a low level seems like a bigger increase than the same increase at a higher volume level. With this option chosen, MediaPortal will provide smaller changes at lower volumes and larger changes at higher levels, causing the perceived volume increase to be the same.</string>
+	<string Field="settings.general.volume.win7">Automatically selected when you are using Vista or Windows 7 OS. No other options are supported since you control this per application in the OS.</string>
+	<string Field="settings.general.volume.custom">MediaPortal allows you to specify your own volume table. This is a comma-separated list of volume level values, between 0 and 65535. Using this option you can customize the volume control to your own liking, with more or less steps than the default, and with another distribution. There is no maximum number of entries in the volume table, though Windows guidelines state that a table should consist of no more than 201 entries. The default volume table is MediaPortal's logarithmic table:
+0, 1039, 1234, 1467, 1744, 2072, 2463, 2927, 3479, 4135, 4914, 5841, 6942, 8250, 9806, 11654, 13851, 16462, 19565, 23253, 27636, 32845, 39037, 46395, 55141, 65535.
+</string>
+	<string Field="settings.general.volume.osd">This displays a volume control bar to show the volume level when you are watching a video full screen
+Note: This option does not work when using the IRSS (Infra Red Server Suite) plugin</string>
+	<string Field="settings.gui.general.remember">This setting when enabled will remember the last focused item in skin when entering/exiting a plugin e.g. if you had videos selected on the Basichome screen and then enter videos, when you exist videos it will be re-selected rather than the default item.
+(Default: enabled)</string>
+	<string Field="settings.gui.general.reduce">The MediaPortal GUI is rendered at a reduced frame rate when it is not in focus to let the GPU perform better in other applications. MediaPortal is expected to be inactive when it is not in focus however some users might use a remote control which can send commands to MediaPortal even when it is not in focus. This option should be enabled if the MediaPortal GUI is stuttering when not in focus, for example when using other applications on another monitor.
+(Default: disabled)</string>
+	<string Field="settings.gui.general.extensions">Hides file extensions when showing file lists.
+(Default: enabled)</string>
+	<string Field="settings.gui.general.cache">This setting, when enabled, will store the existence of files on the video and music shares amongst others.  It can improve the performance of MediaPortal when navigating through these shares for a second time.
+(Default: disabled)</string>
+	<string Field="settings.gui.general.sound">Enable sound effects that are built into skins, for example the swooshing when selecting a menu item.
+(Default: enabled)</string>
+	<string Field="settings.gui.general.mouse">Some pages show scrollbars etc, which only makes sense when you are using a mouse. If you are using a remote control, you can disable these controls.
+(Default: disabled)</string>
+	<string Field="settings.gui.general.home">Select from four different options:
+Classic and Basic, prefer Classic
+Classic and Basic, prefer Basic Home ( this functions the same as the previous "Start with BasicHome Screen" option in 1.1.x
+only Classic Home
+only Basic Home
+If you select one of the 'only' options, then the other Home screen will not be available even when you press the 'h' or home button while viewing the Home screen.
+(Default: Classic and Basic prefer Classic)</string>
+	<string Field="settings.gui.scrollspeed.horizontal">This will adjust the speed at which horizontal text e.g. Labels will scroll to the left of screen. Reduce this setting if too fast.
+(Default: 1)</string>
+	<string Field="settings.gui.scrollspeed.vertical">This will adjust the speed at which vertical text e.g. textboxes will scroll up the screen. Reduce this setting if too fast.
+(Default: 4)</string>
+	<string Field="settings.gui.scrollspeed.loop">You may scroll from the top of lists up to the bottom item, or from the bottom of a list down to the top item.  Loop Delay sets the length of the 'pause' when reaching the top/bottom of the list before scrolling resumes.
+(Default: 100 milliseconds)</string>
+	<string Field="settings.gui.scrollspeed.fps">This will adjust the adjust the maximum FPS (frames per second or frame rate) - this can adjust how smoothly the text scrolls.</string>
+	<string Field="settings.gui.screensaver.enable">Enable idle timer for screensaver.The idle timer starts to countwhenever there is no user activity and no moving picture is shown in fullscreen. Therefore the only exceptions are:
+- Playing TV.Video in fullscreen
+- Displaying a visualisation in fullscreen
+- Showing a slideshow of pictures</string>
+	<string Field="settings.gui.screensaver.delay">Delay in seconds after which MediaPortal will enter idle mode.</string>
+	<string Field="settings.gui.screensaver.blank">Blank the screen (prevent Burn-In).</string>
+	<string Field="settings.gui.screensaver.framerate">Reduce Framerate (save CPU/Energy).</string>
+	<string Field="settings.gui.thumb.quality">Select the quality of thumbnails that are generated by MediaPortal. The parameters to the right (Resolution), Compositing, (Interpolation) and (Smoothing) give some general information about the quality on the thumbnails, the recommendation give a general idea what the setting can be used for. TFT televisions ("flatscreens") generally need higher quality thumbnails than CRT (classic) televisions because they generally produce a sharper image.</string>
+	<string Field="settings.gui.thumb.musiccreate">If "Create folder cache on demand" is selected, MediaPortal will create small thumbnails of every cover art (folder.jpg or images embedded in ID3 tags, depending on your settings in Music > Database). This is done while you are browsing through your music collection (On Demand). This option will speed-up browsing through your music collection a lot because the files that are created are very small.</string>
+	<string Field="settings.gui.thumb.musicdelete">You can delete all the small thumbs by clicking the clear folder cache button.</string>
+	<string Field="settings.gui.thumb.picturecreate">When browsing through your pictures, you can see small preview images. If this option is enabled, MediaPortal creates small images of your pictures to speed up browsing (see Music thumbs).
+This option will speed-up browsing through your picture collection a lot, because the files that are created are very small.</string>
+	<string Field="settings.gui.thumb.picturedelete">You can delete all the small thumbs by clicking the clear folder cache button.</string>
+	<string Field="settings.gui.thumb.videocreate">When browsing through your TV-recordings/Videos, you can see small preview images when browsing though them. If this option is enabled, Mediaportal creates small images of your TV-recordings/Videos to speed up browsing (see Music thumbs)
+Because the files that are created are very small this option will speed-up browsing through your picture collection a lot.</string>
+	<string Field="settings.gui.thumb.videoleave">Select this option to save the thumb (.jpg) to the recording folder you chose in Settings->Videos->Video Folders
+Note:  If you chose this option, thumbs will not be deleted when you Clear TV/Videos cache, you must remove the existing ones manually, then new thumbs will regenerate based on the settings you select here.</string>
+	<string Field="settings.gui.thumb.videodelete">You can delete all the small thumbs by clicking the clear folder cache button - required if you change the preview appearance.</string>
+	<string Field="settings.gui.thumb.videopreview">Number of columns and rows used for preview creation
+(Default: 1)</string>
+	<string Field="settings.gui.osd.timeout">The time after which the OSD should automatically disappear. A value of 0 means the OSD has to be turned off manually.
+(Default: 0)</string>
+	<string Field="settings.gui.osd.zapdelay">The time between actually changing the channel, and hiding of the Zap-OSD.
+(Default: 2)</string>
+	<string Field="settings.gui.osd.zaptimeout">This is how long the Zap-OSD waits after you select a channel, before actually changing to that channel. This allows you to read the description and optionally continue zapping to another channel.
+(Default: 5)</string>
+	<string Field="settings.gui.skipstep.time">While playing a video, movie, recorded TV program or timeshifted TV program you can skip back and forward, by default with the left and right cursor keys. By pressing these keys several times, you can skip with larger steps. In this screen you can specify which step sizes are available.</string>
+	<string Field="settings.gui.skipstep.timeout">This is the amount of time MediaPortal waits for you to press the key again, before actually performing the forward or backward jump.
+(Default: 1500)</string>
+	<string Field="settings.gui.skipstep.relative">Immediate skip steps with percentage of the current video length/timeshifted TV.</string>
+	<string Field="settings.gui.skipstep.constant">Immediate skip steps with a fixed amount of seconds.</string>
+	<string Field="settings.gui.skipstep.value">Skip value (in seconds or percent)</string>
+	<string Field="settings.tv.codecs.mpeg2">Selecting this option will display a list of all the codecs you have installed on your system that can be used for TV playback (as well as recorded TV files in .ts format)</string>
+	<string Field="settings.tv.codecs.h264">Selecting this option will display a list of all the codecs you have installed on your system that can be used for High Definition (HD) TV playback (as well as recorded TV files in .ts format) using a H.264 codec.</string>
+	<string Field="settings.tv.codecs.audio">Select to display a list of all the audio codecs you have installed on your system</string>
+	<string Field="settings.tv.codecs.aac">Select to display a list of all the AAC audio codecs you have installed on your system and choose which codec you prefer for AAC sound</string>
+	<string Field="settings.tv.general.renderer">Select the default renderer</string>
+	<string Field="settings.tv.general.interlacing">Select the default deinterlacing mode. You can choose None, Bob, Weave or Best</string>
+	<string Field="settings.tv.general.ratio">Select the default aspect ratio for TV playback from the list of supported aspect ratios or zoom modes</string>
+	<string Field="settings.tv.general.turnon">Select to turn on TV automatically when you go to TV Home</string>
+	<string Field="settings.tv.general.tvdialog">Normally if you hit 'Stop' while playing LiveTV you always get a 'Yes/No' dialog which asks you if you really want to stop LiveTV and delete the timeshift buffer. With this option you are able to skip this dialog and stop LiveTV immediately.</string>
+	<string Field="settings.tv.guide.buttons">Enable guide coloring to enable the colors on the Colors tab to be used in the guide</string>
+	<string Field="settings.tv.guide.genre">Enable program genre coloring to apply colors to program entries by genre (see Colors tab for color assignments).  Note that choosing to color programs by genre automatically forces the use of a program border to highlight the selected program.</string>
+	<string Field="settings.tv.guide.highlight">Border highlight the selected program if you desire to have the selected program in the guide highlighted with a "rubber-band" border.</string>
+	<string Field="settings.tv.guide.key">Display genre color key to display a genre/color assignment legend on the TV guide window.</string>
+	<string Field="settings.common.playlist.playlist">Here you specify the place to store your playlists.
+(Default: windows (My) Documents folder\\My Playlists)</string>
+	<string Field="settings.common.playlist.repeat">When you want MediaPortal to continuously play your playlist, check this option.
+(Default: disabled)</string>
+	<string Field="settings.common.playlist.shuffle">When you want to shuffle the playlist after it loads, check this option.
+(Default: disabled)</string>
+	<string Field="settings.common.playlist.save">This option will save your playlist and show it as it was when you leave the playlist screen.
+(Default: enabled)</string>
+	<string Field="settings.common.playlist.load">If you exit Music to do something else and after that re-enter Music, the last playlist is resumed.
+(Default: enabled)</string>
+	<string Field="settings.common.playlist.screen">Playlist screen shows current playlist.
+(Default: enabled)</string>
+	<string Field="settings.common.folders.folders">Folders from your system can be selected as default folders: local folders, network shares, removable drives or secure folders.
+Marking (by selecting and click it) a folder means that the folder will display by default. If no folder is marked (no grey), all folders will display as the root menu in Shares view.
+By default, your Windows (My) Documents folder will be displayed</string>
+	<string Field="settings.common.folders.buttons">Add, remove or edit a folder or set the folders back to default.</string>
+	<string Field="settings.common.folders.last">When enabled, MediaPortal will remember the last used folder, so hitting the back button will return to the last folder used, rather than to the top of the list.
+This option must be enabled in the skin you are using, and may only be enable for some windows.
+(Default: disabled)</string>
+	<string Field="settings.common.folders.optical">Add automatically optical drives to the folder list.
+(Default: enabled)</string>
+	<string Field="settings.common.folders.removable">Automatically switch to inserted removable drives.
+(Default: enabled)</string>
+	<string Field="settings.video.database.folders">This allows you to select which folders will be included in a scan if initiated. If there is no checked (grey) folder it will not be scanned.
+Note: movies already saved in the local movie database by a previous scan will not be removed if the folder is de-selected.</string>
+	<string Field="settings.video.database.scan">Select this button to search the IMDB website for information on your movie collection: actor details, DVD covers and fanart, and save them to the local movie database and local disc.</string>
+	<string Field="settings.video.database.reset">Clicking this button will remove all entries in the local movie database as well as downloaded Fanart. You can prevent Fanart deletion if you select No when asked.
+Note: This option will not delete your video files.</string>
+	<string Field="settings.video.database.defaultgrabber">Set the default Grabber Script for retrieving information on your movie collection.</string>
+	<string Field="settings.video.database.updategrabber">Press the Update Grabber Scripts button to retrieve all the latest grabber script files. These are continually being updated and new ones provided for your region even between releases of MediaPortal. This option allows you to always use the latest scripts.</string>
+	<string Field="settings.video.database.automatch">If you check this option, MediaPortal will try to auto match your movies from the grabber search results. If you do not select this option then a Movie conflicts screen will display when there is more than one match for your move.  Then you need to manually select the correct movie from the search results. Even with Auto Matching enabled, sometimes there are several movies with the same name in the same year. At the end of Auto Matching, you will receive the same Movie Conflicts screen with those titles that could not be auto matched.
+(Default: enabled)</string>
+	<string Field="settings.video.database.fanart">This option will try to download fanart for your movies which can be displayed as a background when using Videos views.
+To use this option you need to download and configure the Fanart Handler extension for MediaPortal.</string>
+	<string Field="settings.video.database.fanartq">Set number of downloaded fanart per movie (max 5) to use cycling fanart feature from Fanart Handler plugin. Those fanart will cycle when video is selected in MediaPortal.
+(Default value: 1)</string>
+	<string Field="settings.video.database.fetch">Set actors list size (short or long). Short list will fetch max 15 actors from main IMDB movie page while long list will fetch all available actors for movie.
+Note - this will not fetch actors info, only Name and Role. Actors details can be fetched in Actors details tab or directly in MP GUI. Also, this option and internal actors fetch routine will have effect only if movie info data contain IMDB movie id (tt1234567)
+(Default: short)
+</string>
+	<string Field="settings.video.database.foldername">Use this option if your movie collection resides in folders (i.e. every movie has it’s own folder) and the folder name represents movie titles (then the actual video files can be named whatever you like).</string>
+	<string Field="settings.video.database.filename">This option can be used if your video filenames use the IMDB movie ID pattern ie. tt1234567 (the pattern needs all 7 numbers and a “tt” prefix for a 100% match, otherwise the search can fail). The grabber will use this name to search for movies with 100% accuracy if the IMDB script is used, but the movie name will be taken from the folder. This option does NOT work for movies with DVD folder structure (i.e. DVD backups).</string>
+	<string Field="settings.video.database.skip">Selecting this option will help speed up the Internet IMDB scanning process as movies already in the local movie database will excluded from the search.</string>
+	<string Field="settings.video.database.refresh">Selecting this option re-scans your existing movie collection without importing new video files (you can use it as your movie collection refresh if you want to update movie info). This option depends on the IMDB “tt” number for 100% accuracy and will work with any grabber which uses the IMDB website.</string>
+	<string Field="settings.video.database.strip">If you want to see your movies in database view but want to avoid sorting with prefixes (i.e. The), use this option. It works exactly the same as the similar option in the Music configuration section.</string>
+	<string Field="settings.video.database.sort">Sort title is alternative movie title which can be used for sorting movies in MediaPortal for movie sequels which titles sort alphabetically are not in order (like Alien movies).</string>
+	<string Field="settings.video.database.nfo">Use this options if you want to prevent MediaPortal for using Internet based scraper.
+Movie scraping will be based only on existing "nfo" file related to video file.
+If video file do not have corresponding "nfo" file, it will be skipped in scraping process.</string>
+	<string Field="settings.common.extension.list">Here you can specify, by file extension, what files you want MediaPortal to show in the Videos folders.
+Make sure that these files can be played with the player you are using.</string>
+	<string Field="settings.common.extension.add">Type the name of the file extension you wish to add.</string>
+	<string Field="settings.common.extension.remove">Removes the selected extension from the list.</string>
+	<string Field="settings.common.extension.default">Resets the list of extensions to the default list.</string>
+	<string Field="settings.video.others.mark">If you have watched a video the status is set in the database, so you can sort by videos which are watched and unwatched.
+(Default: enabled)</string>
+	<string Field="settings.video.others.folders">In Videos Shares view folders which contain DVD or BluRay ripped disc will be grouped and sorted separately after normal folders.</string>
+	<string Field="settings.video.others.comskip">ComSkip data can be generated by the ComSkip Launcher TV-Server plugin. By default you need to use the next chapter remote button to skip commercials and jump to the next movie or tv show segment. By enabling this option, MediaPortal will automatically skip the commercial segment. Caution: You might miss parts of the movie or tv show if ComSkip's parameters isn't configured correctly.
+(Default: disabled)</string>
+	<string Field="settings.video.others.watched">Set played percentage from total video file duration when it will be set as "watched".</string>
+	<string Field="settings.video.others.delay">Set Delay Interval to fix lipsync issue. Note: only when FFDShow (non-DXVA version) is in use (as decoder or postprocess filter). Then, in Audio OSD menu ("Y" key) you can adjust delay and fix lipsync, (the slider can move only when FFDShow is in use.).</string>
+	<string Field="settings.audio.nowplaying.coverart">When enabled, MediaPortal will not automatically look for CD covers on the internet.
+(Default: disabled)</string>
+	<string Field="settings.audio.nowplaying.albumtracks">When enabled, MediaPortal will not automatically look for the best album tracks on the internet.
+(Default: disabled)</string>
+	<string Field="settings.audio.nowplaying.suggestions">When enabled, MediaPortal will not automatically look for track suggestions (which display as "Other tracks tagged with" on the internet.
+(Default: disabled)</string>
+	<string Field="settings.audio.nowplaying.switch">Use this option if your artists are stored in LastName, FirstName format and you want to submit tracks to last.fm.
+(Default: disabled)</string>
+	<string Field="settings.audio.nowplaying.vumeter">This setting enables or disables visualization display, but is only supported when using the default BASS player
+Note: Visualizations must also be enabled.
+(Default: none)</string>
+<string Field="settings.music.database.folders">This allows you to select which folders will be included in a scan if initiated. If there is no checked (grey) folder it will not be scanned.
+Note: albums already saved in the local music database by a previous scan will not be removed if the folder is de-selected.</string>
+<string Field="settings.music.database.scan">Once you have selected all your options, click this button to scan the folders for any changes in your music collection and add them to the database.</string>
+<string Field="settings.music.database.setdate">This option allows you to customize how the views that sort by date work.   By using the current date setting on day one of using MediaPortal all music will be new.  If you use modified date you can maintain a view showing all files that have changed recently. The options are:
+Current Date - (Default) Whenever a new track is identified the current date will be used as the added date and will never change
+Creation Date - The actual creation date of the file (as shown in windows explorer) will be used.  If this created date changes then this date will be updated in MediaPortal
+Modified Date - The actual modification date of the file (as shown in Windows explorer) will be used.   Whenever this date changes MediaPortal will update its added date.
+</string>
+<string Field="settings.music.database.newdate">This option improves performance of the auto update feature by only adding new or changed files since the last update.
+(Default: enabled)</string>
+<string Field="settings.music.database.autoupdate">Selecting this will monitor the music folders already in the database for changes at a specific time and update the database.
+(Default: disabled)</string>
+<string Field="settings.music.database.treat">If you have a folder with a lot of different music files in it,  the folder will be used as an album. Use this if you have a lot of different tracks in one folder, such as for compilations.
+(Default: disabled)</string>
+<string Field="settings.music.database.jpg">An easy way to use cover art is to put the cover art in the same folder as the music file(s) and name it folder.jpg. MediaPortal will use this folder for cover art. Disable this if you have added cover art to your ID3 Tags, or if you let MediaPortal scan your iPod.
+(Default: enabled)</string>
+<string Field="settings.music.database.preference">If you enable folder.jpg you can choose which image format you prefer as the main image or front cover.
+(Default: enabled)</string>
+<string Field="settings.music.database.id3">Most music taggers, and  programs like iTunes or Media Monkey, add the cover art inside the mp3 in the ID3-tag, Enable this option if you have mp3's with covers inside the ID3 tags.
+(Default: disabled)</string>
+<string Field="settings.music.database.genre">Select this option if you wish to auto generate thumb images for Genre preview thumbs.
+(Default: disabled)</string>
+<string Field="settings.music.database.artist">Select this option if you wish to auto generate thumb images for Artist preview thumbs.
+(Default: disabled)</string>
+<string Field="settings.music.database.missing">If you select Treat tracks in an individual folder as an album this option will become available. Use it to create a copy of the cover art MediaPortal can download automatically in the album folder. If enabled, MediaPortal can recreate the cover art thumbs from the music folder and other programs can also see the cover art.
+(Default: disabled)</string>
+<string Field="settings.music.database.strip">Here you can list the prefixes you wish MediaPortal to ignore or strip when sorting and displaying your Artists in the Artists database view.
+(Default: disabled)</string>
+<string Field="settings.picture.database.folders">This allows you to select which folders will be included in a scan if initiated. If there is no checked (grey) folder it will not be scanned.
+Note: pictures already saved in the local picture database by a previous scan will not be removed if the folder is de-selected.</string>
+<string Field="settings.picture.database.scan">Rescans all your picture images (based on the file extensions) into the pictures database. 
+This option is not requied as MediaPortal will scan all your pictures when you first load a folder in the MediaPortal interface,  However, it can reduce the time required on first load if you wish, and it is also useful if you change Thumbnail quality and wish to rescan your pictures at a higher quality.</string>
+<string Field="settings.picture.database.reset">Clears the pictures database.</string>
+<string Field="settings.pictures.slideshow.fade">Cross fade transition where one picture fades out as the next fades in.
+(Default: enabled)</string>
+<string Field="settings.pictures.slideshow.kenburns">A type of pan-and-scan effect that slowly zooms in and pans as you view the picture.
+(Default: disabled)</string>
+<string Field="settings.pictures.slideshow.random">Alternates the transition effects randomly.
+(Default: disabled)</string>
+<string Field="settings.pictures.slideshow.speed">Select how long each picture displays.
+(Default: 3 sec)</string>
+<string Field="settings.pictures.slideshow.time">Determine how long the effect lasts, such as the fade between pictures.
+(Default: 15 frames)</string>
+<string Field="settings.pictures.slideshow.kenburnsspeed">Select the speed of pan and scan for Ken Burns effect.
+(Default: 15)</string>
+<string Field="settings.pictures.slideshow.loop">The slideshow runs continuously and loops back to the first picture until you exit.
+(Default: enabled)</string>
+<string Field="settings.pictures.slideshow.shuffle">Displays the images in your slideshow in random order.
+(Default: disabled)</string>
+<string Field="settings.pictures.slideshow.exif">Exchangeable image file format (EXIF) is a specification for the image file format used by digital cameras. The specification uses the existing JPEG, TIFF Rev. 6.0, and RIFF WAV file formats, with the addition of specific metadata tags. It is not supported in JPEG 2000, PNG, or GIF.</string>
+<string Field="settings.pictures.slideshow.picasa">If Picasa is installed you can choose to use the Picasa settings for rotation, as configured in the Picasa.ini file.</string>
+<string Field="settings.pictures.slideshow.group">Create a group for each day in date view (instead of showing the full month).</string>
+<string Field="settings.pictures.slideshow.videos">Enable playing videos files made with your camera - this option will add  video files stored in your pictures folders if the extension is supported under Video Extensions.
+(Default: disabled)</string>
+<string Field="settings.pictures.slideshow.play">Play videos in slideshows - this option becomes available if you enable playing video files.</string>
+<string Field="settings.weather.add">Add a weather location.</string>
+<string Field="settings.weather.remove">Remove a weather location.</string>
+<string Field="settings.weather.default">Set the default weather location.</string>
+<string Field="settings.weather.tempunit">Set the temperature units.</string>
+<string Field="settings.weather.windunit">Set the windspeed units.</string>
+<string Field="settings.weather.interval">Set the weather information refresh interval.</string>
+
+	<!-- T -->
+	<string Field="Television">Television</string>
+	<string Field="TVGuideColors">Enable Colored Genres</string>
+	<string Field="TVGuideBorders">Border Selected Program</string>
+	<string Field="TVGuideColorKey">Show Genre Color Key</string>
+
+	<!-- U -->
+	<string Field="Upcoming.4TR">Upcoming Programs</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="weather.detailsday">Press OK to view details per day</string>
+	<string Field="weather.toggleday">Press OK to toggle day</string>
+	<string Field="weather.toggleimage">Press OK to toggle image</string>
+
+	<!-- Y -->
+
+</strings>

@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2016</id>
+  <defaultcontrol>4</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posX>390</posX>
+        <posY>500</posY>
+        <width>500</width>
+        <height>160</height>
+        <texture>dialog_background.png</texture>
+      </control>
+
+      <control Style="Title14">
+        <description>Heading text label</description>
+        <type>label</type>
+        <id>3</id>
+        <posX>410</posX>
+        <posY>507</posY>
+        <label>181</label>
+      	<width>460</width>
+      </control>
+
+      <control>
+        <description>Notify button</description>
+        <type>button</type>
+        <id>4</id>
+        <posX>838</posX>
+    	<posY>506</posY>
+        <label>-</label>
+        <onleft>4</onleft>
+        <onright>4</onright>
+        <onup>4</onup>
+        <ondown>4</ondown>
+        <width>30</width>
+        <height>30</height>
+    	<textureFocus>button_notify.png</textureFocus>
+    	<textureNoFocus>button_notify.png</textureNoFocus>
+      </control>
+
+      <control>
+        <description>logo</description>
+        <type>image</type>
+        <id>5</id>
+        <posX>405</posX>
+        <posY>555</posY>
+        <width>75</width>
+        <height>75</height>
+        <texture>#thumb</texture>
+        <keepaspectratio>yes</keepaspectratio>
+      </control>
+
+      <control>
+        <description>textarea</description>
+        <type>textbox</type>
+        <id>6</id>
+        <posX>485</posX>
+        <posY>555</posY>
+        <width>380</width>
+        <height>80</height>
+        <spinPosX>800</spinPosX>
+        <spinPosY>635</spinPosY>
+        <onleft>4</onleft>
+        <onright>4</onright>
+        <onup>4</onup>
+        <ondown>4</ondown>
+        <label>-</label>
+      </control>
+    </control>
+  </controls>
+</window>

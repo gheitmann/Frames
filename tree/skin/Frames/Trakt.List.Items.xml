@@ -1,0 +1,892 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87276</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<define>#Fanart.1:#Trakt.List.Fanart.1</define>
+  <define>#Fanart.2:#Trakt.List.Fanart.2</define>
+  <controls>    
+		
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+		
+	<import>Trakt.Common.Fanart.xml</import>
+	<import>common.fanart.overlay.xml</import>
+	<import>common.time.xml</import>		
+		    
+	<control Style="Header">
+		<description>trakt header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Trakt</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>trakt header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_trakt.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>facadeview.list+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current View</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>#Trakt.List.Username | #Trakt.List.Name</label>
+		<textcolor>ffb1b1b1</textcolor>
+		<animation effect="fade" time="150">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>		
+	
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<visible>facadeview.list+control.isvisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Thumbnailpanel background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>105</posY>
+		<width>1160</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<colordiffuse>95ffffff</colordiffuse>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>  
+
+	<control>
+		<description>Item Count Label</description>
+		<type>label</type>
+		<label>#Trakt.Items</label>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>facadeview.list+control.isvisible(50)</visible>
+	</control>  
+		
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+			<type>facadeview</type>
+			<id>50</id>
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<IconXOff>1000</IconXOff>
+				<IconYOff>2</IconYOff>
+				<textXOff>-20</textXOff>
+				<textYOff>6</textYOff>
+				<onright>50</onright>
+				<onleft>2</onleft>
+			</control>
+
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>85</posX>
+				<posY>145</posY>
+				<width>1160</width>
+				<height>435</height>
+				<spinColor>ffffffff</spinColor>
+				<scrollOffset>0</scrollOffset>
+				<onleft>2</onleft>
+				<onup>50</onup>
+				<itemWidth>92</itemWidth>
+				<itemHeight>133</itemHeight>
+				<textureWidth>92</textureWidth>
+				<textureHeight>133</textureHeight>
+				<thumbWidth>88</thumbWidth>
+				<thumbHeight>129</thumbHeight>
+				<thumbPosX>1</thumbPosX>
+				<thumbPosY>1</thumbPosY>
+				<thumbZoom>no</thumbZoom>
+				<imageFolder>-</imageFolder>
+				<imageFolderFocus>-</imageFolderFocus>
+				<suffix>|</suffix>
+				<itemWidthBig>137</itemWidthBig>
+				<itemHeightBig>201</itemHeightBig>
+				<textureWidthBig>137</textureWidthBig>
+				<textureHeightBig>201</textureHeightBig>
+				<thumbWidthBig>133</thumbWidthBig>
+				<thumbHeightBig>197</thumbHeightBig>
+				<thumbPosXBig>1</thumbPosXBig>
+				<thumbPosYBig>1</thumbPosYBig>
+				<enableFocusZoom>no</enableFocusZoom>
+				<zoomXPixels>4</zoomXPixels>
+				<zoomYPixels>4</zoomYPixels>
+				<keepaspectratio>yes</keepaspectratio>
+				<hideUnfocusTexture>no</hideUnfocusTexture>
+				<renderFocusText>no</renderFocusText>
+				<renderUnfocusText>no</renderUnfocusText>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<spinPosX>1125</spinPosX>
+				<spinPosY>560</spinPosY>
+				<frameNoFocus>-</frameNoFocus>
+				<frameFocus>thumb_frame_video.png</frameFocus>
+			</control>
+
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<scrollOffset>3</scrollOffset>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<posX>88</posX>
+				<posY>190</posY>
+				<width>1180</width>
+				<height>720</height>
+				<spinPosX>1160</spinPosX>
+				<spinPosY>560</spinPosY>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<thumbWidth>135</thumbWidth>
+				<thumbHeight>200</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>
+				<itemWidth>160</itemWidth>
+				<itemHeight>230</itemHeight>
+				<textureWidth>158</textureWidth>
+				<textureHeight>230</textureHeight>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+				<showFrame>no</showFrame>
+				<textYOff>-2000</textYOff>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<keepaspectratio>yes</keepaspectratio>
+				<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+			</control>
+		</control>   
+	</control>				
+    
+		<!-- Hidden Menu -->
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>-</label>
+					<onup>21</onup>
+					<onleft>2</onleft>
+					<onright>50</onright>
+				</control>
+			</control>
+      		</control>
+	</control>
+		
+		<!-- List Layout -->
+	<control>
+		<description>Cover Art</description>
+		<type>image</type>
+		<id>60</id>
+            	<posX>60</posX>
+            	<posY>75</posY>
+            	<width>205</width>
+            	<height>280</height>
+		<texture>#selectedthumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+            	<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+		
+	<control Style="Title16">
+		<description>Movie Title</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>440</width>
+      		<label>#Trakt.Movie.Title</label>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Title,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Show Title</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>440</width>
+      		<label>#Trakt.Show.Title</label>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Title,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control Style="Label">
+      		<description>Year label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>275</posX>
+      		<posY>105</posY>
+      		<label>345</label>
+      		<align>left</align>
+		<visible>[!string.equals(#Trakt.Movie.Year,)|!string.equals(#Trakt.Show.Year,)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Year</description>
+		<type>label</type>
+		<label>#Trakt.Movie.Year</label>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>127</posY>
+            	<width>220</width>      
+		<visible>!string.equals(#Trakt.Movie.Year,)+string.equals(#Trakt.List.ItemType,movie)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Year</description>
+		<type>label</type>
+		<label>#Trakt.Show.Year</label>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>127</posY>
+            	<width>220</width>      
+		<visible>!string.equals(#Trakt.Show.Year,)+!string.equals(#Trakt.List.ItemType,movie)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Show Season</description>
+		<type>label</type>
+		<label>#Trakt.Translation.Season.Label #Trakt.Season.Number</label>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>127</posY>
+            	<width>220</width>      
+		<visible>!string.equals(#Trakt.Season.Number,)+string.equals(#Trakt.List.ItemType,season)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Show Season/Episode</description>
+		<type>label</type>
+		<label>#Trakt.Translation.Season.Label #Trakt.Season.Number #Trakt.Translation.Episode.Label #Trakt.Episode.Number</label>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>127</posY>
+            	<width>220</width>      
+		<visible>!string.equals(#Trakt.Episode.Number,)+string.equals(#Trakt.List.ItemType,episode)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Percent</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>75</posY>
+		<width>60</width>
+		<label>#Trakt.Movie.Ratings.Percentage%</label>
+      		<font>font14bold</font>			
+		<visible>!string.equals(#Trakt.Movie.Ratings.Percentage,)+string.equals(#Trakt.List.ItemType,movie)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Percent</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>75</posY>
+		<width>60</width>
+		<label>#Trakt.Show.Ratings.Percentage%</label>
+      		<font>font14bold</font>			
+		<visible>!string.equals(#Trakt.Show.Ratings.Percentage,)+[string.equals(#Trakt.List.ItemType,show)|string.equals(#Trakt.List.ItemType,season)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Percent</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>75</posY>
+		<width>60</width>
+		<label>#Trakt.Episode.Ratings.Percentage%</label>
+      		<font>font14bold</font>			
+		<visible>!string.equals(#Trakt.Episode.Ratings.Percentage,)+string.equals(#Trakt.List.ItemType,episode)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<width>35</width>
+		<height>25</height>
+		<posX>335</posX>
+		<posY>75</posY>      
+		<texture>#Trakt.Movie.Ratings.Icon.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!string.equals(#Trakt.Movie.Ratings.Icon,)+string.equals(#Trakt.List.ItemType,movie)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<width>35</width>
+		<height>25</height>
+		<posX>335</posX>
+		<posY>75</posY>      
+		<texture>#Trakt.Show.Ratings.Icon.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!string.equals(#Trakt.Show.Ratings.Icon,)+[string.equals(#Trakt.List.ItemType,show)|string.equals(#Trakt.List.ItemType,season)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<width>35</width>
+		<height>25</height>
+		<posX>335</posX>
+		<posY>75</posY>      
+		<texture>#Trakt.Episode.Ratings.Icon.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!string.equals(#Trakt.Episode.Ratings.Icon,)+string.equals(#Trakt.List.ItemType,episode)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Votes</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>370</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<label>#Trakt.Movie.Ratings.Votes #Trakt.Translation.Votes.Label</label>
+		<visible>!string.equals(#Trakt.Movie.Ratings.Votes,)+string.equals(#Trakt.List.ItemType,movie)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Votes</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>370</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<label>#Trakt.Show.Ratings.Votes #Trakt.Translation.Votes.Label</label>
+		<visible>!string.equals(#Trakt.Show.Ratings.Votes,)+[string.equals(#Trakt.List.ItemType,show)|string.equals(#Trakt.List.ItemType,season)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Rating Votes</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>370</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<label>#Trakt.Episode.Ratings.Votes #Trakt.Translation.Votes.Label</label>
+		<visible>!string.equals(#Trakt.Episode.Ratings.Votes,)+string.equals(#Trakt.List.ItemType,episode)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Overview,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Summary</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+		<label>#Trakt.Movie.Overview</label>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Overview,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Summary</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+		<label>#Trakt.Show.Overview</label>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Overview,)+[string.equals(#Trakt.List.ItemType,show)|string.equals(#Trakt.List.ItemType,season)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Summary</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+		<label>#Trakt.Episode.Overview</label>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Episode.Overview,)+string.equals(#Trakt.List.ItemType,episode)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Certification Label</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Translation.Certification.Label</label>
+            	<posX>275</posX>
+            	<posY>157</posY>
+      		<align>left</align>
+     		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Certification,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Certification Label</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Translation.Certification.Label</label>
+            	<posX>275</posX>
+            	<posY>157</posY>
+      		<align>left</align>
+     		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Certification,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Certification</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Movie.Certification</label>
+            	<posX>275</posX>
+            	<posY>179</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Certification,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Certification</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Show.Certification</label>
+            	<posX>275</posX>
+            	<posY>179</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Certification,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Runtime Label</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Translation.Runtime.Label</label>
+            	<posX>275</posX>
+            	<posY>209</posY>
+      		<align>left</align>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Runtime,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Runtime Label</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Translation.Runtime.Label</label>
+            	<posX>275</posX>
+            	<posY>209</posY>
+      		<align>left</align>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Runtime,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Runtime</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Movie.Runtime mins</label>
+            	<posX>275</posX>
+            	<posY>231</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Runtime,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Runtime</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Show.Runtime mins</label>
+            	<posX>275</posX>
+            	<posY>231</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Runtime,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Released Label</description>
+		<type>label</type>
+		<label>#Trakt.Translation.Released.Label</label>
+            	<posX>275</posX>
+            	<posY>261</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Released,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Released Label</description>
+		<type>label</type>
+		<label>#Trakt.Translation.FirstAired.Label</label>
+            	<posX>275</posX>
+            	<posY>261</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.FirstAired,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Released Label</description>
+		<type>label</type>
+		<label>#Trakt.Translation.FirstAired.Label</label>
+            	<posX>275</posX>
+            	<posY>261</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Episode.FirstAired,)+string.equals(#Trakt.List.ItemType,episode)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Released</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Movie.Released</label>
+            	<posX>275</posX>
+            	<posY>283</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Released,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Released</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Show.FirstAired</label>
+            	<posX>275</posX>
+            	<posY>283</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.FirstAired,)+[string.equals(#Trakt.List.ItemType,show)|string.equals(#Trakt.List.ItemType,season)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Released</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Episode.FirstAired</label>
+            	<posX>275</posX>
+            	<posY>283</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Episode.FirstAired,)+string.equals(#Trakt.List.ItemType,episode)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Genres Label</description>
+		<type>label</type>
+		<label>135</label>
+            	<posX>275</posX>
+            	<posY>313</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+[!string.equals(#Trakt.Movie.Genres,)|!string.equals(#Trakt.Show.Genres,)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Genres</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Movie.Genres</label>
+            	<posX>275</posX>
+            	<posY>335</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Movie.Genres,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Genres</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Show.Genres</label>
+            	<posX>275</posX>
+            	<posY>335</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Show.Genres,)+string.equals(#Trakt.List.ItemType,show)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+		
+		<!-- Thumbnails/Filmstrip Layout -->
+
+	<control>
+		<description>Item Count Label</description>
+		<type>label</type>
+		<label>#Trakt.Items</label>
+		<id>0</id>
+		<posX>640</posX>
+		<posY>567</posY>
+		<align>center</align>
+		<font>font13</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>[facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip]+string.equals(#Trakt.List.ItemType,movie)</visible>
+	</control>
+
+	<control Style="Title16">
+		<description>Movie Title</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<align>center</align>
+		<label>#Trakt.Movie.Title</label>
+		<visible>[facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip]+control.isvisible(50)+!string.equals(#Trakt.Movie.Title,)+string.equals(#Trakt.List.ItemType,movie)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Show Title</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<align>center</align>
+		<label>#Trakt.Show.Title</label>
+		<visible>[facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip]+control.isvisible(50)+!string.equals(#Trakt.Show.Title,)+!string.equals(#Trakt.List.ItemType,movie)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    
+  </controls>
+</window>

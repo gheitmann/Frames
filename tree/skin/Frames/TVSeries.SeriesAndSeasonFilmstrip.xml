@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>	
+			
+		<control Style="Title16">
+            		<description>Series Title</description>
+            		<type>label</type>
+            		<id>0</id>
+            		<posX>640</posX>
+            		<posY>567</posY>
+			<align>center</align>
+            		<label>#TVSeries.Series.Pretty_Name</label>
+            		<visible>facadeview.filmstrip | facadeview.coverflow</visible>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+		
+		<control>
+            		<type>image</type>
+            		<id>0</id>
+            		<width>84</width>
+            		<height>16</height>
+            		<posX>598</posX>
+            		<posY>527</posY>
+			<align>center</align>
+            		<texture>#TVSeries.Series.FiveStarRatingPath</texture>
+            		<visible>facadeview.filmstrip | facadeview.coverflow</visible>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+
+		<control>
+			<description>Series Count</description>
+			<type>label</type>
+			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
+			<id>0</id>
+			<posX>75</posX>
+			<posY>555</posY>
+			<align>left</align>
+			<font>font13</font>
+			<visible>control.isvisible(1237)+facadeview.filmstrip | facadeview.coverflow</visible>			
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+	</controls>
+</window>

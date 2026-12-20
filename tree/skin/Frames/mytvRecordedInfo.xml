@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>759</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Recorded info Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>100759</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>television header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my tv.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>!Control.HasFocus(2)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>10</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(10)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      				<control>
+        				<type>button</type>
+        				<description>Keep</description>
+        				<id>2</id>
+        				<onright>10</onright>
+        				<onup>17</onup>
+        				<ondown>99</ondown>
+        				<label>1042</label>
+      				</control>
+
+   			</control>
+		</control>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+     		<posX>470</posX>
+      		<posY>255</posY>
+      		<width>725</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Current program title</description>
+      		<type>fadelabel</type>
+      		<id>13</id>
+		<posX>470</posX>
+		<posY>155</posY>
+		<width>720</width>
+      		<label>-</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Current program time</description>
+      		<id>14</id>
+      		<type>label</type>
+      		<label>-</label>
+      		<width>500</width>
+		<posX>470</posX>
+		<posY>200</posY>
+      		<align>left</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+    	  	<description>EPG description</description>
+      		<type>textboxscrollup</type>
+      		<id>15</id>
+      		<posX>470</posX>
+      		<posY>265</posY>
+      		<width>725</width>
+      		<height>330</height>
+      		<label>-</label>
+      		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Genre</description>
+      		<type>label</type>
+      		<id>17</id>
+		<posX>470</posX>
+		<posY>225</posY>
+      		<align>left</align>
+      		<width>600</width>
+      		<label>-</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <import>common.overlay.xml</import>
+  </controls>
+</window>

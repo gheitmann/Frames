@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!-- *** Section Gauges *** -->
+
+		<!-- *** Processor Gauge *** -->
+		<control>
+			<description>Processor Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>150</posY>
+			<width>145</width>
+			<height>130</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#HTPCInfo.ProcessorGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250" delay="500">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Processor Gauge *** -->
+		<control>
+			<description>Processor Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>290</posY>
+			<width>150</width>
+			<label>Processor</label>
+			<align>center</align>
+			<font>font12</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Processor Usage *** -->
+		<control Style="Title14">
+			<description>Processor Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>170</posY>
+			<width>180</width>
+			<label>Usage</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Processor Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>170</posY>
+			<width>380</width>
+			<label>#HTPCInfo.ProcessorUsage%</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Processor Core Count *** -->
+		<control Style="Title14">
+			<description>Processor Core Count Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>200</posY>
+			<width>180</width>
+			<label>Processor(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Processor Core Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>200</posY>
+			<width>380</width>
+			<label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer (#HTPCInfo.ProcessorCurrentClock)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Processor Name *** -->
+		<control Style="Title14">
+			<description>Processor Usage Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>230</posY>
+			<width>180</width>
+			<label>Type</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Processor Core Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>230</posY>
+			<width>380</width>
+			<label>#HTPCInfo.ProcessorVersion</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Memory Gauge *** -->
+		<control>
+			<description>Memory Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>310</posY>
+			<width>145</width>
+			<height>130</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#HTPCInfo.MemoryGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250" delay="500">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Memory Gauge *** -->
+		<control>
+			<description>Memory Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>450</posY>
+			<width>150</width>
+			<label>Memory</label>
+			<align>center</align>
+			<font>font12</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Memory Usage *** -->
+		<control Style="Title14">
+			<description>Memory Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>330</posY>
+			<width>180</width>
+			<label>Usage</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Memory Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>330</posY>
+			<width>380</width>
+			<label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable free)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Pagefile Usage *** -->
+		<control Style="Title14">
+			<description>Pagefile Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>360</posY>
+			<width>180</width>
+			<label>Pagefile Usage</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Pagefile Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>360</posY>
+			<width>380</width>
+			<label>#HTPCInfo.PagefileUsed%</label>
+			<align>left</align>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Memory Size *** -->
+		<control Style="Title14">
+			<description>Memory Size Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>390</posY>
+			<width>180</width>
+			<label>Memory Size</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Memory Size</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>390</posY>
+			<width>380</width>
+			<label>#HTPCInfo.MemoryPhysical</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Drive1 Gauge *** -->
+		<control>
+			<description>Drive1 Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>485</posY>
+			<width>68</width>
+			<height>63</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#HTPCInfo.Drive1Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250" delay="500">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Drive2 Gauge *** -->
+		<control>
+			<description>Drive2 Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>545</posX>
+			<posY>485</posY>
+			<width>68</width>
+			<height>63</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#HTPCInfo.Drive2Gauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250" delay="500">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Drives Gauge *** -->
+		<control>
+			<description>Drives Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>560</posY>
+			<width>150</width>
+			<label>Harddisks</label>
+			<align>center</align>
+			<font>font12</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Drive C Usage *** -->
+		<control Style="Title14">
+			<description>Drive C Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>490</posY>
+			<width>180</width>
+			<label>Drive #HTPCInfo.Drive1Name</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Drive C Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>490</posY>
+			<width>380</width>
+			<label>#HTPCInfo.Drive1PercentUsedSpace% used (#HTPCInfo.Drive1FreeSpace free)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Drive D Usage *** -->
+		<control Style="Title14">
+			<description>Pagefile Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>625</posX>
+			<posY>520</posY>
+			<width>180</width>
+			<label>Drive #HTPCInfo.Drive2Name</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Pagefile Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>830</posX>
+			<posY>520</posY>
+			<width>380</width>
+			<label>#HTPCInfo.Drive2PercentUsedSpace% used (#HTPCInfo.Drive2FreeSpace free)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

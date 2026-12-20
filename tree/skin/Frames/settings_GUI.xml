@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1021</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+		</control>
+
+		<control>
+			<type>group</type>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+      <control>
+        <description>Skin</description>
+        <type>button</type>
+        <id>3</id>
+        <label>300120</label>
+        <onup>17</onup>
+      </control>
+      <control>
+        <description>General</description>
+        <type>button</type>
+        <id>2</id>
+        <label>101016</label>
+      </control>
+      <control>
+        <description>Screen</description>
+        <type>button</type>
+        <id>4</id>
+        <label>6023</label>
+      </control>
+      <control>
+        <description>Screensaver</description>
+        <type>button</type>
+        <id>5</id>
+        <label>102900</label>
+      </control>
+      <control>
+        <description>Thumbnails</description>
+        <type>button</type>
+        <id>6</id>
+        <label>101005</label>
+      </control>
+      <control>
+        <description>OnScreenDisplay</description>
+        <type>button</type>
+        <id>7</id>
+        <label>300121</label>
+      </control>
+      <control>
+        <description>Skip steps</description>
+        <type>button</type>
+        <id>8</id>
+        <label>6024</label>
+      </control>
+      <control>
+        <description>File Menu</description>
+        <type>checkbutton</type>
+        <id>16</id>
+        <posX>99</posX>
+        <posY>368</posY>
+        <label>500</label>
+      </control>
+      <control>
+        <description>File menu pin button</description>
+        <type>button</type>
+        <id>18</id>
+        <label>300059</label>
+        <ondown>99</ondown>
+      </control>
+
+    			</control>
+
+		<!--========================= MENU INFO ============================-->
+
+		<control Style="Label">
+			<description>Skin Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.guiskin.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.info.menu.guiskin.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>General Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.guigeneral.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.info.menu.guigeneral.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Screen Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.screen.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.info.menu.screen.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Screensaver Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.screensaver.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(5)+!string.contains(#SkinTranslation.Translations.info.menu.screensaver.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Thumbnails Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.thumbnails.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(6)+!string.contains(#SkinTranslation.Translations.info.menu.thumbnails.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>OSD Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.osd.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(7)+!string.contains(#SkinTranslation.Translations.info.menu.osd.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Skip steps Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.skipsteps.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(8)+!string.contains(#SkinTranslation.Translations.info.menu.skipsteps.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>File Menu Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.filemenu.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(16)+!string.contains(#SkinTranslation.Translations.info.menu.filemenu.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>File Menu Pin Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.filepin.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(18)+!string.contains(#SkinTranslation.Translations.info.menu.filepin.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+	</control>
+
+   	<control>
+      		<description>General screen image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture background</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>101021</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

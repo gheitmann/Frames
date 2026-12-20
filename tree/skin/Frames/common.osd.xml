@@ -1,0 +1,506 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+	<control>
+		<description>label Subtitle Menu</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1005</posX>
+		<posY>560</posY>
+		<label>293</label>
+		<font>font11</font>
+		<align>center</align>
+		<textcolor>white</textcolor>
+		<visible>Control.HasFocus(218)</visible>
+	</control>
+
+	<control>
+		<description>label Video postionMenu</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1005</posX>
+		<posY>560</posY>
+		<label>291</label>
+		<font>font11</font>
+		<align>center</align>
+		<textcolor>white</textcolor>
+		<visible>Control.HasFocus(220)</visible>
+	</control>
+
+	<control>
+		<description>label audio menu</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1005</posX>
+		<posY>560</posY>
+		<label>292</label>
+		<font>font11</font>
+		<align>center</align>
+		<textcolor>white</textcolor>
+		<visible>Control.HasFocus(221)</visible>
+	</control>
+
+	<control>
+		<description>Mute button</description>
+		<type>button</type>
+		<id>221</id>
+		<posX>950</posX>
+		<posY>570</posY>
+		<width>32</width>
+		<height>27</height>
+		<onleft>990</onleft>
+		<onright>220</onright>
+		<ondown>990</ondown>
+		<onup>990</onup>
+		<textureFocus>osd_audio_focus.png</textureFocus>
+		<textureNoFocus>osd_audio_nofocus.png</textureNoFocus>
+	</control>
+
+	<control>
+		<description>Video Position Menu</description>
+		<type>button</type>
+		<id>220</id>
+		<posX>990</posX>
+		<posY>570</posY>
+		<width>32</width>
+		<height>27</height>
+		<textureFocus>osd_video_focus.png</textureFocus>
+		<textureNoFocus>osd_video_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<font>-</font>
+		<onleft>221</onleft>
+		<onright>218</onright>
+		<onup>990</onup>
+		<ondown>990</ondown>
+	</control>
+
+	<control>
+		<description>Subtitles Menu</description>
+		<type>button</type>
+		<id>218</id>
+		<posX>1030</posX>
+		<posY>570</posY>
+		<width>32</width>
+		<height>27</height>
+		<textureFocus>osd_subtitles_focus.png</textureFocus>
+		<textureNoFocus>osd_subtitles_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<font>-</font>
+		<onleft>220</onleft>
+		<onright>990</onright>
+		<onup>990</onup>
+		<ondown>990</ondown>
+	</control>
+
+	<control>
+		<description>Sub Menu Background (subtitles)</description>
+		<type>image</type>
+		<id>302</id>
+		<posX>880</posX>
+		<posY>339</posY>
+		<width>200</width>
+		<height>161</height>
+		<texture>osd_bg_menu.png</texture>
+		<visible>no</visible>
+	</control>
+
+	<control Style="Label">
+		<description>SubTitles label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>890</posX>
+		<posY>340</posY>
+		<label>293</label>
+		<visible>Control.IsVisible(850)</visible>
+	</control>
+
+	<control>
+		<description>SubTitle Delay label</description>
+		<type>label</type>
+		<id>850</id>
+		<posX>890</posX>
+		<posY>403</posY>
+		<label>303</label>
+		<font>font10</font>
+		<textcolor>60ffffff</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>SubTitle Delay Slider</description>
+		<type>slider</type>
+		<id>800</id>
+		<posX>890</posX>
+		<posY>423</posY>
+		<spintype>float</spintype>
+		<showrange>yes</showrange>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>801</onup>
+		<ondown>802</ondown>
+		<onleft>800</onleft>
+		<onright>800</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>SubTitles On/Off Checkbox</description>
+		<type>checkmark</type>
+		<id>801</id>
+		<posX>890</posX>
+		<posY>368</posY>
+		<label>305</label>
+		<font>font10</font>
+		<textcolor>ffffffff</textcolor>
+		<onup>801</onup>
+		<ondown>800</ondown>
+		<onleft>801</onleft>
+		<onright>803</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Forced Only On/Off Checkbox</description>
+		<type>checkmark</type>
+		<id>803</id>
+		<posX>890</posX>
+		<posY>385</posY>
+		<label>200092</label>
+		<font>font10</font>
+		<textcolor>ffffffff</textcolor>
+		<onup>801</onup>
+		<ondown>800</ondown>
+		<onleft>801</onleft>
+		<onright>803</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Sub Titles List Control</description>
+		<type>listcontrol</type>
+		<id>802</id>
+		<posX>883</posX>
+		<posY>445</posY>
+		<width>193</width>
+		<height>80</height>
+		<font>font10</font>
+		<textureHeight>22</textureHeight>
+		<textXOff>-35</textXOff>
+		<textYOff>0</textYOff>
+		<onleft>802</onleft>
+		<onright>802</onright>
+		<onup>800</onup>
+		<ondown>802</ondown>
+		<visible>no</visible>
+		<spaceBetweenItems>0</spaceBetweenItems>
+	</control>
+
+	<control>
+		<description>Sub Menu Background (volume)</description>
+		<type>image</type>
+		<id>300</id>
+		<posX>680</posX>
+		<posY>349</posY>
+		<width>200</width>
+		<height>151</height>
+		<texture>osd_bg_menu.png</texture>
+		<visible>no</visible>
+	</control>
+
+
+	<control>
+		<description>Sub Menu Background (bookmarks)</description>
+		<type>image</type>
+		<id>303</id>
+		<posX>880</posX>
+		<posY>349</posY>
+		<width>200</width>
+		<height>151</height>
+		<texture>osd_bg_menu.png</texture>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Sub Menu Background (video)</description>
+		<type>image</type>
+		<id>304</id>
+		<posX>870</posX>
+		<posY>218</posY>
+		<width>210</width>
+		<height>282</height>
+		<texture>osd_bg_menu_video.png</texture>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Sub Menu Background (audio)</description>
+		<type>image</type>
+		<id>305</id>
+		<posX>880</posX>
+		<posY>349</posY>
+		<width>200</width>
+		<height>151</height>
+		<texture>osd_bg_menu.png</texture>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Sub Menu Nib</description>
+		<type>image</type>
+		<id>350</id>
+		<texture>-</texture>
+		<visible>no</visible>
+	</control>
+
+	<control Style="Label">
+		<description>Audio label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>890</posX>
+		<posY>350</posY>
+		<label>292</label>
+		<visible>Control.IsVisible(550)</visible>
+	</control>
+
+	<control>
+		<description>Volume Slider</description>
+		<type>slider</type>
+		<id>400</id>
+		<posX>890</posX>
+		<posY>380</posY>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>400</onup>
+		<ondown>550</ondown>
+		<onleft>400</onleft>
+		<onright>400</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>A/v Delay label</description>
+		<type>label</type>
+		<id>550</id>
+		<posX>890</posX>
+		<posY>400</posY>
+		<label>297</label>
+		<font>font10</font>
+		<textcolor>FFFFFFFF</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>A/V Delay Slider</description>
+		<type>slider</type>
+		<id>500</id>
+		<posX>890</posX>
+		<posY>422</posY>
+		<spintype>float</spintype>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>500</onup>
+		<ondown>501</ondown>
+		<onleft>501</onleft>
+		<onright>501</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Audio Stream List Control</description>
+		<type>listcontrol</type>
+		<id>501</id>
+		<posX>883</posX>
+		<posY>442</posY>
+		<width>193</width>
+		<height>80</height>
+		<font>font10</font>
+		<textureHeight>22</textureHeight>
+		<textXOff>-35</textXOff>
+		<textYOff>0</textYOff>
+		<spaceBetweenItems>0</spaceBetweenItems>
+		<onleft>500</onleft>
+		<onright>500</onright>
+		<onup>501</onup>
+		<ondown>501</ondown>
+		<visible>no</visible>
+	</control>
+
+	<control Style="Label">
+		<description>Video label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>880</posX>
+		<posY>219</posY>
+		<label>291</label>
+		<visible>Control.IsVisible(750)</visible>
+	</control>
+
+	<control>
+		<description>Video Position label</description>
+		<type>label</type>
+		<id>750</id>
+		<posX>880</posX>
+		<posY>249</posY>
+		<label>Video Position</label>
+		<font>font10</font>
+		<textcolor>FFFFFFFF</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Video Position Slider</description>
+		<type>slider</type>
+		<id>700</id>
+		<posX>880</posX>
+		<posY>271</posY>
+		<spintype>int</spintype>
+		<showrange>no</showrange>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>700</onup>
+		<ondown>701</ondown>
+		<onleft>700</onleft>
+		<onright>700</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Non-Interleaved Checkbox</description>
+		<type>checkmark</type>
+		<id>701</id>
+		<posX>880</posX>
+		<posY>291</posY>
+		<label>306</label>
+		<font>font10</font>
+		<onup>700</onup>
+		<ondown>702</ondown>
+		<onleft>701</onleft>
+		<onright>701</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>No Cache Checkbox</description>
+		<type>checkmark</type>
+		<id>702</id>
+		<posX>880</posX>
+		<posY>311</posY>
+		<label>431</label>
+		<font>font10</font>
+		<onup>701</onup>
+		<ondown>703</ondown>
+		<onleft>702</onleft>
+		<onright>702</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>Adjust Framerate Checkbox</description>
+		<type>checkmark</type>
+		<id>703</id>
+		<posX>880</posX>
+		<posY>331</posY>
+		<label>343</label>
+		<font>font10</font>
+		<onup>702</onup>
+		<ondown>704</ondown>
+		<onleft>703</onleft>
+		<onright>703</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>brightness label</description>
+		<type>label</type>
+		<id>752</id>
+		<posX>880</posX>
+		<posY>356</posY>
+		<label>464</label>
+		<font>font10</font>
+		<textcolor>FFFFFFFF</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>brightness</description>
+		<type>slider</type>
+		<id>704</id>
+		<posX>875</posX>
+		<posY>376</posY>
+		<spintype>int</spintype>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>703</onup>
+		<ondown>705</ondown>
+		<onleft>704</onleft>
+		<onright>704</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>contrast label</description>
+		<type>label</type>
+		<id>753</id>
+		<posX>880</posX>
+		<posY>396</posY>
+		<label>465</label>
+		<font>font10</font>
+		<textcolor>FFFFFFFF</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>contrast</description>
+		<type>slider</type>
+		<id>705</id>
+		<posX>875</posX>
+		<posY>418</posY>
+		<spintype>int</spintype>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>704</onup>
+		<ondown>706</ondown>
+		<onleft>705</onleft>
+		<onright>705</onright>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>gamma label</description>
+		<type>label</type>
+		<id>754</id>
+		<posX>880</posX>
+		<posY>438</posY>
+		<label>466</label>
+		<font>font10</font>
+		<textcolor>FFFFFFFF</textcolor>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<description>gamma</description>
+		<type>slider</type>
+		<id>706</id>
+		<posX>875</posX>
+		<posY>460</posY>
+		<spintype>int</spintype>
+		<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+		<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+		<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+		<onup>705</onup>
+		<ondown>706</ondown>
+		<onleft>706</onleft>
+		<onright>706</onright>
+		<visible>no</visible>
+	</control>
+
+
+</controls>
+</window>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>20110614</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<id>2011</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+
+		<control Style="Header">
+		<description>plexmedia header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>MyPlexMedia</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>MyPlexMedia header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_MyPlexMedia.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<texture>left_menu_bg.png</texture>
+			<width>350</width>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+				<control>
+					<description>View-As</description>
+					<type>menubutton</type>
+					<id>2</id>
+					<label></label>
+					<onright>50</onright>
+					<onup>17</onup>
+					<ondown>3</ondown>
+					<onleft>2</onleft>
+					<mode>dialoglist</mode>
+					<dialogTitle>792</dialogTitle>
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+				</control>
+			</control>
+		</control>
+	</control>
+
+	<import>common.facade.video.xml</import>
+
+	<control Style="Title14">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>435</width>
+		<label>#selecteditem</label>
+		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<label>#selecteditem</label>
+		<align>center</align>
+		<visible>facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>No image</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>175</posX>
+		<posY>80</posY>
+		<width>205</width>
+		<height>280</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>[facadeview.list|facadeview.album]+!control.hasthumb(500)+Control.HasFocus(50)</visible>
+		<texture>video_nothumb.png</texture>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control> 
+
+	<control>
+		<id>500</id>
+		<type>image</type>
+		<posX>175</posX>
+		<posY>80</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#selectedthumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+ 		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>12</id>
+		<description>TV Progress Bar</description>
+		<type>tvprogress</type>
+		<posX>60</posX>
+		<posY>678</posY>
+		<width>430</width>
+		<height>12</height>
+		<toptexture></toptexture>
+		<TextureOffsetY>24</TextureOffsetY>
+		<bottomtexture>-</bottomtexture>
+		<texturetick>-</texturetick>
+		<lefttexture>-</lefttexture>
+		<midtexture>-</midtexture>
+		<righttexture>-</righttexture>
+		<logotexture>-</logotexture>
+		<fillbackgroundtexture>-</fillbackgroundtexture>
+		<fillbgxoff>17</fillbgxoff>
+		<fillbgyoff>12</fillbgyoff>
+		<filltexture1>osd_progress_mid.png</filltexture1>
+		<filltexture2>osd_progress_mid_orange.png</filltexture2>
+		<filltexture3>osd_progress_mid_red.png</filltexture3>
+		<fillheight>8</fillheight>
+		<label>#TV.Record.percent1</label>
+		<label1>#TV.Record.percent2</label1>
+		<label2>#TV.Record.percent3</label2>
+		<startlabel/>
+		<endlabel>-</endlabel>
+		<toplabel></toplabel>
+		<font>font12</font>
+		<visible>Control.HasText(121212)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+		<textcolor></textcolor>
+	</control>
+	<control>
+		<description>my label</description>
+		<type>label</type>
+		<id>121212</id>
+		<posX>60</posX>
+		<posY>630</posY>
+		<label>#MyPlexMedia.Buffering.State</label>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:59cc585f-cc36-4316-b5a2-477200b95d8b</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.59cc585f-cc36-4316-b5a2-477200b95d8b.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+</controls>
+</window>

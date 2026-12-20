@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>79800</id>
+<defaultcontrol>10</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<colordiffuse>60ffffff</colordiffuse>
+		<width>1280</width>
+		<height>720</height>
+		<texture>black.png</texture>
+	</control>
+	<control>
+		<id>0</id>
+		<description>Dialog Headline Background</description>
+		<type>image</type>
+		<posX>390</posX>
+		<posY>280</posY>
+		<width>500</width>
+		<height>160</height>
+		<texture>dialog_background.png</texture>
+	</control>
+	<control>
+		<id>0</id>
+		<description>Dialog Headline Logo</description>
+		<type>image</type>
+		<posX>845</posX>
+		<posY>286</posY>
+		<width>30</width>
+		<height>30</height>
+		<texture>osd_info_button_focus.png</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title14">
+		<id>10</id>
+		<description>Dialog Headline</description>
+		<type>label</type>
+		<posX>440</posX>
+		<posY>287</posY>
+		<width>430</width>
+		<label>#MediaTip.Headline</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>11</id>
+		<description>Dialog Headline Image</description>
+		<type>image</type>
+		<posX>400</posX>
+		<posY>284</posY>
+		<width>35</width>
+		<height>35</height>
+		<texture>#MediaTip.HeadlineImage</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+	<control>
+		<id>20</id>
+		<description>Line 1</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>323</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.FileName (#MediaTip.FileSize), #MediaTip.Date</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>21</id>
+		<description>Line 2</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>345</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionTrack #MediaTip.Track - #MediaTip.DescriptionTitle: #MediaTip.Title, #MediaTip.DescriptionAlbum: #MediaTip.Album</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>22</id>
+		<description>Line 3</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>367</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionArtist: #MediaTip.Artist, #MediaTip.DescriptionYear: #MediaTip.Year</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>23</id>
+		<description>Line 4</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>389</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionGenre: #MediaTip.Genre</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>24</id>
+		<description>Line 5</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>411</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>Audio: #MediaTip.AudioCodec, #MediaTip.AudioType, #MediaTip.AudioBitRate, #MediaTip.AudioSamplingRate</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>25</id>
+		<description>Cover</description>
+		<type>image</type>
+		<posX>402</posX>
+		<posY>340</posY>
+		<width>75</width>
+		<height>75</height>
+		<texture>#MediaTip.Cover</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<align>center</align>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+	<control>
+		<id>26</id>
+		<description>Case</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>346</posY>
+		<width>9</width>
+		<height>19</height>
+		<texture>-</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>30</id>
+		<description>Line 1</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>323</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.FileName (#MediaTip.FileSize), #MediaTip.Date</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>31</id>
+		<description>Line 2</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>345</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionTitle: #MediaTip.Title</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>32</id>
+		<description>Line 3</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>367</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>Audio: #MediaTip.AudioCodec, #MediaTip.AudioType, #MediaTip.AudioBitRate, #MediaTip.AudioSamplingRate</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>33</id>
+		<description>Line 4</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>389</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>Video: #MediaTip.VideoCodec, #MediaTip.VideoBitRate, #MediaTip.FrameRate, #MediaTip.Resolution</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>34</id>
+		<description>Line 5</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>411</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionGeometry: #MediaTip.Geometry, #MediaTip.Dimension, #MediaTip.AspectRatio</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>35</id>
+		<description>Cover</description>
+		<type>image</type>
+		<posX>402</posX>
+		<posY>330</posY>
+		<width>75</width>
+		<height>95</height>
+		<texture>#MediaTip.Cover</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+	<control>
+		<id>36</id>
+		<description>Case</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>367</posY>
+		<width>16</width>
+		<height>23</height>
+		<texture>-</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>40</id>
+		<description>Line 1</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>323</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.FileName (#MediaTip.FileSize), #MediaTip.Date</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>41</id>
+		<description>Line 2</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>345</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionDimension: #MediaTip.Dimension, #MediaTip.DescriptionOrientation: #MediaTip.Orientation</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>42</id>
+		<description>Line 3</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>367</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionCameraModel: #MediaTip.CameraModel, #MediaTip.CameraEquipment</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>43</id>
+		<description>Line 4</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>389</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionFStop: #MediaTip.FStop, #MediaTip.DescriptionShutterSpeed: #MediaTip.ShutterSpeed, #MediaTip.DescriptionMeteringMode: #MediaTip.MeteringMode, #MediaTip.DescriptionFlashMode: #MediaTip.FlashMode</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>44</id>
+		<description>Line 5</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>411</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionExposureTime: #MediaTip.ExposureTime, #MediaTip.DescriptionExposureCompensation: #MediaTip.ExposureCompensation</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>46</id>
+		<description>Case</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>351</posY>
+		<width>13</width>
+		<height>14</height>
+		<texture>-</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>45</id>
+		<description>Cover</description>
+		<type>image</type>
+		<posX>402</posX>
+		<posY>340</posY>
+		<width>75</width>
+		<height>75</height>
+		<texture>#MediaTip.Cover</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+	<control>
+		<id>50</id>
+		<description>Line 1</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>323</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DirectoryName (#MediaTip.Date)</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>51</id>
+		<description>Line 2</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>345</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionDirectorySize: #MediaTip.DirectorySize</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>52</id>
+		<description>Line 3</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>367</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.DescriptionDirectoryFileCount: #MediaTip.DirectoryFileCount</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>53</id>
+		<description>Line 4</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>389</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label/>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>54</id>
+		<description>Line 5</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>411</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label/>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>56</id>
+		<description>Case</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>348</posY>
+		<width>16</width>
+		<height>17</height>
+		<texture>-</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>55</id>
+		<description>Cover</description>
+		<type>image</type>
+		<posX>402</posX>
+		<posY>340</posY>
+		<width>75</width>
+		<height>75</height>
+		<texture>#MediaTip.Cover</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+	<control>
+		<id>60</id>
+		<description>Line 1</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>323</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.Station</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>61</id>
+		<description>Line 2</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>345</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label>#MediaTip.Title</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>62</id>
+		<description>Line 3</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>367</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label/>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>63</id>
+		<description>Line 4</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>389</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label/>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>64</id>
+		<description>Line 5</description>
+		<type>fadelabel</type>
+		<posX>485</posX>
+		<posY>411</posY>
+		<width>395</width>
+		<font>font11</font>
+		<label/>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>66</id>
+		<description>Case</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>350</posY>
+		<width>16</width>
+		<height>15</height>
+		<texture>-</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>65</id>
+		<description>Cover</description>
+		<type>image</type>
+		<posX>402</posX>
+		<posY>340</posY>
+		<width>75</width>
+		<height>75</height>
+		<texture>#MediaTip.Cover</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+</controls>
+</window>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87274</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentmodule:#Trakt.Translation.GeneralSettings.Label</define>
+  <define>#selecteditem:#highlightedbutton</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onleft:9997</define>
+  <controls>
+
+	<import>Trakt.Common.xml</import>
+	<import>common.time.xml</import>
+
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>540</posX>
+		<posY>220</posY>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1)</layout>
+
+		<control>
+			<description>Download Fanart</description>
+			<type>checkbutton</type>
+			<id>2</id>
+			<label>#Trakt.Translation.DownloadFanart.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<width>600</width>
+			<onup>4</onup>
+			<ondown>3</ondown>
+		</control>
+		<control>
+			<description>Download FullSize Fanart</description>
+			<type>checkbutton</type>
+			<id>3</id>
+			<label>#Trakt.Translation.DownloadFullSizeFanart.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<width>600</width>
+			<onup>2</onup>
+			<ondown>4</ondown>
+		</control>
+		<control>
+			<description>Get Friend Requests on startup</description>
+			<type>checkbutton</type>
+			<id>4</id>
+			<label>#Trakt.Translation.GetFriendRequestsOnStartup.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<width>600</width>
+			<onup>3</onup>
+			<ondown>5</ondown>
+		</control>
+		<control>
+			<description>Create Moving Pictures Categories</description>
+			<type>checkbutton</type>
+			<id>5</id>
+			<width>600</width>
+			<label>#Trakt.Translation.CreateMovingPicturesCategories.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<onup>4</onup>
+			<ondown>6</ondown>
+		</control>
+		<control>
+			<description>Create Moving Pictures Filters</description>
+			<type>checkbutton</type>
+			<id>6</id>
+			<width>600</width>
+			<label>#Trakt.Translation.CreateMovingPicturesFilters.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<onup>5</onup>
+			<ondown>9</ondown>
+		</control>
+		<control>
+			<description>Create My Films Filters</description>
+			<type>checkbutton</type>
+			<id>9</id>
+			<width>600</width>
+			<label>#Trakt.Translation.CreateMyFilmsFilters.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<onup>6</onup>
+			<ondown>7</ondown>
+		</control>
+		<control>
+			<description>Show Rate Dialog On Watched</description>
+			<type>checkbutton</type>
+			<id>7</id>
+			<width>600</width>
+			<label>#Trakt.Translation.ShowRateDialogOnWatched.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<onup>9</onup>
+			<ondown>8</ondown>
+		</control>
+		<control>
+			<description>Sync Ratings</description>
+			<type>checkbutton</type>
+			<id>8</id>
+			<width>600</width>
+			<label>#Trakt.Translation.SettingSyncRatingsName.Label</label>
+			<onleft>#defaultcontrol.onleft</onleft>
+			<onup>7</onup>
+			<ondown>2</ondown>
+		</control>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+  </controls>
+</window>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2901</id>
+  <defaultcontrol>990</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+	<control>
+		<description>OSD background</description>
+		<type>image</type>
+		<id>992</id>
+		<posX>200</posX>
+		<posY>502</posY>
+		<width>880</width>
+		<height>146</height>
+		<texture>osd_bg.png</texture>
+	</control>
+
+	<control>
+		<description>Preview image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>516</posY>
+		<width>100</width>
+		<height>80</height>
+		<texture>#Youtube.fm.NowPlaying.Artist.Image</texture>
+		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+	</control>
+
+	<control>
+		<description>OSD logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1018</posX>
+		<posY>510</posY>
+		<width>50</width>
+		<height>40</height>
+		<texture>hover_youtubefm.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+	<control Style="Title16">
+		<type>label</type>
+		<id>0</id>
+		<description>time</description>
+		<posX>890</posX>
+		<posY>532</posY>
+		<width>144</width>
+		<align>center</align>
+		<label>#time</label>
+	</control>
+
+	<control Style="Title16">
+		<description>Artist / Video Title</description>
+		<id>0</id>
+		<type>fadelabel</type>
+		<width>535</width>
+		<height>24</height>
+		<posX>335</posX>
+		<posY>514</posY>
+		<label>#Play.Current.Title</label>
+	</control>
+
+	<control>
+		<description>Playing Next Label</description>
+		<id>0</id>
+		<type>label</type>
+		<width>550</width>
+		<height>24</height>
+		<posX>335</posX>
+		<posY>545</posY>
+		<label>#(L(790)) #Youtube.fm.Next.Artist.Name - #Youtube.fm.Next.Video.Title</label>
+		<font>font13</font>
+	</control>
+
+	<control>
+		<description>Plot</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<posX>350</posX>
+		<posY>245</posY>
+		<width>580</width>
+		<height>205</height>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+		<label>#Play.Current.Plot</label>
+	</control>
+
+	<control>
+		<description>Info bg</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>340</posX>
+		<posY>200</posY>
+		<width>600</width>
+		<height>300</height>
+		<texture>osd_bg_info.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Info logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>890</posX>
+		<posY>208</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Info Menu focus</description>
+		<type>button</type>
+		<id>991</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<textureFocus>osd_info_button_focus.png</textureFocus>
+		<textureNoFocus>osd_info_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<font>-</font>
+		<onleft>991</onleft>
+		<onright>991</onright>
+		<onup>990</onup>
+		<ondown>990</ondown>
+	</control>
+
+	<control>
+		<description>Info focus</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Trigger button</description>
+		<posY>584</posY>
+		<type>button</type>
+		<id>990</id>
+		<label>-</label>
+		<textureFocus>-</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<onup>991</onup>
+		<ondown>991</ondown>
+		<onright>221</onright>
+		<onleft>991</onleft>
+	</control>
+
+	<control>
+		<description>HD Logo</description>
+		<type>image</type>
+		<id>0</id>
+      		<posX>360</posX>
+      		<posY>464</posY>
+		<width>70</width>
+		<height>40</height> 
+		<keepaspectratio>yes</keepaspectratio>                    
+		<texture>Logos\hd.png</texture>	  
+		<visible>string.equals(#Youtube.fm.NowPlaying.Video.IsHD, True)+[[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]]</visible>
+      		<align>center</align>      	        
+	</control>
+
+	<control>
+		<description>SD Logo</description>
+		<type>image</type>
+		<id>0</id>
+      		<posX>360</posX>
+      		<posY>464</posY>
+		<width>70</width>
+		<height>40</height>
+		<keepaspectratio>yes</keepaspectratio>                    
+		<texture>Logos\sd.png</texture>	  
+		<visible>!string.equals(#Youtube.fm.NowPlaying.Video.IsHD, True)+[[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]]</visible>
+      		<align>center</align>      	        
+	</control>
+
+	<control>
+		<description>IsDownloaded Logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>890</posX>
+		<posY>465</posY>
+		<width>30</width>
+		<height>30</height>
+		<keepaspectratio>yes</keepaspectratio>                                    
+		<texture>download_button_focus.png</texture>
+		<visible>string.equals(#Youtube.fm.NowPlaying.Video.IsDownloaded, True)+[[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]]</visible>
+      		<align>center</align>      	        
+	</control>
+
+	<control>
+		<description>Downloading Notification Logo</description>
+		<type>image</type>
+		<id>0</id>
+      		<posX>890</posX>
+      		<posY>465</posY>
+		<width>30</width>
+		<height>30</height>                       
+		<texture>download_button_nofocus.png</texture>	  
+		<visible>string.equals(#Youtube.fm.IsDownloading, true )+[[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]]</visible>
+		<animation effect="zoom" start="100,100" end="108,108" time="500" condition="true" pulse="true">conditional</animation>
+      		<align>center</align>              
+	</control>
+
+	<control>
+		<description>Star Rating Value</description>
+		<type>imagelist</type>
+		<id>1</id>
+		<posX>740</posX>
+		<posY>578</posY>
+		<width>185</width>
+		<height>18</height>
+		<textureWidth>16</textureWidth>
+		<textureHeight>14</textureHeight>
+	<subitems>
+		<subitem>stargrey.png</subitem>
+		<subitem>starblue.png</subitem>
+	</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>10</imagesToDraw>
+		<percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.progressbar.video.xml</import>
+	<import>common.osd.xml</import>
+
+  </controls>
+</window>

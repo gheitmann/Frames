@@ -1,0 +1,538 @@
+{
+  "skin": "C:\\OpenCode\\Frames\\tree\\skin\\Frames",
+  "blocking": [],
+  "warnings": [
+    {
+      "kind": "duplicate-id",
+      "id": "1",
+      "files": [
+        "argus_home.xml",
+        "mytvhomeserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "30",
+      "files": [
+        "argus_radiohome.xml",
+        "myradio.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "510",
+      "files": [
+        "mymusicplayingnow.xml",
+        "mymusicplayingnowanvu.xml",
+        "mymusicplayingnowledvu.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "600",
+      "files": [
+        "argus_tvguide.xml",
+        "mytvguide.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "603",
+      "files": [
+        "argus_recordedtv2.xml",
+        "mytvrecordedtv.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "748",
+      "files": [
+        "argus_programinfo2.xml",
+        "mytvprogram.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "762",
+      "files": [
+        "argus_radioguide.xml",
+        "myradioguide.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "2901",
+      "files": [
+        "videoosd.xml",
+        "youtubeosd.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "5681",
+      "files": [
+        "mp-mytorrents_torrentlog.xml",
+        "mp-mytorrents_torrentrss.xml",
+        "mp-mytorrents_torrentsearch.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "10099",
+      "files": [
+        "mynetflix.xml",
+        "mynetflixdetails.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "16002",
+      "files": [
+        "geckobrowser.xml",
+        "webbrowser.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "87262",
+      "files": [
+        "trakt.recommendations.shows.xml",
+        "trakt.related.shows.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "87263",
+      "files": [
+        "trakt.recommendations.movies.xml",
+        "trakt.related.movies.xml"
+      ]
+    },
+    {
+      "kind": "missing-window",
+      "id": "18",
+      "reference_file": "settingsosd.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "701",
+      "reference_file": "settings_recording.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "702",
+      "reference_file": "settings_tvsort.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "706",
+      "reference_file": "settings_tvepg.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "707",
+      "reference_file": "settings_tvepg_select.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "761",
+      "reference_file": "dialogtvguide.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1972",
+      "reference_file": "veracontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1973",
+      "reference_file": "veradialogdevicecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1974",
+      "reference_file": "veradialogactiontrigger.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1975",
+      "reference_file": "veradialogscenecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1987",
+      "reference_file": "videosearch.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2006",
+      "reference_file": "musicvisualisation.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2022",
+      "reference_file": "dialoguserrating.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2102",
+      "reference_file": "mp-mytorrents.dialogchecklist.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3004",
+      "reference_file": "volumeoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3013",
+      "reference_file": "mynotifier.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3355",
+      "reference_file": "apodplugin.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3356",
+      "reference_file": "bingimage.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3359",
+      "reference_file": "screencontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3362",
+      "reference_file": "volumecontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "3363",
+      "reference_file": "voicememo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "4756",
+      "reference_file": "mytranslator.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "4855",
+      "reference_file": "wifimanager.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "6799",
+      "reference_file": "tvgemist_main.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7970",
+      "reference_file": "mailtip.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7978",
+      "reference_file": "worldclock.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7979",
+      "reference_file": "worldnews.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7981",
+      "reference_file": "worldplaces.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7983",
+      "reference_file": "powercontrol.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "7991",
+      "reference_file": "myfilmsactorsinfo.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "8888",
+      "reference_file": "musicmenu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9533",
+      "reference_file": "mymplayer.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9548",
+      "reference_file": "axiscameras.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "9817",
+      "reference_file": "tvseries.artworkchooser.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "56345",
+      "reference_file": "mptransmission.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "56348",
+      "reference_file": "mptransmission.details.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "79700",
+      "reference_file": "mailtipoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "79770",
+      "reference_file": "worldweatherlite.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "79810",
+      "reference_file": "worldplacesoverlay.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87100",
+      "reference_file": "trakt.popular.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87101",
+      "reference_file": "trakt.popular.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87102",
+      "reference_file": "trakt.popular.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87279",
+      "reference_file": "trakt.settings.accountauth.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87500",
+      "reference_file": "trakt.tv.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87501",
+      "reference_file": "trakt.movies.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87502",
+      "reference_file": "trakt.lists.menu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87600",
+      "reference_file": "trakt.person.summary.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87601",
+      "reference_file": "trakt.person.credits.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87602",
+      "reference_file": "trakt.person.credits.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87603",
+      "reference_file": "trakt.credits.movie.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87604",
+      "reference_file": "trakt.credits.show.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87605",
+      "reference_file": "trakt.anticipated.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87606",
+      "reference_file": "trakt.anticipated.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87607",
+      "reference_file": "trakt.boxoffice.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87700",
+      "reference_file": "trakt.calendar.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87701",
+      "reference_file": "trakt.userfavorite.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87702",
+      "reference_file": "trakt.userfavorite.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87703",
+      "reference_file": "trakt.favorited.movies.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "87704",
+      "reference_file": "trakt.favorited.shows.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "97654",
+      "reference_file": "settings_extras.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "99555",
+      "reference_file": "myvideoimporter.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "99991",
+      "reference_file": "trakt.pincodedialog.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "181966",
+      "reference_file": "dlcentral.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "426144",
+      "reference_file": "mypipes.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1234711",
+      "reference_file": "myhexxagon.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "2821976",
+      "reference_file": "shortcuter.navigator.dialogmenu.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "22031923",
+      "reference_file": "myyahtzee.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "22031969",
+      "reference_file": "myconnect4.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "28111966",
+      "reference_file": "dlcentral.status.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "32647501",
+      "reference_file": "myfrustration.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "165654465",
+      "reference_file": "clickfinderprogramguide.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544651",
+      "reference_file": "clickfinderprogramguidesetting.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544652",
+      "reference_file": "clickfinderprogramguidedetail.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544653",
+      "reference_file": "clickfinderprogramguideitems.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544654",
+      "reference_file": "clickfinderprogramguidecategories.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544655",
+      "reference_file": "clickfinderprogramguidedialogselect2.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544656",
+      "reference_file": "clickfinderprogramguidehighlights.xml"
+    },
+    {
+      "kind": "missing-window",
+      "id": "1656544657",
+      "reference_file": "clickfinderprogramguideepisodepreview.xml"
+    }
+  ],
+  "unresolved_textures": {
+    "BBCWeather\\overlay.png": [
+      "BBCWeather.xml"
+    ],
+    "MyAnime3/anime3_ex_48.png": [
+      "Anime3_Main.xml"
+    ],
+    "MyAnime3/anime3_heart1_48.png": [
+      "Anime3_Main.xml"
+    ],
+    "WMprogressDummy.png": [
+      "MyWorldMap.xml"
+    ],
+    "empty.png": [
+      "references.xml"
+    ],
+    "emtpy.png": [
+      "references.xml"
+    ],
+    "play_disabled.png": [
+      "youtubeinfoex.xml"
+    ],
+    "play_enabled.png": [
+      "youtubeinfoex.xml"
+    ]
+  },
+  "unknown_fonts": {},
+  "counts": {
+    "xml": 402,
+    "window_ids": 284,
+    "fonts": 12,
+    "unresolved_textures": 8,
+    "unknown_fonts": 0,
+    "blocking": 0,
+    "warnings": 91
+  }
+}

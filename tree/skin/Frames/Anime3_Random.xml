@@ -1,0 +1,1085 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>6116</id>
+  <defaultcontrol>801</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+	
+    <control>
+      <type>label</type>
+      <description>Random Series</description>
+      <id>1551</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	
+	<control>
+      <type>label</type>
+      <description>Random Episode</description>
+      <id>1552</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>false</visible>
+    </control>
+	
+	<control>
+      <type>label</type>
+      <description>No Data</description>
+      <id>1553</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>5</width>
+      <label>
+      </label>
+      <visible>true</visible>
+    </control>
+	
+
+		<!-- ********************** BACKGROUNDS************************************** -->
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+
+	  <!-- ************************** TOP BAR ***********************************-->
+
+	<control Style="Header">
+		<description>MyAnime header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>My Anime 3</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>MyAnime header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_My Anime3.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<type>label</type>
+		<description>Random Label</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<label>Random Series</label>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<type>label</type>
+		<description>Random Label</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<label>Random Episode</label>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<type>label</type>
+		<description>Random Status</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<label>#Anime3.Random.Status</label>
+		<visible>Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>390</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<!--  ************** HIDDEN MENU *****************  -->
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>901</defaultcontrol>
+		<onexit>801</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(801)+!Control.HasFocus(802)+!Control.HasFocus(803)+!Control.HasFocus(804)+!Control.HasFocus(805)+!Control.HasFocus(806)+!Control.HasFocus(807)+!Control.HasFocus(808)+!Control.HasFocus(810)+!Control.HasFocus(821)+!Control.HasFocus(822)+!Control.HasFocus(823)+!Control.HasFocus(824)+!Control.HasFocus(825)+!Control.HasFocus(826)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(801)+!Control.HasFocus(802)+!Control.HasFocus(803)+!Control.HasFocus(804)+!Control.HasFocus(805)+!Control.HasFocus(806)+!Control.HasFocus(807)+!Control.HasFocus(808)+!Control.HasFocus(810)+!Control.HasFocus(821)+!Control.HasFocus(822)+!Control.HasFocus(823)+!Control.HasFocus(824)+!Control.HasFocus(825)+!Control.HasFocus(826)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(801)+!Control.HasFocus(802)+!Control.HasFocus(803)+!Control.HasFocus(804)+!Control.HasFocus(805)+!Control.HasFocus(806)+!Control.HasFocus(807)+!Control.HasFocus(808)+!Control.HasFocus(810)+!Control.HasFocus(821)+!Control.HasFocus(822)+!Control.HasFocus(823)+!Control.HasFocus(824)+!Control.HasFocus(825)+!Control.HasFocus(826)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+		  <control>
+				<description>Random Series</description>
+				<type>button</type>
+				<id>901</id>
+				<label>Random Series</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>925</onup>
+				<ondown>902</ondown>
+			</control>
+			<control>
+				<description>Random Episode</description>
+				<type>button</type>
+				<id>902</id>
+				<label>Random Episode</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>901</onup>
+				<ondown>920</ondown>
+			</control>
+
+			<control>
+				<description>Continue Watching</description>
+				<type>button</type>
+				<id>920</id>
+				<label>Continue Watching</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>902</onup>
+				<ondown>921</ondown>
+			</control>
+			<control>
+				<description>Utilities</description>
+				<type>button</type>
+				<id>921</id>
+				<label>Utilities</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>920</onup>
+				<ondown>922</ondown>
+			</control>
+			<control>
+				<description>Calendar</description>
+				<type>button</type>
+				<id>922</id>
+				<label>Calendar</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>921</onup>
+				<ondown>923</ondown>
+			</control>
+			<control>
+				<description>Downloads</description>
+				<type>button</type>
+				<id>923</id>
+				<label>Downloads</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>922</onup>
+				<ondown>925</ondown>
+			</control>
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>925</id>
+				<label>Recommendations</label>
+				<onleft>801</onleft>
+				<onright>801</onright>
+				<onup>923</onup>
+				<ondown>901</ondown>
+			</control>
+		</control>
+	  </control>
+	</control>
+	
+	
+	
+    <!-- *****************************************  SELECTED SERIES POSTER  ***************************************************************** -->
+	
+	
+	<control>
+		<description>Cover Art</description>
+		<type>image</type>
+		<id>0</id>
+      		<posX>90</posX>
+      		<posY>70</posY>
+      		<width>290</width>
+      		<height>270</height>
+		<texture>#Anime3.Random.Series.Poster</texture>
+		<visible>[Control.IsVisible(1551)|Control.IsVisible(1552)]+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	
+	 <!--  ************** SELECTED SERIES - for series *****************  -->
+
+	  <control Style="Title16">
+		<type>label</type>
+		<description>Series Title</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>150</posY>
+		<label>369</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>fadelabel</type>
+		<description>Series Title Value</description>
+		<id>640</id>
+		<posX>670</posX>
+		<posY>150</posY>
+		<font>font16bold</font>
+      		<width>540</width>
+		<label>#Anime3.Random.Series.Title</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<description>Last Watched label</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>180</posY>
+		<label>Last Watched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Last Watched Value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>180</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Series.LastWatched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<description>Episodes Watched</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>205</posY>
+		<label>Episodes Watched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Episodes Watched Value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>205</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Series.EpisodesWatched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<description>Episodes Unwatched</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>230</posY>
+		<label>Episodes Unwatched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Episodes Unwatched Value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>230</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Series.EpisodesUnwatched</label>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>255</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Episode Plot</description>
+      		<type>textboxscrollup</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>260</posY>
+      		<width>730</width>
+      		<height>220</height>
+     		<label>#Anime3.Random.Series.Description</label>
+		<scrollStartDelaySec>3</scrollStartDelaySec>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	
+	<!--  ************** SELECTED SERIES - for episode *****************  -->
+
+	  <control Style="Title16">
+		<type>label</type>
+		<description>Series Title</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>150</posY>
+		<label>369</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>fadelabel</type>
+		<description>Series Title Value</description>
+		<id>640</id>
+		<posX>670</posX>
+		<posY>150</posY>
+		<font>font16bold</font>
+      		<width>540</width>
+		<label>#Anime3.Random.Series.Title</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<description>Last Watched label</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>210</posY>
+		<label>Last Watched</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Last Watched Value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>210</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Series.LastWatched</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Title14">
+		<type>label</type>
+		<description>episode label</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>180</posY>
+		<label>Episode</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Episode Title</description>
+		<id>640</id>
+		<posX>670</posX>
+		<posY>180</posY>
+		<width>540</width>
+		<font>font14bold</font>
+		<label>#Anime3.Random.Episode.Title</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+<!--	<control>
+            	<description>Default Episode Thumb</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>750</posX>
+            	<posY>150</posY>            
+            	<width>303</width>
+		<height>170</height>
+            	<texture>defaultepisodethumb.png</texture>
+            	<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<description>Big Episode Thumb</description>
+            	<type>image</type>
+            	<id>67</id>
+            	<posX>750</posX>
+            	<posY>150</posY>            
+            	<width>303</width>
+		<height>170</height>
+            	<keepaspectratio>yes</keepaspectratio>
+            	<zoom>yes</zoom>            
+            	<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<texture>#Anime3.Random.Episode.Image</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>-->
+	
+	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>285</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Episode Plot</description>
+      		<type>textboxscrollup</type>
+      		<id>631</id>
+      		<posX>470</posX>
+      		<posY>290</posY>
+      		<width>730</width>
+      		<height>190</height>
+     		<label>#Anime3.Random.Episode.Overview</label>
+		<scrollStartDelaySec>3</scrollStartDelaySec>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+	
+	<control Style="Label">
+		<type>label</type>
+		<description>Aired label</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>235</posY>
+		<label>Aired</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Aired Value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>235</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Episode.AirDate</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<description>Run Time label</description>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>260</posY>
+		<label>Run Time</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<description>Run Time value</description>
+		<id>0</id>
+		<posX>670</posX>
+		<posY>260</posY>
+		<width>540</width>
+		<label>#Anime3.Random.Episode.RunTime</label>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>Logos</description>
+		<id>0</id>
+		<posX>36</posX>
+		<posY>664</posY>
+		<width>440</width>
+		<height>41</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>#Anime3.Random.Episode.Logos</texture>
+		<spaceBetweenItems>0</spaceBetweenItems>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	
+	<!--  ************** TOOL BAR - Shared *****************  -->
+
+
+	<control>
+		<description>Try Again</description>
+		<type>button</type>
+		<id>801</id>
+		<label>Try Again</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>384</posY>
+		<onleft>901</onleft>
+		<onright>801</onright>
+		<visible allowhiddenfocus="true">!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<posX>95</posX>
+		<posY>389</posY>
+		<width>24</width>
+		<height>24</height>
+		<texture>MyAnime3/anime3_dice.png</texture>
+		<visible>!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<description>Filter Details</description>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<textcolor>ffb1b1b1</textcolor>
+		<label>#Anime3.Random.CombinedFilterDetails</label>
+		<visible>[Control.IsVisible(1551)|Control.IsVisible(1552)]+!Control.IsVisible(1553)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	
+	<!--  ************** TOOL BAR - Episode *****************  -->
+	
+	<control>
+		<description>Play Episode</description>
+		<type>button</type>
+		<id>825</id>
+		<label>Play Episode</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>350</posY>
+		<onleft>901</onleft>
+		<onright>825</onright>
+		<onup>825</onup>
+		<ondown>801</ondown>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<posX>95</posX>
+		<posY>355</posY>
+		<width>24</width>
+		<height>24</height>
+		<texture>play_button_focus.png</texture>
+		<visible>Control.IsVisible(1552)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Watched</description>
+		<type>checkbutton</type>
+		<id>821</id>
+		<label>Watched</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>418</posY>
+		<onleft>901</onleft>
+		<onright>821</onright>
+		<onup>801</onup>
+		<ondown>822</ondown>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Unwatched</description>
+		<type>checkbutton</type>
+		<id>822</id>
+		<label>Unwatched</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>452</posY>
+		<onleft>901</onleft>
+		<onright>822</onright>
+		<onup>821</onup>
+		<ondown>823</ondown>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Add Category</description>
+		<type>button</type>
+		<id>823</id>
+		<label>Add Category</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>486</posY>
+		<onleft>901</onleft>
+		<onright>823</onright>
+		<onup>822</onup>
+		<ondown>824</ondown>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Clear Categories</description>
+		<type>button</type>
+		<id>824</id>
+		<label>Clear Categories</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>520</posY>
+		<onleft>901</onleft>
+		<onright>824</onright>
+		<onup>823</onup>
+		<ondown>826</ondown>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Category All/Any</description>
+		<type>button</type>
+		<id>826</id>
+		<label>Categories: #Anime3.Random.Episode.CategoryType</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>554</posY>
+		<onleft>901</onleft>
+		<onright>826</onright>
+		<onup>824</onup>
+		<ondown>826</ondown>
+		<visible>Control.IsVisible(1552)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>485</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(1552)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Episode Categories</description>
+      		<type>textboxscrollup</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>490</posY>
+      		<width>730</width>
+      		<height>50</height>
+     		<label>#Anime3.Random.Episode.Categories</label>
+		<scrollStartDelaySec>3</scrollStartDelaySec>
+		<visible>Control.IsVisible(1552)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+	
+	
+	<!--  ************** TOOL BAR - Series *****************  -->
+	
+	<control>
+		<description>View Episode List</description>
+		<type>button</type>
+		<id>810</id>
+		<label>View Episode List</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>350</posY>
+		<onleft>901</onleft>
+		<onright>810</onright>
+		<onup>810</onup>
+		<ondown>801</ondown>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<posX>95</posX>
+		<posY>355</posY>
+		<width>24</width>
+		<height>24</height>
+		<texture>MyAnime3/anime3_episodelist.png</texture>
+		<visible>Control.IsVisible(1551)+!Control.IsVisible(1553)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Fully Watched</description>
+		<type>checkbutton</type>
+		<id>802</id>
+		<label>Fully Watched</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>418</posY>
+		<onleft>901</onleft>
+		<onright>802</onright>
+		<onup>801</onup>
+		<ondown>803</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Unwatched</description>
+		<type>checkbutton</type>
+		<id>803</id>
+		<label>Unwatched</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>452</posY>
+		<onleft>901</onleft>
+		<onright>803</onright>
+		<onup>802</onup>
+		<ondown>804</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Partially Watched</description>
+		<type>checkbutton</type>
+		<id>804</id>
+		<label>Partially Watched</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>486</posY>
+		<onleft>901</onleft>
+		<onright>804</onright>
+		<onup>803</onup>
+		<ondown>805</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Complete Only</description>
+		<type>checkbutton</type>
+		<id>805</id>
+		<label>Complete Only</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>520</posY>
+		<onleft>901</onleft>
+		<onright>805</onright>
+		<onup>804</onup>
+		<ondown>806</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Add Category</description>
+		<type>button</type>
+		<id>806</id>
+		<label>Add Category</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>554</posY>
+		<onleft>901</onleft>
+		<onright>806</onright>
+		<onup>805</onup>
+		<ondown>807</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Clear Categories</description>
+		<type>button</type>
+		<id>807</id>
+		<label>Clear Categories</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>588</posY>
+		<onleft>901</onleft>
+		<onright>807</onright>
+		<onup>806</onup>
+		<ondown>808</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Category All/Any</description>
+		<type>button</type>
+		<id>808</id>
+		<label>Categories: #Anime3.Random.Series.CategoryType</label>
+		<textXOff>40</textXOff>
+		<posX>90</posX>
+		<posY>622</posY>
+		<onleft>901</onleft>
+		<onright>808</onright>
+		<onup>807</onup>
+		<ondown>808</ondown>
+		<visible>Control.IsVisible(1551)+!Control.HasFocus(901)+!Control.HasFocus(902)+!Control.HasFocus(920)+!Control.HasFocus(921)+!Control.HasFocus(922)+!Control.HasFocus(923)+!Control.HasFocus(924)+!Control.HasFocus(925)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>485</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(1551)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Series Categories</description>
+      		<type>textboxscrollup</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>490</posY>
+      		<width>730</width>
+      		<height>50</height>
+     		<label>#Anime3.Random.Series.Categories</label>
+		<scrollStartDelaySec>3</scrollStartDelaySec>
+		<visible>Control.IsVisible(1551)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+	
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+			<visible>Control.HasFocus(801)|Control.HasFocus(802)|Control.HasFocus(803)|Control.HasFocus(804)|Control.HasFocus(805)|Control.HasFocus(806)|Control.HasFocus(807)|Control.HasFocus(808)|Control.HasFocus(810)|Control.HasFocus(821)|Control.HasFocus(822)|Control.HasFocus(823)|Control.HasFocus(824)|Control.HasFocus(825)|Control.HasFocus(826)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    
+  </controls>
+</window>
+<!--Checksum:8933db03e9c01c0706d0006eca259200-->

@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4711</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>wikipedia header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>2516</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>wikipedia header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_wikipedia.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+         </control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>10</defaultcontrol>
+		<onexit>4</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>30</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      				<control>
+        				<description>Search Button</description>
+        				<type>button</type>
+        				<id>10</id>
+        				<onup>17</onup>
+        				<label>137</label>
+      				</control>
+
+      				<control>
+        				<description>Select local Wikipedia Button</description>
+        				<type>button</type>
+        				<id>11</id>
+        				<label>200025</label>
+      				</control>
+
+      				<control>
+        				<description>Back to the text (when viewing an image)</description>
+        				<type>button</type>
+        				<id>14</id>
+        				<label>2514</label>
+        				<visible>no</visible>
+      				</control>
+
+      				<control>
+        				<description>Links Button</description>
+        				<type>button</type>
+        				<id>12</id>
+        				<label>2511</label>
+      				</control>
+
+      				<control>
+        				<description>Images Button</description>
+        				<type>button</type>
+        				<id>13</id>
+        				<ondown>99</ondown>
+        				<label>2515</label>
+      				</control>
+
+   			</control>
+		</control>
+	</control>
+
+    	<control Style="Title16">
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<description>Article title/searchterm</description>
+      		<type>label</type>
+      		<id>4</id>
+      		<posX>470</posX>
+      		<posY>108</posY>
+      		<visible>no</visible>
+      		<label>Article title/searchterm</label>
+      		<width>750</width>
+      		<align>left</align>
+    	</control>
+
+    	<control Style="Title16">
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<description>Image description</description>
+      		<type>label</type>
+      		<id>5</id>
+      		<posX>470</posX>
+      		<posY>108</posY>
+      		<visible>no</visible>
+      		<label>Image description</label>
+      		<width>740</width>
+      		<align>left</align>
+    	</control>
+
+    	<control>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<description>Here is the article text displayed</description>
+      		<type>textbox</type>
+      		<id>20</id>
+      		<posX>470</posX>
+      		<posY>144</posY>
+      		<visible>no</visible>
+     		<width>740</width>
+      		<height>425</height>
+    		<spinPosX>470</spinPosX>
+    		<spinPosY>585</spinPosY>
+    	</control>
+
+    	<control>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<description>Article Image</description>
+      		<type>image</type>
+      		<id>25</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<visible>no</visible>
+      		<width>768</width>
+      		<height>432</height>
+      		<texture />
+      		<colorkey>0</colorkey>
+      		<colordiffuse>White</colordiffuse>
+      		<align>center</align>
+      		<keepaspectratio>yes</keepaspectratio>
+    	</control>
+
+		<import>common.overlay.xml</import>
+
+  </controls>
+</window>

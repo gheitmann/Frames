@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>757278</id>
+  <defaultcontrol>290</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <controls>
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>LogoManager header</description>
+		<type>label</type>
+		<id>12</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>LogoManager</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>LogoManager logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_logomanager.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>150</posX>
+		<posY>80</posY>
+		<width>150</width>
+		<height>150</height>
+		<texture>#selectedthumb</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Number of Files Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+		<label>#itemcount #itemtype</label>
+		<visible>string.equals(#itemcount)</visible>
+	</control>
+
+	<control Style="Title14">
+		<description>Country Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>400</width>
+		<label>Country: #LogoManager.Country</label>
+		<align>left</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <control>
+      <description>Channels List</description>
+      <type>listcontrol</type>
+      <id>270</id>
+      <textureHeight>106</textureHeight>
+      <textYOff>40</textYOff>
+      <textXOff>10</textXOff>
+      <textXOff2>600</textXOff2>
+      <textXOff3>10</textXOff3>
+      <PinIconXOff>5</PinIconXOff>
+      <IconXOff>560</IconXOff>
+      <PinIconYOff>5</PinIconYOff>
+      <IconYOff>5</IconYOff>
+      <PinIconHeight>95</PinIconHeight>
+      <PinIconWidth>95</PinIconWidth>
+      <itemHeight>95</itemHeight>
+      <itemWidth>95</itemWidth>
+      <scrollOffset>2</scrollOffset>
+      <onleft>290</onleft>
+      <onright>270</onright>
+    </control>
+
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>85</posX>
+		<posY>387</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1)</layout>
+
+    <control>
+      <description>Channel Group</description>
+      <type>button</type>
+      <id>300</id>
+		<width>380</width>
+      <label>Channel Group: #LogoManager.Group</label>
+      <onright>270</onright>
+      <onleft>300</onleft>
+      <onup>19</onup>
+      <ondown>280</ondown>
+    </control>
+    <control>
+      <description>Design</description>
+      <type>button</type>
+      <id>280</id>
+		<width>380</width>
+      <label>Design: #LogoManager.Design</label>
+      <onright>270</onright>
+      <onleft>280</onleft>
+      <onup>300</onup>
+      <ondown>260</ondown>
+    </control>
+    <control>
+      <description>Package</description>
+      <type>button</type>
+      <id>260</id>
+		<width>380</width>
+      <label>Package: #LogoManager.Package</label>
+      <onright>270</onright>
+      <onleft>260</onleft>
+      <onup>280</onup>
+      <ondown>290</ondown>
+    </control>
+    <control>
+      <description>Grab</description>
+      <type>button</type>
+      <id>290</id>
+		<width>380</width>
+      <label>Grab Now</label>
+      <onright>270</onright>
+      <onleft>290</onleft>
+      <onup>260</onup>
+      <ondown>300</ondown>
+    </control>
+	</control>
+
+
+    <import>common.time.xml</import>
+    <import>common.overlay.xml</import>
+  </controls>
+</window>

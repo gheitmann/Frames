@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87258</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentmodule:Trakt</define>  
+  <controls>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+    
+	<control Style="Header">
+		<description>trakt header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Trakt</label>
+		<align>right</align>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>trakt header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_trakt.png</texture>
+	</control>
+
+    	<control>
+      		<description>Trakt image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>Background_moving.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture background</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+   
+	<control>
+		<description>action menu background</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>350</width>
+		<texture>left_menu_bg.png</texture>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>action menu button open</description>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_open.png</texture>
+	</control>
+
+	<control Style="MenuHeader">
+		<description>Heading text label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>47</posX>
+		<posY>40</posY>
+		<label>924</label>
+	</control>
+		
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>30</posX>
+		<posY>122</posY>
+		<layout>StackLayout(1)</layout>
+
+		<control>
+			<description>User Profile</description>
+			<type>button</type>
+			<id>2</id>        
+			<label>#Trakt.Translation.Profile.Label</label>
+			<hyperlink>87400</hyperlink>
+			<onright>98300</onright>
+			<onup>17</onup>
+		</control>
+
+		<control>
+			<description>Calendar</description>
+			<type>button</type>
+			<id>3</id>        
+			<label>#Trakt.Translation.Calendar.Label</label>
+			<hyperlink>87259</hyperlink>
+			<onright>98300</onright>
+		</control>      
+		<control>
+			<description>Network</description>
+			<type>button</type>
+			<id>4</id>
+			<hyperlink>87283</hyperlink>
+			<onright>98300</onright>
+			<label>#Trakt.Translation.Network.Label</label>
+		</control>
+		<control>
+			<description>Recommendations</description>
+			<type>button</type>
+			<id>5</id>
+			<hyperlink>87261</hyperlink>
+			<onright>98300</onright>
+			<label>#Trakt.Translation.Recommendations.Label</label>        
+		</control>
+		<control>
+			<description>Trending</description>
+			<type>button</type>
+			<id>6</id>
+			<hyperlink>87264</hyperlink>
+			<onright>98300</onright>
+			<label>#Trakt.Translation.Trending.Label</label>        
+		</control>
+		<control>
+			<description>Watch List</description>
+			<type>button</type>
+			<id>7</id>
+			<hyperlink>87267</hyperlink>
+			<onright>98300</onright>
+			<label>#Trakt.Translation.WatchList.Label</label>        
+		</control>
+		<control>
+			<description>Lists</description>
+			<type>button</type>
+			<id>8</id>
+			<hyperlink>87275</hyperlink>
+			<onright>98300</onright>
+			<label>#Trakt.Translation.Lists.Label</label>        
+		</control>
+		<control>
+			<description>Settings</description>
+			<type>button</type>
+			<id>9</id>
+			<label>#Trakt.Translation.Settings.Label</label>
+			<hyperlink>87271</hyperlink>
+			<onright>98300</onright>
+		</control>
+		<control>
+			<description>Search</description>
+			<type>button</type>
+			<id>10</id>
+			<label>#Trakt.Translation.Search.Label</label>
+			<hyperlink>874001</hyperlink>
+			<onright>98300</onright>
+		</control>
+		<control>
+			<description>MPEIUPDATE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+			<type>button</type>
+			<id>199</id>
+			<label>#MPEI.Translation.Update.Label</label>
+			<onright>98300</onright>
+			<ondown>2</ondown>
+			<onup>10</onup>
+			<visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate, true)</visible>
+		</control>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+	<import>Trakt.Dashboard.xml</import>
+
+  </controls>
+</window>

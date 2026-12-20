@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>5678</id>
+  <defaultcontrol>8</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+
+	<control Style="Header">
+		<description>MyTorrents header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>My Torrents</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>MyTorrents header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_mytorrents.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>8</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(8)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(8)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(8)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+        <control>
+          <description>Active Torrents</description>
+          <type>button</type>
+          <id>2</id>
+          <label>Active torrents</label>
+          <onup>17</onup>
+          <ondown>3</ondown>
+        </control>
+        <control>
+          <description>All Torrents</description>
+          <type>button</type>
+          <id>3</id>
+          <label>All torrents</label>
+          <onup>2</onup>
+          <ondown>4</ondown>
+          <onright>8</onright>
+          <onleft>8</onleft>
+        </control>
+        <control>
+          <description>Search</description>
+          <type>button</type>
+          <id>4</id>
+          <label>Search torrents</label>
+          <onup>3</onup>
+          <ondown>5</ondown>
+          <onright>8</onright>
+          <onleft>8</onleft>
+        </control>
+        <control>
+          <description>WatchList</description>
+          <type>button</type>
+          <id>5</id>
+          <label>Watchlist</label>
+          <onup>4</onup>
+          <ondown>6</ondown>
+          <onright>8</onright>
+          <onleft>8</onleft>
+        </control>
+        <control>
+          <description>RSS</description>
+          <type>button</type>
+          <id>6</id>
+          <label>RSS</label>
+          <onup>5</onup>
+          <ondown>7</ondown>
+          <onright>8</onright>
+          <onleft>8</onleft>
+        </control>
+        <control>
+          <description>Log</description>
+          <type>button</type>
+          <id>7</id>
+          <label>Log</label>
+          <onup>6</onup>
+          <ondown>99</ondown>
+          <onright>8</onright>
+          <onleft>8</onleft>
+        </control>
+
+			</control>
+		</control>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>125</posX>
+		<posY>80</posY>
+		<width>300</width>
+		<height>300</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>hover_mytorrents.png</texture>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Torrents Count</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+		<label>#MyTorrents.Count Torrents</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Torrents List</description>
+		<type>listcontrol</type>
+		<id>8</id>
+		<IconXOff>1000</IconXOff>
+		<IconYOff>10</IconYOff>
+		<textXOff>-10</textXOff>
+		<textYOff>0</textYOff>
+    		<textYOff2>23</textYOff2>
+    		<textXOff3>35</textXOff3>
+    		<textYOff3>24</textYOff3>
+    		<PinIconYOff>5</PinIconYOff>
+		<onleft>2</onleft>
+		<onright>8</onright>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>435</width>
+		<label>#selecteditem</label>
+		<align>left</align>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Combined Downloadspeed label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>355</posY>
+		<label>Download Speed:</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Combined Download speed</description>
+		<type>label</type>
+		<id>101</id>
+		<posX>250</posX>
+		<posY>355</posY>
+		<label>#MyTorrents.CombinedDownloadSpeed</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Combined Upload speed label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>380</posY>
+		<label>Upload Speed:</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Combined Upload speed</description>
+		<type>label</type>
+		<id>102</id>
+		<posX>250</posX>
+		<posY>380</posY>
+		<label>#MyTorrents.CombinedUploadSpeed</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Download Count label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>405</posY>
+		<label>Downloading:</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Download Count</description>
+		<type>label</type>
+		<id>103</id>
+		<posX>250</posX>
+		<posY>405</posY>
+		<label>#MyTorrents.Downloads.Count</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Upload Count label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>430</posY>
+		<label>Seeding:</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Upload Count</description>
+		<type>label</type>
+		<id>104</id>
+		<posX>250</posX>
+		<posY>430</posY>
+		<label>#MyTorrents.Uploads.Count</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Ready Count label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>455</posY>
+		<label>Ready:</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Ready Count</description>
+		<type>label</type>
+		<id>105</id>
+		<posX>250</posX>
+		<posY>455</posY>
+		<label>#MyTorrents.Ready.Count</label>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(8)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:4e2af33d-c719-4478-95f9-231f7ddd3e33</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.4e2af33d-c719-4478-95f9-231f7ddd3e33.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+  </controls>
+</window>

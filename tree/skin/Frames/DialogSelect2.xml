@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2009</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>6</id>
+      <posX>390</posX>
+      <posY>280</posY>
+      <width>500</width>
+      <height>160</height>
+      <texture>dialog_background.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="Title14">
+      <description>Dialog Heading</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>410</posX>
+      <posY>287</posY>
+      <width>460</width>
+      <label>181</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    	<control>
+      		<description>options listcontrol</description>
+      		<type>listcontrol</type>
+      		<id>3</id>
+      		<posX>393</posX>
+      		<posY>323</posY>
+      		<width>493</width>
+      		<height>120</height>
+      		<onleft>5</onleft>
+      		<onright>5</onright>
+      		<onup>5</onup>
+      		<ondown>5</ondown>
+      		<spinPosX>800</spinPosX>
+      		<spinPosY>420</spinPosY>
+        	<textureHeight>38</textureHeight>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+  </controls>
+</window>

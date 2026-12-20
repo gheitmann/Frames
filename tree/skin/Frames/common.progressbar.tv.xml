@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+	<control>
+		<description>dummy to fix images disappearing (MP BUG)</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>2000</posX>
+		<posY>2000</posY>
+		<width>10</width>
+		<height>10</height>
+		<texture>-</texture>
+		<visible>player.forwarding|player.rewinding|window.ispauseosdvisible</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>OSD Background</description>
+		<id>994</id>
+		<posX>200</posX>
+		<posY>608</posY>
+		<width>880</width>
+		<height>40</height>
+		<texture>osd_bg_progress.png</texture>
+		<visible>[window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)]+!Control.IsVisible(992)</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>OSD pause/FFW/REW background</description>
+		<id>1</id>
+		<posX>233</posX>
+		<posY>618</posY>
+		<width>90</width>
+		<height>20</height>
+		<texture>osd_progress_background.png</texture>
+		<visible>window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>OSD progress background</description>
+		<id>1</id>
+		<posX>405</posX>
+		<posY>622</posY>
+		<width>580</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+		<visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<description>TV Progress Bar</description>
+		<type>tvprogress</type>
+		<id>101</id>
+		<posX>388</posX>
+		<posY>616</posY>
+		<width>610</width>
+		<height>12</height>
+		<toptexture></toptexture>
+		<TextureOffsetY>24</TextureOffsetY>
+		<bottomtexture>-</bottomtexture>
+		<texturetick>-</texturetick>
+		<lefttexture>-</lefttexture>
+		<midtexture>-</midtexture>
+		<righttexture>-</righttexture>
+		<logotexture>-</logotexture>
+		<fillbackgroundtexture>-</fillbackgroundtexture>
+		<fillbgxoff>17</fillbgxoff>
+		<fillbgyoff>12</fillbgyoff>
+		<filltexture1>osd_progress_mid_red.png</filltexture1>
+		<filltexture2>osd_progress_mid.png</filltexture2>
+		<filltexture3>osd_progress_mid_orange.png</filltexture3>
+		<markertexture>osd_progress_mid_yellow.png</markertexture>
+		<fillheight>8</fillheight>
+		<label>#TV.Record.percent1</label>
+		<label1>#TV.Record.percent2</label1>
+		<label2>#TV.Record.percent3</label2>
+		<labelmarkerstarts>#TV.Record.jumppoints</labelmarkerstarts>
+		<labelmarkerends>#TV.Record.chapters</labelmarkerends>
+		<startlabel />
+		<endlabel />
+		<toplabel />
+		<font>font10</font>
+		<visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<description>Start Time Info</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>360</posX>
+		<posY>628</posY>
+		<label>#currentplaytime</label>
+		<font>font12</font>
+		<align>center</align>
+		<visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<description>End Time Info</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1030</posX>
+		<posY>628</posY>
+		<label>#currentremaining</label>
+		<align>center</align>
+		<font>font12</font>
+		<visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<type>label</type>
+		<id>999</id>
+		<description>Pause</description>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<label>19011</label>
+		<visible>window.ispauseosdvisible+!Control.IsVisible(10)</visible>
+	</control>
+
+	<!-- FFW labels -->
+	<control>
+		<description>2x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding2x</visible>
+		<label>FFW 2x</label>
+	</control>
+
+	<control>
+		<description>4x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding4x</visible>
+		<label>FFW 4x</label>
+	</control>
+
+	<control>
+		<description>8x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding8x</visible>
+		<label>FFW 8x</label>
+	</control>
+
+	<control>
+		<description>16x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding16x</visible>
+		<label>FFW 16x</label>
+	</control>
+
+	<control>
+		<description>32x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding32x</visible>
+		<label>FFW 32x</label>
+	</control>
+
+	<!-- REW labels -->
+	<control>
+		<description>2x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding2x</visible>
+		<label>REW 2x</label>
+	</control>
+
+	<control>
+		<description>4x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding4x</visible>
+		<label>REW 4x</label>
+	</control>
+
+	<control>
+		<description>8x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding8x</visible>
+		<label>REW 8x</label>
+	</control>
+
+	<control>
+		<description>16x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding16x</visible>
+		<label>REW 16x</label>
+	</control>
+
+	<control>
+		<description>32x label</description>
+		<type>label</type>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding32x</visible>
+		<label>REW 32x</label>
+	</control>
+
+</controls>
+</window>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>749</id>
+  <defaultcontrol>1</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+      <control>
+        <type>image</type>
+        <id>0</id>
+        <posX>390</posX>
+        <posY>500</posY>
+        <width>500</width>
+        <height>160</height>
+        <texture>dialog_background.png</texture>
+      </control>
+
+    <control>
+      <type>progress</type>
+      <description>Progress Bar</description>
+      <id>1</id>
+      <posX>401</posX>
+      <posY>640</posY>
+      <width>478</width>
+      <height>12</height>
+      <fillheight>8</fillheight>
+      <texturebg>osd_progress_background.png</texturebg>
+    </control>
+
+    <control>
+      <type>label</type>
+      <description>Quality</description>
+      <id>101</id>
+      <posX>485</posX>
+      <posY>555</posY>
+      <label>988</label>
+      <align>left</align>
+    </control>
+
+    <control Style="Title14">
+      <type>label</type>
+      <description>notify</description>
+      <id>102</id>
+      <posX>410</posX>
+      <posY>507</posY>
+      <label>-</label>
+    </control>
+
+    <control>
+      <description>TV Logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>405</posX>
+      <posY>555</posY>
+      <width>75</width>
+      <height>75</height>
+      <texture>#TV.View.thumb</texture>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+
+  </controls>
+</window>

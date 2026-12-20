@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>31</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>GUI settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>673</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+
+      		<control Style="Label">
+        		<description>Horizontal Speed label</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>150</posY>
+        		<label>1442</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>Horizontal Speed select</description>
+        		<type>spincontrol</type>
+        		<id>2</id>
+        		<posX>900</posX>
+        		<posY>153</posY>
+        		<align>right</align>
+        		<onup>17</onup>
+        		<ondown>4</ondown>
+        		<onleft>2</onleft>
+        		<onright>2</onright>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control Style="Label">
+        		<description>Vertical Speed label</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>190</posY>
+        		<label>1443</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>Vertical Speed select</description>
+        		<type>spincontrol</type>
+        		<id>4</id>
+        		<posX>900</posX>
+        		<posY>193</posY>
+        		<align>right</align>
+        		<onup>2</onup>
+        		<ondown>5</ondown>
+        		<onleft>4</onleft>
+        		<onright>4</onright>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      <!--List loop delay-->>
+      		<control Style="Label">
+        		<description>List loop delay label</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>230</posY>
+        		<label>300136</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      <control>
+        <description>List loop delay</description>
+        <type>spincontrol</type>
+        <id>5</id>
+        <posX>900</posX>
+        <posY>233</posY>
+        <align>right</align>
+        <onup>4</onup>
+        <ondown>3</ondown>
+        <onleft>5</onleft>
+        <onright>5</onright>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+      		<control Style="Label">
+        		<description>FPS label</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>270</posY>
+        		<label>973</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>FPS select</description>
+        		<type>spincontrol</type>
+        		<id>3</id>
+        		<posX>900</posX>
+        		<posY>273</posY>
+        		<align>right</align>
+        		<onup>5</onup>
+        		<ondown>99</ondown>
+        		<onleft>3</onleft>
+        		<onright>3</onright>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>currentFPS count</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>980</posX>
+        		<posY>270</posY>
+        		<label>(#fps)</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control Style="Label">
+        		<description>Example label</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>310</posY>
+        		<label>675</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>TagLine value</description>
+        		<type>fadelabel</type>
+        		<id>25</id>
+        		<posX>485</posX>
+        		<posY>340</posY>
+        		<width>450</width>
+        		<label>-</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+      		<control>
+        		<description>Description1</description>
+        		<type>textboxscrollup</type>
+        		<id>26</id>
+        		<posX>485</posX>
+        		<posY>385</posY>
+        		<width>700</width>
+        		<height>100</height>
+        		<label>-</label>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+      		</control>
+
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>375</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.scrollspeed.horizontal.Label</label>
+		<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.scrollspeed.horizontal.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.scrollspeed.vertical.Label</label>
+		<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.scrollspeed.vertical.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.scrollspeed.loop.Label</label>
+		<visible>Control.Hasfocus(5)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.scrollspeed.loop.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.scrollspeed.fps.Label</label>
+		<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.scrollspeed.fps.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

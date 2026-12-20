@@ -1,0 +1,86 @@
+<window>
+	<controls>	
+		
+		<control>
+		  <type>image</type>
+		  <posX>310</posX>
+		  <posY>667</posY>
+		  <width>25</width>
+		  <height>25</height>
+		  <texture>MyAnime3\anime3_anidb.png</texture>
+		  <visible>facadeview.list+Control.IsVisible(3401)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>Queue Count - AniDB</description>
+			<type>label</type>
+			<label>#Anime3.GeneralQueueCount</label>
+			<posX>340</posX>
+			<posY>668</posY>
+			<width>30</width>
+			<font>font11</font>
+		  <visible>facadeview.list+Control.IsVisible(3401)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>			
+		</control>
+		
+		<control>
+		  <type>image</type>
+		  <posX>370</posX>
+		  <posY>667</posY>
+		  <width>25</width>
+		  <height>25</height>
+		  <texture>MyAnime3\anime3_hash.png</texture>
+		  <visible>facadeview.list+Control.IsVisible(3402)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Queue Count - Hasher</description>
+			<type>label</type>
+			<label>#Anime3.HasherQueueCount</label>
+			<posX>400</posX>
+			<posY>668</posY>
+			<width>30</width>
+			<font>font11</font>
+		  <visible>facadeview.list+Control.IsVisible(3402)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+		  <type>image</type>
+		  <posX>430</posX>
+		  <posY>667</posY>
+		  <width>25</width>
+		  <height>25</height>
+		  <texture>MyAnime3\anime3_image.png</texture>
+		  <visible>facadeview.list+Control.IsVisible(3403)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>Queue Count - Images</description>
+			<type>label</type>
+			<label>#Anime3.ImagesQueueCount</label>
+			<posX>460</posX>
+			<posY>668</posY>
+			<width>30</width>
+			<font>font11</font>
+		  <visible>facadeview.list+Control.IsVisible(3403)+!player.hasmedia+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>70943676</id>
+    <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>TV WishList header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>TVWishList</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>TV WishList header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_tvwishlist.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <import>common.time.xml</import>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<onexit>99</onexit>
+		<buttonwidth>350</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+		<defaultcontrol>2</defaultcontrol>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+                    <control>
+                        <id>2</id>
+                        <description>TvWish</description>
+                        <type>button</type>
+                        <onright>50</onright>
+                        <ondown>3</ondown>
+                        <hyperlink>70943675</hyperlink>
+                    </control>
+                    <control>
+                        <id>3</id>
+                        <description>Update</description>
+                        <type>button</type>
+                        <onright>50</onright>
+                        <onup>2</onup>
+                        <ondown>4</ondown>
+                    </control>
+                    <control>
+                        <id>4</id>
+                        <description>Sort</description>
+                        <type>sortbutton</type>
+                        <onright>50</onright>
+                        <onup>3</onup>
+                        <ondown>5</ondown>
+                    </control>
+                    <control>
+                        <id>5</id>
+                        <description>Filter</description>
+                        <type>button</type>
+                        <onright>50</onright>
+                        <onup>4</onup>
+                        <ondown>6</ondown>
+                    </control>
+                    <control>
+                        <id>6</id>
+                        <description>TV</description>
+                        <type>button</type>
+                        <onright>50</onright>
+                        <onup>5</onup>
+                        <ondown>7</ondown>
+                        <hyperlink>1</hyperlink>
+                        <label>100001</label>
+                    </control>
+                    <control>
+                        <id>7</id>
+                        <description>Recordings</description>
+                        <type>button</type>
+                        <onright>50</onright>
+                        <onup>6</onup>
+                        <ondown>8</ondown>
+                        <hyperlink>603</hyperlink>
+                        <label>604</label>
+                    </control>
+                </control>
+            </control>
+        </control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Number of Files Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<label>#itemcount #itemtype</label>
+		<visible>string.equals(#itemcount)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<control>
+                	<id>50</id>
+                	<description>listcontrol</description>
+                	<type>listcontrol</type>
+			<onleft>2</onleft>
+            	</control>
+        </control>
+
+	<control>
+		<description>Status label</description>
+		<type>label</type>
+		<id>61</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>#status.label</label>
+		<textcolor>ffb1b1b1</textcolor>
+		<animation effect="fade" time="150">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>50</posX>
+		<posY>345</posY>
+		<width>445</width>
+		<texture>seperator.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>TextBox</description>
+		<type>textboxscrollup</type>
+		<id>70</id>
+		<posX>60</posX>
+		<posY>350</posY>
+		<label>#textbox.label</label>
+		<height>300</height>
+		<width>440</width>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Header Label</description>
+		<type>fadelabel</type>
+		<id>21</id>
+		<posX>572</posX>
+		<posY>106</posY>
+		<width>620</width>
+		<label>#header.label</label>
+		<align>left</align>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>20</id>
+		<type>image</type>
+		<posX>165</posX>
+		<posY>85</posY>
+		<width>215</width>
+		<height>215</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>TvWishList.Icon.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+    </controls>
+</window>

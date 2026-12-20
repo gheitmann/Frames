@@ -1,0 +1,417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the facade view
+-->
+<window>
+	<controls>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<visible>facadeview.list+[control.isvisible(50)|control.isvisible(51)]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Thumbnailpanel background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>448</posX>
+		<posY>105</posY>
+		<width>772</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg_series.png</texture>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+[control.isvisible(50)|control.isvisible(51)]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Filmstrip background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>105</posY>
+		<width>1160</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<visible>[facadeview.filmstrip|facadeview.coverflow]+[control.isvisible(50)|control.isvisible(51)]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>facadeview</type>
+		<id>51</id>
+		<animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+		<animation effect="slide" time="250" end="800,0">WindowClose</animation>
+
+		<control>
+			<description>Categories List</description>
+			<type>listcontrol</type>
+			<id>51</id>
+			<IconXOff>1000</IconXOff>
+			<IconYOff>2</IconYOff>
+			<textXOff>-20</textXOff>
+			<textYOff>6</textYOff>
+			<onleft>51</onleft>
+			<onright>51</onright>
+		</control>
+	</control>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<control>
+			<type>facadeview</type>
+			<id>50</id>
+
+			<control>
+				<visible>control.isvisible(50)</visible>
+				<description>Movie List</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onleft>3</onleft>
+				<onright>3</onright>
+				<IconXOff>1000</IconXOff>
+				<IconYOff>2</IconYOff>
+				<textXOff>-20</textXOff>
+				<textYOff>6</textYOff>
+			</control>
+
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<scrollOffset>3</scrollOffset>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<posX>88</posX>
+				<posY>190</posY>
+				<width>1180</width>
+				<height>720</height>
+				<spinPosX>1160</spinPosX>
+				<spinPosY>560</spinPosY>
+				<onup>3</onup>
+				<ondown>3</ondown>
+				<onleft>50</onleft>
+				<thumbWidth>135</thumbWidth>
+				<thumbHeight>200</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>
+				<itemWidth>160</itemWidth>
+				<itemHeight>230</itemHeight>
+				<textureWidth>158</textureWidth>
+				<textureHeight>230</textureHeight>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+				<showFrame>no</showFrame>
+				<textYOff>-2000</textYOff>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<keepaspectratio>yes</keepaspectratio>
+				<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+			</control>
+
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>465</posX>
+				<posY>145</posY>
+				<width>770</width>
+				<height>435</height>
+				<spinColor>ffffffff</spinColor>
+				<scrollOffset>0</scrollOffset>
+				<onleft>3</onleft>
+				<onup>50</onup>
+				<itemWidth>92</itemWidth>
+				<itemHeight>133</itemHeight>
+				<textureWidth>92</textureWidth>
+				<textureHeight>133</textureHeight>
+				<thumbWidth>88</thumbWidth>
+				<thumbHeight>129</thumbHeight>
+				<thumbPosX>1</thumbPosX>
+				<thumbPosY>1</thumbPosY>
+				<thumbZoom>no</thumbZoom>
+				<imageFolder>-</imageFolder>
+				<imageFolderFocus>-</imageFolderFocus>
+				<suffix>|</suffix>
+				<itemWidthBig>137</itemWidthBig>
+				<itemHeightBig>201</itemHeightBig>
+				<textureWidthBig>137</textureWidthBig>
+				<textureHeightBig>201</textureHeightBig>
+				<thumbWidthBig>133</thumbWidthBig>
+				<thumbHeightBig>197</thumbHeightBig>
+				<thumbPosXBig>1</thumbPosXBig>
+				<thumbPosYBig>1</thumbPosYBig>
+				<enableFocusZoom>no</enableFocusZoom>
+				<zoomXPixels>4</zoomXPixels>
+				<zoomYPixels>4</zoomYPixels>
+				<keepaspectratio>yes</keepaspectratio>
+				<hideUnfocusTexture>no</hideUnfocusTexture>
+				<renderFocusText>no</renderFocusText>
+				<renderUnfocusText>no</renderUnfocusText>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<spinPosX>1125</spinPosX>
+				<spinPosY>560</spinPosY>
+				<frameNoFocus>-</frameNoFocus>
+				<frameFocus>thumb_frame_video.png</frameFocus>
+			</control>
+
+			<control>
+				<description>Cover Flow view</description>
+				<type>coverflow</type>
+				<colordiffuse>90ffffff</colordiffuse>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<posX>0</posX>
+				<posY>165</posY>
+				<width>1280</width>
+				<height>720</height>
+				<onup>3</onup>
+				<onleft>3</onleft>
+				<selectedCard>0</selectedCard>
+				<cardWidth>180</cardWidth>
+				<cardHeight>264</cardHeight>
+				<angle>65</angle>
+				<sideShift>250</sideShift>
+				<sideGap>80</sideGap>
+				<sideDepth>150</sideDepth>
+				<offsetY>0</offsetY>
+				<selectedOffsetY>0</selectedOffsetY>
+				<speed>8</speed>
+				<backgroundHeight>250</backgroundHeight>
+				<backgroundWidth>1280</backgroundWidth>
+				<backgroundX>0</backgroundX>
+				<backgroundY>470</backgroundY>
+				<backgroundDiffuse>FF000000</backgroundDiffuse>
+				<background>-</background>
+				<showBackground>no</showBackground>
+				<foregroundHeight>720</foregroundHeight>
+				<foregroundWidth>1280</foregroundWidth>
+				<foregroundX>0</foregroundX>
+				<foregroundY>0</foregroundY>
+				<foregroundDiffuse>FF000000</foregroundDiffuse>
+				<foreground>filmstrip_overlay.png</foreground>
+				<showForeground>no</showForeground>
+				<spinSpeed>8</spinSpeed>
+				<showFrame>no</showFrame>
+				<frame>-</frame>
+				<frameFocus>thumb_frame_audio.png</frameFocus>
+				<frameWidth>240</frameWidth>
+				<frameHeight>240</frameHeight>
+				<unfocusedAlpha>FF</unfocusedAlpha>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<font1>font16bold</font1>
+				<font2>font12</font2>
+				<label1></label1>
+				<label2></label2>
+				<textColor>ff66bae3</textColor>
+				<remoteColor>FFFF0000</remoteColor>
+				<playedColor>FFb1b1b1</playedColor>
+				<downloadColor>FF00FF00</downloadColor>
+				<selectedColor>ff66bae3</selectedColor>
+				<shadowAngle>45</shadowAngle>
+				<shadowDistance>0</shadowDistance>
+				<shadowColor>FF000000</shadowColor>
+				<label1YOff>-40</label1YOff>
+				<label2YOff>-500</label2YOff>
+				<pageSize>5</pageSize>
+				<keepaspectratio>yes</keepaspectratio>
+				<cards flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_mask.png"></cards>
+				<scrollbarBackground>bar_hor.png</scrollbarBackground>
+				<scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+				<scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+				<scrollbarYOff>340</scrollbarYOff>
+				<showScrollbar>no</showScrollbar>
+				<subitems>
+					<subitem>
+				<![CDATA[<controls>
+						<control>
+							<description>background</description>
+							<type>image</type>
+							<posX>0</posX>
+							<posY>0</posY>
+							<width>180</width>
+							<height>264</height>
+							<texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_mask.png">background2.png</texture>
+						</control>
+
+						<control Style="Label">
+							<description>Movie Details</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>10</posY>
+							<width>165</width>
+							<label>Movie Details</label>
+						</control>
+
+						<control>
+							<description>genre</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>40</posY>
+							<width>165</width>
+							<label>#MovingPictures.SelectedMovie.genres</label>
+							<font>font10</font>
+						</control>
+						<control>
+							<description>year</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>60</posY>
+							<width>165</width>
+							<label>#MovingPictures.SelectedMovie.year</label>
+							<font>font10</font>
+						</control>
+						<control>
+							<description>runtime</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>80</posY>
+							<width>165</width>
+							<label>#MovingPictures.SelectedMovie.runtime.localized.long</label>
+							<font>font10</font>
+						</control>
+
+						<control Style="Label10">
+							<description>Director</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>100</posY>
+							<width>165</width>
+							<label>199</label>
+						</control>
+
+						<control>
+							<description>director</description>
+							<type>label</type>
+							<posX>10</posX>
+							<posY>120</posY>
+							<width>165</width>
+							<label>#MovingPictures.SelectedMovie.extra.directors.1</label>
+							<font>font10</font>
+						</control>
+
+						<control>
+							<description>plot</description>
+							<type>textboxscrollup</type>
+							<posX>10</posX>
+							<posY>145</posY>
+							<width>165</width>
+							<height>55</height>
+							<label>#MovingPictures.SelectedMovie.summary</label>
+							<font>font10</font>
+							<lineSpacing>2</lineSpacing>
+						</control>
+
+						</controls>]]>
+					</subitem>
+				</subitems>
+			</control>
+
+		</control>
+	</control>
+
+		<!-- Movie Count -->
+	<control>
+		<type>label</type>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>577</posY>
+		<width>350</width>
+		<align>right</align>
+		<font>font13</font>
+		<label>#MovingPictures.general.itemcount</label>
+		<visible>facadeview.list+control.isvisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<id>0</id>
+		<posX>450</posX>
+		<posY>567</posY>
+		<align>center</align>
+		<font>font13</font>
+		<width>770</width>
+		<label>#MovingPictures.general.itemcount</label>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<id>0</id>
+		<posX>75</posX>
+		<posY>555</posY>
+		<align>left</align>
+		<font>font13</font>
+		<width>770</width>
+		<label>#MovingPictures.general.itemcount</label>
+		<visible>facadeview.filmstrip+control.isvisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>552</posY>
+		<align>right</align>
+		<font>font13</font>
+		<label>#MovingPictures.general.itemcount</label>
+		<visible>facadeview.coverflow+control.isvisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<!-- Selected Category Facade Item -->
+
+	<control>
+		<description>Default Image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>125</posY>
+		<width>454</width>
+		<height>455</height>
+		<texture flipY="true" diffuse="Thumb_Mask.png">Categories\Movies.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>control.isvisible(51)+!Control.HasThumb(100)</visible>
+	</control>
+
+	<control>
+		<description>Default Image</description>
+		<type>image</type>
+		<id>100</id>
+		<posX>60</posX>
+		<posY>125</posY>
+		<width>454</width>
+		<height>455</height>
+		<texture flipY="true" diffuse="Thumb_Mask.png">Categories\#MovingPictures.SelectedNode.FileFriendlyName.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>control.isvisible(51)</visible>
+	</control>
+	
+	</controls>
+</window>

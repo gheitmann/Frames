@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>99207</id>
+  <defaultcontrol>1</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>Notification type</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1187</posX>
+      <posY>679</posY>
+      <width>22</width>
+      <height>22</height>
+      <visible>no</visible>
+      <animation effect="slide" start="0,100" end="0,0" tween="bounce" time="1000">visiblechange</animation>
+    </control>
+    <control>
+      <description>Label</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>1180</posX>
+      <posY>677</posY>
+      <width>350</width>
+      <label></label>
+	<align>right</align>
+	<textcolor>ffb1b1b1</textcolor>
+      <visible>no</visible>
+      <animation effect="slide" start="0,100" end="0,0" tween="bounce" time="1000">visiblechange</animation>
+    </control>
+  </controls>
+</window>

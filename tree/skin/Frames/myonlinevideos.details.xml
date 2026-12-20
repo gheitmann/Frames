@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>Control.Isvisible(51)+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+		<visible>Control.IsVisible(51)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+      		<description>No image</description>
+		<animation effect="fade" time="100">WindowOpen</animation>
+		<animation effect="fade" time="100">WindowClose</animation>
+		<id>0</id>
+		<type>image</type>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<visible>Control.IsVisible(51)+!control.hasthumb(24)+Control.Hasfocus(51)</visible>
+		<texture>video_nothumb.png</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+ 
+   	<control>
+      		<type>image</type>
+      		<description>movie poster</description>
+      		<id>24</id>
+      		<posX>60</posX>
+      		<posY>75</posY>
+      		<width>205</width>
+      		<height>280</height>
+      		<visible>string.equals(#OnlineVideos.state, details)+Control.Hasfocus(51)</visible>
+      		<texture>#OnlineVideos.Details.Poster</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>listcontrol</type>
+      		<description>videolist</description>      
+      		<id>51</id>
+      		<onright>51</onright>
+      		<onleft>2</onleft>
+      		<ondown>51</ondown>
+      		<visible>string.equals(#OnlineVideos.state, details)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>Cast txt</description>
+      		<id>52</id>
+      		<posX>275</posX>
+      		<posY>222</posY>
+      		<label>#OnlineVideos.Translation.Actors.Label</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>textboxscrollup</type>
+      		<description>cast value</description>
+      		<id>53</id>
+      		<posX>275</posX>
+      		<posY>246</posY>
+      		<width>220</width>
+      		<height>68</height>
+      		<label>#OnlineVideos.Details.Actors</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>Directors txt</description>
+      		<id>54</id>
+      		<posX>275</posX>
+      		<posY>122</posY>
+      		<label>#OnlineVideos.Translation.Directors.Label</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<align>left</align>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+    	<control>
+      		<type>fadelabel</type>
+      		<description>Directors value</description>
+      		<id>55</id>
+      		<posX>275</posX>
+      		<posY>144</posY>
+      		<width>220</width>
+      		<label>#OnlineVideos.Details.Directors</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>Release date txt</description>
+      		<id>56</id>
+      		<posX>275</posX>
+      		<posY>172</posY>
+      		<label>#OnlineVideos.Translation.DateOfRelease.Label</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<align>left</align>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>Release date value</description>
+      		<id>57</id>
+      		<posX>275</posX>
+      		<posY>194</posY>
+      		<label>#OnlineVideos.Details.ReleaseDate</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>Genre txt</description>
+      		<id>58</id>
+      		<posX>275</posX>
+      		<posY>72</posY>
+      		<label>#OnlineVideos.Translation.Genre.Label</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<align>left</align>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>fadelabel</type>
+      		<description>genre value</description>
+      		<id>59</id>
+      		<posX>275</posX>
+      		<posY>94</posY>
+      		<width>220</width>
+      		<label>#OnlineVideos.Details.Genres</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>Certificate txt</description>
+      		<posX>275</posX>
+      		<posY>315</posY>
+      		<label>204</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>Certificate value</description>
+      		<posX>275</posX>
+      		<posY>337</posY>
+      		<width>220</width>
+      		<label>#OnlineVideos.Details.Certificate</label>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>    
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>365</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<visible>Control.IsVisible(51)+Control.Hasfocus(51)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>textboxscrollup</type>
+      		<description>Plot value</description>
+      		<id>61</id>
+      		<posY>370</posY>
+      		<width>440</width>
+      		<height>270</height>
+      		<visible>string.equals(#OnlineVideos.state, details) + [string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers) | string.equals(#OnlineVideos.selectedSiteUtil, IMDb)]+Control.Hasfocus(51)</visible>
+      		<label>#OnlineVideos.Details.Plot</label>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control> 
+   
+  </controls>
+</window>

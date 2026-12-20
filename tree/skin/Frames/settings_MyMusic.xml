@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>14</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>Music settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my music.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      <control>
+        <description>Now playing</description>
+        <type>button</type>
+        <id>2</id>
+        <label>4540</label>
+        <onup>17</onup>
+      </control>
+      <control>
+        <description>Playlist button</description>
+        <type>button</type>
+        <id>8</id>
+        <label>851</label>
+      </control>
+      <control>
+        <description>delete album button</description>
+        <type>button</type>
+        <id>13</id>
+        <label>485</label>
+      </control>
+      <control>
+        <description>Delete Album Info</description>
+        <type>button</type>
+        <id>10</id>
+        <label>422</label>
+      </control>
+      <control>
+        <description>Share folders</description>
+        <type>button</type>
+        <id>40</id>
+        <label>300071</label>
+      </control>
+      <control>
+        <description>Database</description>
+        <type>button</type>
+        <id>41</id>
+        <label>300161</label>
+      </control>
+      <control>
+        <description>Extensions</description>
+        <type>button</type>
+        <id>35</id>
+        <label>300162</label>
+        <ondown>99</ondown>
+      </control>
+    			</control>
+
+
+		<!--========================= MENU INFO ============================-->
+
+		<control Style="Label">
+			<description>Playlist</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.playlist.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(8)+!string.contains(#SkinTranslation.Translations.info.menu.settings.playlist.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Now Playing</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.nowplaying.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.info.menu.settings.nowplaying.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Delete Album Button</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.albumbutton.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(13)+!string.contains(#SkinTranslation.Translations.info.menu.settings.albumbutton.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Delete Album Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.albuminfo.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(10)+!string.contains(#SkinTranslation.Translations.info.menu.settings.albuminfo.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Audio Folders</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.audiofolders.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(40)+!string.contains(#SkinTranslation.Translations.info.menu.settings.audiofolders.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Audio Database</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.audiodatabase.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(41)+!string.contains(#SkinTranslation.Translations.info.menu.settings.audiodatabase.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>File Extensions</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.settings.extensions.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(35)+!string.contains(#SkinTranslation.Translations.info.menu.settings.extensions.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>2</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

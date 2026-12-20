@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>6103</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+  
+	<controls>
+
+		<control>
+			<type>label</type>
+			<description>Dummy Label for fullscreen preview</description>
+			<id>1400</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>620</width>
+			<textcolor>d4d2d2</textcolor>
+			<font>font14</font>
+			<label>
+			</label>
+			<visible>true</visible>
+			<!-- to make a control visible only when Fullscreen preview is on do this: <visible>Control.IsVisible(1400)</visible> -->
+			<!-- to make a control invisible when Fullscreen preview is off do this: <visible>!Control.IsVisible(1400)</visible> -->
+		</control>
+
+	  <!-- ********************** BACKGROUNDS************************************** -->
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	  <control>
+		<description>preview</description>
+		<id>0</id>
+		<type>image</type>
+		<posx>0</posx>
+		<posy>0</posy>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#Anime3.FanArt.SelectedPreview</texture>
+	  </control>
+	  
+	<import>common.fanart.overlay.xml</import>
+	<import>common.time.xml</import>
+
+	  <!-- ************************** TOP BAR ***********************************-->
+
+	<control Style="Header">
+		<description>MyAnime header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>My Anime 3</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>MyAnime header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_My Anime3.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	  
+		<!-- ~~~~~~~~~~~~~~~~~~~~ ALL BACKGROUNDS ~~~~~~~~~~~~~~~~~~~~ -->
+		
+
+		
+<control Style="Title16">
+
+			<description>Subtitle</description>
+
+			<type>label</type>
+
+			<label>1400</label>
+
+			<id>0</id>
+
+      			<posX>290</posX>
+      			<posY>125</posY>
+      			<width>700</width>
+			<align>center</align>
+			<visible>Control.IsVisible(1400)</visible>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Title16">
+
+			<description>Selected item Label</description>
+
+			<type>fadelabel</type>
+
+			<id>1</id>
+
+      			<posX>290</posX>
+      			<posY>567</posY>
+      			<width>700</width>
+			<label>#selecteditem [#Anime3.FanArt.SelectedFanartResolution]</label>
+
+
+			<align>center</align>
+
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+
+
+		<!--  ************** HIDDEN MENU *****************  -->
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+          			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+          			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+				<layout>StackLayout(1)</layout>
+
+					<control>
+						<description>Change Layout</description>
+						<type>button</type>
+						<id>2</id>
+						<label>Change Layout</label>
+						<onup>17</onup>
+						<ondown>910</ondown>
+						<onright>50</onright>
+					</control>
+
+					<control>
+						<description>Series Info</description>
+						<type>button</type>
+						<id>910</id>
+						<label>Series Info</label>
+						<onright>50</onright>
+						<onup>2</onup>
+						<ondown>911</ondown>
+					</control>
+
+					<control>
+						<description>Characters</description>
+						<type>button</type>
+						<id>911</id>
+						<label>Characters</label>
+						<onright>50</onright>
+						<onup>910</onup>
+						<ondown>912</ondown>
+					</control>
+
+					<control>
+						<description>Relations</description>
+						<type>button</type>
+						<id>912</id>
+						<label>Relations</label>
+						<onright>50</onright>
+						<onup>911</onup>
+						<ondown>914</ondown>
+					</control>
+
+					<control>
+						<description>Posters</description>
+						<type>button</type>
+						<id>914</id>
+						<label>Posters</label>
+						<onright>50</onright>
+						<onup>912</onup>
+						<ondown>915</ondown>
+					</control>
+
+					<control>
+						<description>Wide Banners</description>
+						<type>button</type>
+						<id>915</id>
+						<label>Wide Banners</label>
+						<onright>50</onright>
+						<onup>914</onup>
+						<ondown>99</ondown>
+					</control>
+				</control>
+			</control>
+		</control>
+
+		
+		<!-- :::::::::::::: FACADE :::::::::::::: -->
+		
+    		<control>
+      			<description>Filmstrip background</description>
+      			<type>image</type>
+      			<id>1</id>
+      			<posX>60</posX>
+      			<posY>105</posY>
+      			<width>1160</width>
+      			<height>483</height>
+      			<texture>thumbnailpanel_bg.png</texture>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+    		</control>
+
+
+		
+<control>
+
+			<type>group</type>
+
+			<description>group element</description>
+
+			<id>28</id>
+
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+
+			
+<control>
+
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+
+				<type>facadeview</type>
+
+				<id>50</id>
+
+
+				<control>
+
+					<description>Graphical Thumbpanel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<posX>105</posX>
+					<posY>145</posY>
+					<width>1160</width>
+					<height>435</height>
+					<spinColor>ffffffff</spinColor>
+					<scrollOffset>0</scrollOffset>
+					<onleft>2</onleft>
+					<onup>50</onup>
+					<itemWidth>179</itemWidth>
+					<itemHeight>100</itemHeight>
+					<textureWidth>179</textureWidth>
+					<textureHeight>100</textureHeight>
+					<thumbWidth>178</thumbWidth>
+					<thumbHeight>99</thumbHeight>
+					<thumbPosX>1</thumbPosX>
+					<thumbPosY>1</thumbPosY>
+					<thumbZoom>yes</thumbZoom>
+					<imageFolder>-</imageFolder>
+    					<imageFolderFocus>-</imageFolderFocus>
+					<suffix>|</suffix>
+					<itemWidthBig>356</itemWidthBig>
+					<itemHeightBig>202</itemHeightBig>
+					<textureWidthBig>356</textureWidthBig>
+					<textureHeightBig>202</textureHeightBig>
+					<thumbWidthBig>352</thumbWidthBig>
+					<thumbHeightBig>198</thumbHeightBig>
+					<thumbPosXBig>1</thumbPosXBig>
+					<thumbPosYBig>1</thumbPosYBig>
+					<enableFocusZoom>no</enableFocusZoom>
+					<zoomXPixels>1</zoomXPixels>
+					<zoomYPixels>1</zoomYPixels>
+					<keepaspectratio>yes</keepaspectratio>
+					<hideUnfocusTexture>no</hideUnfocusTexture>
+					<renderFocusText>no</renderFocusText>
+					<renderUnfocusText>no</renderUnfocusText>
+					<folderPrefix></folderPrefix>
+					<folderSuffix></folderSuffix>
+    					<spinPosX>1125</spinPosX>
+    					<spinPosY>560</spinPosY>
+					<frameNoFocus>-</frameNoFocus>
+					<frameFocus>thumb_frame_fanart.png</frameFocus>
+				</control>
+
+				<control>
+					<description>Filmstrip view (Series/Season Views)</description>
+					<type>filmstrip</type>
+					<dimColor>90ffffff</dimColor>
+					<id>50</id>
+					<scrollOffset>2</scrollOffset>
+					<folderPrefix></folderPrefix>
+					<folderSuffix></folderSuffix>
+					<posX>130</posX>
+					<posY>200</posY>
+					<width>1180</width>
+					<height>720</height>
+    					<spinPosX>1160</spinPosX>
+    					<spinPosY>560</spinPosY>
+					<onup>2</onup>
+					<ondown>2</ondown>
+					<onleft>50</onleft>
+					<thumbWidth>303</thumbWidth>
+					<thumbHeight>170</thumbHeight>
+					<thumbPosX>4</thumbPosX>
+					<thumbPosY>4</thumbPosY>
+					<itemWidth>350</itemWidth>
+					<itemHeight>170</itemHeight>
+					<textureWidth>350</textureWidth>
+					<textureHeight>210</textureHeight>
+					<thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+					<showFrame>no</showFrame>
+					<textYOff>-2000</textYOff>
+					<showFolder>no</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>
+					<keepaspectratio>yes</keepaspectratio>
+					<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+				</control>
+			</control>
+
+		</control>
+
+
+				
+		<!-- :::::::::::::: INFO :::::::::::::: -->
+
+
+		<control Style="Label">
+			<description>Fanart Source Label</description>
+			<type>label</type>
+			<id>11</id>
+			<posX>85</posX>
+			<posY>112</posY>
+			<width>70</width>
+			<label>Source:</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+		<control>
+			<description>Fanart Source</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>165</posX>
+
+			<posY>112</posY>
+
+			<label>#Anime3.FanArt.Source</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+
+		<control Style="Label">
+
+			<description>Disabled Label</description>
+
+			<type>label</type>
+
+			<label>Disabled:</label>
+
+			<id>14</id>
+
+			<posX>960</posX>
+
+			<posY>556</posY>
+
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+
+
+		<control>
+
+			<description>Disabled Value</description>
+
+			<type>label</type>
+
+			<label>#Anime3.FanArt.SelectedFanartIsDisabled</label>
+
+			<id>0</id>
+
+			<posX>1060</posX>
+
+			<posY>556</posY>
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+		
+</control>
+
+
+		<control Style="Label">
+
+			<description>Chosen Label</description>
+
+			<type>label</type>
+
+			<label>Default:</label>
+
+			<id>15</id>
+
+			<posX>180</posX>
+
+			<posY>556</posY>
+
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+
+
+		<control>
+
+			<description>Chosen Value</description>
+
+			<type>label</type>
+
+			<label>#Anime3.FanArt.SelectedFanartIsDefault</label>
+
+			<id>0</id>
+
+			<posX>280</posX>
+
+			<posY>556</posY>
+			<visible>Control.IsVisible(1400)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+
+			<animation effect="fade" time="250">WindowClose</animation>
+
+		</control>
+
+
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+		
+	</controls>
+</window>

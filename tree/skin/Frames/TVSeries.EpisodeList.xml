@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+
+	<control>
+            	<description>Default Episode Thumb</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>125</posX>
+            	<posY>75</posY>            
+            	<width>303</width>
+		<height>170</height>
+            	<texture>tvseries_defaultEpThumb.png</texture>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)+!control.hasthumb(67)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<description>Big Episode Thumb</description>
+            	<type>image</type>
+            	<id>67</id>
+            	<posX>125</posX>
+            	<posY>75</posY>            
+            	<width>303</width>
+		<height>170</height>
+            	<keepaspectratio>yes</keepaspectratio>
+            	<zoom>yes</zoom>            
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+		<texture>#TVSeries.EpisodeImage</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <!-- Watched Icons for Episode View-->
+
+        <control>
+            	<description>Episode Watched Icon</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>475</posX>
+            	<posY>30</posY>
+            	<width>23</width>
+            	<height>23</height>
+            	<texture>tvseries_Watched.png</texture>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(1243)+control.isvisible(1244)+Control.HasThumb(67)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<description>Episode Un-Watched Icon</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>475</posX>
+            	<posY>30</posY>
+            	<width>23</width>
+            	<height>23</height>
+            	<texture>tvseries_UnWatched.png</texture>
+            	<visible>control.isvisible(1239)+facadeview.list+!control.isvisible(1243)+control.isvisible(1244)+Control.HasThumb(67)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<description>Episode Not Available and Watched Icon</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>475</posX>
+            	<posY>30</posY>
+            	<width>23</width>
+            	<height>23</height>
+            	<texture>tvseries_WatchedNA.png</texture>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(1243)+!control.isvisible(1244)+Control.HasThumb(67)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<description>Episode Not Available and Un-Watched Icon</description>
+            	<type>image</type>
+            	<id>0</id>
+            	<posX>475</posX>
+            	<posY>30</posY>
+            	<width>23</width>
+            	<height>23</height>
+            	<texture>tvseries_UnWatchedNA.png</texture>
+            	<visible>control.isvisible(1239)+facadeview.list+!control.isvisible(1243)+!control.isvisible(1244)+Control.HasThumb(67)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>390</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>        
+
+        <control>
+            	<description>Episode Plot</description>
+            	<type>textboxscrollup</type>
+            	<id>631</id>
+            	<posY>395</posY>
+            	<width>440</width>
+            	<height>255</height>
+		<label>#TVSeries.Episode.Summary</label>
+		<scrollStartDelaySec>10</scrollStartDelaySec>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control Style="Title16">
+            	<description>Season Title</description>
+            	<type>fadelabel</type>
+            	<id>0</id>
+            	<posX>60</posX>
+            	<posY>25</posY>
+            	<width>405</width>
+      		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+            	<label>#TVSeries.Series.Pretty_Name</label>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Title16">
+            	<type>fadelabel</type>
+            	<label>#TVSeries.Episode.LocalEpisodeName (#TVSeries.Episode.SeasonLabel)</label>
+            	<id>0</id>
+            	<posX>60</posX>
+            	<posY>250</posY>
+            	<width>440</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<label>#TVSeries.Episode.DataPanelLine2Key</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>290</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(10002)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>10002</id>
+            	<label>#TVSeries.Episode.DataPanelLine2Value</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>290</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasText(10002)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<label>#TVSeries.Episode.DataPanelLine3Key</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>315</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+            	<id>0</id>
+            	<label>#TVSeries.Episode.DataPanelLine31Value #TVSeries.Episode.DataPanelLine32Value</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>315</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(5557)+control.isvisible(5558)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		
+	<control>
+            	<id>0</id>
+            	<label>#TVSeries.Episode.DataPanelLine31Value</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>315</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(5557)+!control.isvisible(5558)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+            	<id>0</id>
+            	<label>N/A</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>315</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+!control.isvisible(5557)+!control.isvisible(5558)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<label>#TVSeries.Episode.DataPanelLine4Key</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>340</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(10004)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>10004</id>
+            	<label>#TVSeries.Episode.DataPanelLine4Value</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>340</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasText(10004)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<label>#TVSeries.Episode.DataPanelLine5Key</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>365</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+control.isvisible(10005)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>10005</id>
+            	<label>#TVSeries.Episode.DataPanelLine5Value</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>365</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasText(10005)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>        
+
+		<!-- LOGOS -->
+
+        <control>
+            	<description>Logos</description>
+            	<type>image</type>
+            	<id>66</id>
+            	<posX>60</posX>
+            	<posY>664</posY>
+            	<width>440</width>
+            	<height>40</height>
+            	<texture>#TVSeries.Logos</texture>
+            	<keepaspectratio>yes</keepaspectratio>
+            	<spaceBetweenItems>0</spaceBetweenItems>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Episode Count</description>
+		<type>label</type>
+		<label>#TVSeries.FilteredEpisodeCount #TVSeries.Translation.Episodes.Label</label>
+		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+		<visible>control.isvisible(1239)+facadeview.list</visible>			
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+		
+	</controls>
+</window>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>2021</id>
+<defaultcontrol>3</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>MediaPortal header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>MediaPortal</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>MediaPortal header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>MP-logo.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<align>left</align>
+		<label>1910</label>
+		<width>435</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>145</posX>
+		<posY>85</posY>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>warning-icon.png</texture>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>dialog line 1</description>
+		<type>textbox</type>
+		<posX>60</posX>
+		<posY>360</posY>
+		<width>440</width>
+		<height>100</height>
+		<align>LEFT</align>
+		<label>#(L(1911))</label>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>2</id>
+		<description>listcontrol</description>
+		<type>listcontrol</type>
+		<onup>2</onup>
+		<onleft>3</onleft>
+		<onright>2</onright>
+		<ondown>3</ondown>
+	</control>
+
+	<control>
+		<id>3</id>
+		<description>Continue button</description>
+		<type>button</type>
+		<onleft>3</onleft>
+		<onup>2</onup>
+		<onright>2</onright>
+		<ondown>3</ondown>
+	  	<posX>125</posX>
+	  	<posY>504</posY>
+		<label>#(string.formatcount(iif(eq(#countdownseconds,''),0,#countdownseconds), 1912))</label>
+		<textalign>CENTER</textalign>
+	</control>
+
+</controls>
+</window>

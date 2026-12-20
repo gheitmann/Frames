@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+	<!-- *** Holidays *** -->
+
+
+	<control Style="Label">
+		<description>NewYear static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>150</posY>
+		<label>#WorldWeather.TranslationNewYear</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>NewYear label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>150</posY>
+		<label>#WorldWeather.CalendarNewYear</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>epiphany static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>175</posY>
+		<label>#WorldWeather.TranslationEpiphany</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Epiphany label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>175</posY>
+		<label>#WorldWeather.CalendarEpiphany</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>HolyThursday static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>200</posY>
+		<label>#WorldWeather.TranslationHolyThursday</label>HolyThursday
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>HolyThursday label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>200</posY>
+		<label>#WorldWeather.CalendarHolyThursday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>GoodFriday static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>225</posY>
+		<label>#WorldWeather.TranslationGoodFriday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>GoodFriday label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>225</posY>
+		<label>#WorldWeather.CalendarGoodFriday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>EasterSunday static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>250</posY>
+		<label>#WorldWeather.TranslationEasterSunday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>EasterSunday label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>250</posY>
+		<label>#WorldWeather.CalendarEasterSunday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>AscensionDay static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>275</posY>
+		<label>#WorldWeather.TranslationAscensionDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>AscensionDay label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>275</posY>
+		<label>#WorldWeather.CalendarAscensionDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>WhitSunday static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>300</posY>
+		<label>#WorldWeather.TranslationWhitSunday</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>WhitSunday label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>300</posY>
+		<label>#WorldWeather.CalendarWhitSunday</label>
+		<font>font12</font>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>CorpusChristi static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>325</posY>
+		<label>#WorldWeather.TranslationCorpusChristi</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>CorpusChristi label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>325</posY>
+		<label>#WorldWeather.CalendarCorpusChristi</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>AssumptionDay static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>150</posY>
+		<label>#WorldWeather.TranslationAssumptionDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>AssumptionDay label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>150</posY>
+		<label>#WorldWeather.CalendarAssumptionDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>ReformationDay static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>175</posY>
+		<label>#WorldWeather.TranslationReformationDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>ReformationDay label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>175</posY>
+		<label>#WorldWeather.CalendarReformationDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>AllSaintsDay static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>200</posY>
+		<label>#WorldWeather.TranslationAllSaintsDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>AllSaintsDay label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>200</posY>
+		<label>#WorldWeather.CalendarAllSaintsDay</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Self-defined1 static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>225</posY>
+		<label>#WorldWeather.CalendarSelfDefined0DayDescription</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined0DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Self-defined1 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>225</posY>
+		<label>#WorldWeather.CalendarSelfDefined0Day</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined0DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Self-defined2 static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>250</posY>
+		<label>#WorldWeather.CalendarSelfDefined1DayDescription</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined1DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Self-defined2 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>250</posY>
+		<label>#WorldWeather.CalendarSelfDefined1Day</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined1DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Selfdefined3 static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>275</posY>
+		<label>#WorldWeather.CalendarSelfDefined2DayDescription</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined2DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Selfdefined3 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>275</posY>
+		<label>#WorldWeather.CalendarSelfDefined2Day</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined2DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Selfdefined4 static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>300</posY>
+		<label>#WorldWeather.CalendarSelfDefined3DayDescription</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined3DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Selfdefined4 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>300</posY>
+		<label>#WorldWeather.CalendarSelfDefined3Day</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined3DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Selfdefined5 static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>850</posX>
+		<posY>325</posY>
+		<label>#WorldWeather.CalendarSelfDefined4DayDescription</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined4DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Selfdefined5 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1100</posX>
+		<posY>325</posY>
+		<label>#WorldWeather.CalendarSelfDefined4Day</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined4DayDescription, )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>365</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<!-- *** Daylight savings *** -->
+
+	<control Style="Label">
+		<description>Daylight savings static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>525</posY>
+		<label>#WorldWeather.TranslationDaylight</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Daylight savings label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>525</posY>
+		<label>#WorldWeather.LocationDaylightStart - #WorldWeather.LocationDaylightEnd</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<!-- *** Seasons *** -->
+
+	<control Style="Label">
+		<description>SpringSeason static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>385</posY>
+		<label>#WorldWeather.TranslationSpringSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>SpringSeason label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>385</posY>
+		<label>#WorldWeather.CalendarSpringSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>SummerSeason static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>410</posY>
+		<label>#WorldWeather.TranslationSummerSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>SummerSeason label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>410</posY>
+		<label>#WorldWeather.CalendarSummerSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>AutumnSeason static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>435</posY>
+		<label>#WorldWeather.TranslationAutumnSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>AutumnSeason label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>435</posY>
+		<label>#WorldWeather.CalendarAutumnSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>WinterSeason static label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>460</posY>
+		<label>#WorldWeather.TranslationWinterSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>WinterSeason label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>460</posY>
+		<label>#WorldWeather.CalendarWinterSeason</label>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>500</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<visible>string.equals(#WorldWeather.View,Calendar)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	
+  </controls>
+</window>

@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>29052</id>
+    <defaultcontrol>5555</defaultcontrol>    
+    <allowoverlay>no</allowoverlay>   
+    <define>#viewmode:coverflow</define>    
+    <controls>
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+        <control>
+            <id>0</id>
+            <description>Fan Art</description>
+            <type>image</type>
+            <posx>0</posx>
+            <posy>0</posy>          
+            <width>1280</width>
+            <height>720</height> 
+            <colordiffuse>ffffffff</colordiffuse>         
+            <texture>#Youtube.fm.NowPlaying.Video.FanArt</texture>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>               
+            <animation effect="fade" time="300">visible</animation>
+            <animation effect="fade" time="300" delay="300">hidden</animation>
+        </control>
+
+	<control>
+		<description>fanart overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>fanart_overlay.png</texture>
+		<colordiffuse>90ffffff</colordiffuse>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Header">
+		<description>youtube.fm header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>YouTube.fm</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>youtube.fm logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_youtubefm.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            <description>Number of Files Label for Related Videos</description>
+            <type>label</type>
+            <id>1</id>
+            <posX>480</posX>
+            <posY>668</posY>
+            <label>#selectedindex/#itemcount</label>
+            <align>right</align>
+            <font>font13</font>
+            <visible>string.equals(#selectedindex)+string.equals(#itemcount)+control.hasfocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>      
+        </control> 		
+        <control>         
+            <id>101</id>
+            <description>Selected Item Label / similar Artist/Related Videos</description>
+            <type>fadelabel</type>
+            <posX>60</posX>
+            <posY>300</posY>
+            <width>430</width>
+            <align>left</align>
+            <label>#selecteditem</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>            
+        </control>
+        <control>
+	    <description>Full Screen Button</description>
+	    <type>button</type>
+	    <id>5555</id>
+	    <posX>135</posX>
+	    <posY>216</posY>
+	    <label>595</label>
+	    <action>18</action>            	    
+	    <onup>17</onup>
+	    <ondown>96</ondown>
+	    <onright>5555</onright>
+	    <onleft>5555</onleft>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        <control>
+	    <description>Info Screen Button/Jump To Info Screen</description>
+	    <type>button</type>
+	    <id>96</id>
+	    <posX>135</posX>
+	    <posY>250</posY>
+		<label>1020</label>           	    
+	    <onup>5555</onup>
+	    <ondown>166</ondown>
+	    <onright>96</onright>
+	    <onleft>96</onleft>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>TV background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>576</posX>
+		<posY>144</posY>
+		<width>632</width>
+		<height>432</height>
+		<texture>tv_background.png</texture>
+		<colordiffuse>95ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+                
+	<control>
+		<description>video window</description>
+		<type>videowindow</type>
+		<id>1</id>
+		<posX>583</posX>
+		<posY>185</posY>
+		<width>620</width>
+		<height>350</height>
+		<onleft>8</onleft>
+		<onright>99</onright>
+		<action>18</action>
+		<onup>21</onup>
+		<textureFocus>tv_focus_border.png</textureFocus>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+                                  
+        <control>
+            <description>HD Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>60</posX>
+            <posY>664</posY>
+            <width>70</width>
+            <height>40</height>
+            <keepaspectratio>yes</keepaspectratio>            
+            <texture>Logos\hd.png</texture>	  
+            <visible>string.equals(#Youtube.fm.NowPlaying.Video.IsHD, True)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>	        
+        </control>
+        <control>
+            <description>SD Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>60</posX>
+            <posY>664</posY>
+            <width>70</width>
+            <height>40</height>
+            <keepaspectratio>yes</keepaspectratio>            
+            <texture>Logos\sd.png</texture>	  
+            <visible>!string.equals(#Youtube.fm.NowPlaying.Video.IsHD, True)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>	        
+        </control>
+        <control>
+            <description>IsDownloaded Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>465</posX>
+            <posY>665</posY>
+            <width>40</width>
+            <height>30</height>
+            <keepaspectratio>yes</keepaspectratio>                            
+            <texture>download_button_focus.png</texture>
+            <visible>string.equals(#Youtube.fm.NowPlaying.Video.IsDownloaded, True)</visible>                                 
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>	        
+        </control>
+
+        <control>
+            <description>Downloading Notification Logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>465</posX>
+            <posY>665</posY>
+            <width>40</width>
+            <height>30</height>
+            <keepaspectratio>yes</keepaspectratio>            
+            <texture>download_button_nofocus.png</texture>	  
+            <visible>string.equals(#Youtube.fm.IsDownloading, true )</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>	        
+        </control>
+
+	<control>
+		<id>1</id>
+		<description>Progress background</description>
+		<type>image</type>
+		<posX>223</posX>
+		<posY>674</posY>
+		<width>224</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+                  <visible>string.equals(#Youtube.fm.IsDownloading, true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+                  <description>Downloading Progress Bar</description>
+                  <type>progress</type>
+                  <id>118</id>
+                  <posX>215</posX>
+                  <posY>678</posY>
+                  <width>240</width>
+                  <height>4</height>            
+                  <texturebg>-</texturebg>
+                  <label>#Youtube.fm.Download.Progress</label>
+                  <visible>string.equals(#Youtube.fm.IsDownloading, true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<description>artist label</description>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>70</posY>
+		<label>484</label>
+		<width>120</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+			                                                                               
+	<control>
+		<id>0</id>
+		<description>Artist Name Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>70</posY>
+		<width>340</width>         
+		<font>font14bold</font>
+		<label>#Youtube.fm.NowPlaying.Artist.Name</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<description>Video Title label</description>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>100</posY>
+		<label>369</label>
+		<width>120</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+		<id>0</id>
+		<description>Video Title Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>100</posY>
+		<width>340</width>
+		<font>font14bold</font>
+		<label>#Youtube.fm.NowPlaying.Video.Title</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        
+	<control>
+		<type>imagelist</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>132</posY>
+		<width>185</width>
+		<height>18</height>
+		<textureWidth>16</textureWidth>
+		<textureHeight>14</textureHeight>
+	<subitems>
+		<subitem>stargrey.png</subitem>
+		<subitem>starblue.png</subitem>
+	</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        
+        <control>
+		<id>0</id>
+		<description>Like</description>
+		<type>fadelabel</type>
+		<posX>195</posX>
+		<posY>130</posY>
+		<width>390</width>
+		<textcolor>ffb1b1b1</textcolor>         
+		<label>#Youtube.fm.NowPlaying.Video.NumLike</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Like Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<width>25</width>
+		<height>20</height>
+		<posX>160</posX>
+		<posY>132</posY>      
+		<texture>love.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+            	<visible>!string.equals(#Youtube.fm.NowPlaying.Video.NumLike,)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Dislike Value</description>
+		<type>fadelabel</type>
+		<posX>315</posX>
+		<posY>130</posY>
+		<width>390</width>
+		<textcolor>ffb1b1b1</textcolor>         
+		<label>#Youtube.fm.NowPlaying.Video.NumDisLike</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Hate Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<width>25</width>
+		<height>20</height>
+		<posX>280</posX>
+		<posY>132</posY>      
+		<texture>hate.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+            	<visible>!string.equals(#Youtube.fm.NowPlaying.Video.NumDisLike,)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        
+	<control Style="Label">
+		<id>0</id>
+		<description>ViewCount Label</description>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>155</posY>
+		<width>250</width>         
+		<label>#Youtube.fm.Translation.ViewCount.Label</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+            <id>0</id>
+            <description>ViewCount Value</description>
+            <type>label</type>
+            <posX>260</posX>
+            <posY>155</posY>
+            <width>180</width>         
+            <label>#Youtube.fm.NowPlaying.Video.ViewCount</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>            
+        <control Style="Label">
+            <id>0</id>
+            <description>FavoriteCount Label</description>
+            <type>label</type>
+            <posX>60</posX>
+            <posY>180</posY>
+            <width>250</width>         
+            <label>#Youtube.fm.Translation.FavoriteCount.Label</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>        
+        <control>
+            <id>0</id>
+            <description>FavoriteCount Value</description>
+            <type>label</type>
+            <posX>260</posX>
+            <posY>180</posY>
+            <width>180</width>         
+            <label>#Youtube.fm.NowPlaying.Video.FavoriteCount</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Progress bar background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>660</posX>
+		<posY>549</posY>
+		<width>466</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+            	<visible>player.hasmedia</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>progress bar</description>
+		<type>progress</type>
+		<id>118</id>
+		<posX>652</posX>
+		<posY>551</posY>
+		<width>483</width>
+		<label>#percentage</label>
+            	<visible>player.hasmedia</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <description>Track Progress/Currentplaytime</description>            
+            <posX>643</posX>
+            <posY>544</posY>
+            <label>#currentplaytime</label>
+            <align>right</align>
+            	<visible>player.hasmedia</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <description>Track Progress/Duration</description>            
+            <posX>1145</posX>
+            <posY>544</posY>
+            <label>#Youtube.fm.NowPlaying.Video.Duration</label>
+            <align>left</align>
+            	<visible>player.hasmedia</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>50</posX>
+		<posY>295</posY>
+		<width>445</width>
+		<texture>seperator.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+        
+        <control Style="Label">
+            <id>0</id>
+            <description>Similar Artists Label</description>
+            <type>label</type>
+            <posX>60</posX>
+            <posY>325</posY>
+            <label>#Youtube.fm.Translation.SimilarArtists.Label</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>166</id>
+            <description>Similar Artists List</description>
+            <type>listcontrol</type>            
+            <onleft>166</onleft>
+            <onright>50</onright>
+            <onup>96</onup>
+            <ondown>50</ondown>               
+            <posX>60</posX>
+            <posY>355</posY>
+            <width>370</width>
+            <height>140</height>
+            <textXOff>-10</textXOff>
+            <textXOff3>5</textXOff3>            
+            <IconXOff>1980</IconXOff>
+            <spaceBetweenItems>0</spaceBetweenItems>            
+    	<spinPosX>430</spinPosX>
+    	<spinPosY>440</spinPosY>
+		<textureFocus>list_sub_focus_arrow.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<textureHeight>32</textureHeight>
+		<font>font12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>	    
+	</control>
+        <control Style="Label">
+            <id>0</id>
+            <description>Related Videos Label</description>
+            <type>label</type>
+            <posX>60</posX>
+            <posY>460</posY>
+            <label>#Youtube.fm.Translation.RelatedVideos.Label</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+        </control>         
+        <control>
+          <description>composite control consisting of a list control and a thumbnail panel</description>
+          <type>facadeview</type>
+          <id>50</id>
+          <animation effect="zoom" start="100,100" end="103,103" time="100">focus</animation>
+          <animation effect="zoom" start="103,103" end="100,100" time="50">unfocus</animation>
+
+	  <control>
+            <description>listcontrol</description>
+            <type>listcontrol</type>
+            <id>50</id>
+            <scrollOffset>2</scrollOffset>
+	</control>
+
+          <control>
+            <description>Cover Flow view</description>
+            <type>coverflow</type>
+            <colordiffuse>90ffffff</colordiffuse>
+            <dimColor>90ffffff</dimColor>
+            <id>50</id>
+            <posX>210</posX>
+            <posY>515</posY>
+            <width>105</width>
+            <height>150</height>
+            <onup>166</onup>
+            <ondown>50</ondown>            
+            <selectedCard>0</selectedCard>
+            <cardWidth>180</cardWidth>
+            <cardHeight>130</cardHeight>
+            <cardVAlign>Top</cardVAlign>
+            <thumbZoom>yes</thumbZoom>
+            <angle>25</angle>
+            <sideShift>85</sideShift>
+            <sideGap>60</sideGap>
+            <sideDepth>65</sideDepth>
+            <offsetY>0</offsetY>
+            <selectedOffsetY>0</selectedOffsetY>
+            <speed>8</speed>
+            <backgroundHeight>250</backgroundHeight>
+            <backgroundWidth>1280</backgroundWidth>
+            <backgroundX>0</backgroundX>
+            <backgroundY>470</backgroundY>
+            <backgroundDiffuse>FF000000</backgroundDiffuse>
+            <background>background2.png</background>
+            <showBackground>no</showBackground>
+            <foregroundHeight>720</foregroundHeight>
+            <foregroundWidth>1280</foregroundWidth>
+            <foregroundX>0</foregroundX>
+            <foregroundY>0</foregroundY>
+            <foregroundDiffuse>FF000000</foregroundDiffuse>
+            <foreground></foreground>
+            <showForeground>no</showForeground>
+            <showFrame>yes</showFrame>
+            <frameWidth>230</frameWidth>
+            <frameHeight>150</frameHeight>
+            <spinSpeed>8</spinSpeed>
+            <unfocusedAlpha>FF</unfocusedAlpha>
+            <folderPrefix>[</folderPrefix>
+            <folderSuffix>]</folderSuffix>
+            <font1>font13</font1>
+            <font2>font10</font2>
+            <label1>#selecteditem</label1>
+            <label2>#selecteditem2</label2>
+            <textColor>FFFFFFFF</textColor>
+            <remoteColor>FFFF0000</remoteColor>
+            <playedColor>FFA0D0FF</playedColor>
+            <downloadColor>FF00FF00</downloadColor>
+            <selectedColor>FFFFFFFF</selectedColor>
+            <shadowAngle>20</shadowAngle>
+            <shadowDistance>0</shadowDistance>
+            <shadowColor>FF000000</shadowColor>
+            <label1YOff>405</label1YOff>
+            <label2YOff>430</label2YOff>
+            <pageSize>5</pageSize>
+            <scrollbarBackground>bar_hor.png</scrollbarBackground>
+            <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+            <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+            <scrollbarYOff>955</scrollbarYOff>
+            <showScrollbar>no</showScrollbar>
+                     
+            <subitems>
+              <subitem>
+                <![CDATA[                 <controls>            
+            </controls>]]></subitem>
+          </subitems>
+        </control>
+      </control>        
+    </controls>
+</window>

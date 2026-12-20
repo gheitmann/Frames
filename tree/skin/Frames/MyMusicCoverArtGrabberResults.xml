@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>508</id>
+  <defaultcontrol>20</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>cover art header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Cover art</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>cover art header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my pictures.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<type>image</type>
+      		<description>Album Art image</description>
+      		<id>10</id>
+      		<posX>60</posX>
+      		<posY>75</posY>
+      		<width>200</width>
+      		<height>150</height>
+      		<texture>-</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>image</type>
+      		<description>Amazon Logo image</description>
+      		<id>30</id>
+      		<posX>200</posX>
+      		<posY>590</posY>
+      		<width>167</width>
+      		<height>56</height>
+      		<texture>amazonlogo.png</texture>
+      		<align>center</align>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control Style="Title16">
+      		<type>label</type>
+      		<description>Album Cover Art Label</description>
+      		<id>11</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<label>4519</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<type>fadelabel</type>
+      		<description>Artist value</description>
+      		<id>12</id>
+      		<label>-</label>
+      		<posX>60</posX>
+      		<posY>225</posY>
+      		<width>440</width>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<type>fadelabel</type>
+      		<description>Album value</description>
+      		<id>13</id>
+      		<posX>60</posX>
+      		<posY>255</posY>
+      		<width>440</width>
+      		<label>-</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>Release year value</description>
+      		<id>14</id>
+      		<posX>60</posX>
+      		<posY>280</posY>
+      		<label>-</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<type>label</type>
+      		<description>No matches label</description>
+      		<id>15</id>
+      		<posX>572</posX>
+      		<posY>104</posY>
+      		<label>4516</label>
+	  	<visible>false</visible>
+      		<width>620</width>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>album view listcontrol</description>
+      		<type>listcontrol</type>
+                <subtype>album</subtype>
+      		<id>25</id>
+      		<onleft>20</onleft>
+      		<onright>25</onright>
+      		<onup>25</onup>
+      		<ondown>25</ondown>
+		<posX>540</posX>
+		<posY>140</posY>
+		<height>470</height>
+    		<width>680</width>
+                <textXOff>34</textXOff>
+		<textYOff>20</textYOff>
+		<textXOff2>660</textXOff2>
+		<textYOff2>65</textYOff2>
+		<textcolor>ffffffff</textcolor>
+		<textcolor2>ffffffff</textcolor2>
+                <itemWidth>80</itemWidth>
+                <itemHeight>80</itemHeight>
+                <IconXOff>21</IconXOff>
+                <IconYOff>14</IconYOff>
+                <PinIconWidth>20</PinIconWidth>
+                <PinIconHeight>20</PinIconHeight>
+                <PinIconXOff>72</PinIconXOff>
+                <PinIconYOff>22</PinIconYOff>
+                <spaceBetweenItems>0</spaceBetweenItems>
+                <textureHeight>108</textureHeight>
+                <scrollOffset>1</scrollOffset>
+    		<spinPosX>570</spinPosX>
+    		<spinPosY>582</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinCanFocus>no</spinCanFocus>
+    		<textureFocus>listcontrol_focus.png</textureFocus>
+    		<textureNoFocus>listcontrol_nofocus.png</textureNoFocus>
+                <keepaspectratio>yes</keepaspectratio>
+	</control>
+
+    	<control>
+      		<type>button</type>
+      		<description>Skip button</description>
+      		<id>20</id>
+      		<posX>130</posX>
+      		<posY>500</posY>
+      		<onleft>20</onleft>
+      		<onright>25</onright>
+      		<onup>20</onup>
+      		<ondown>21</ondown>
+      		<label>4520</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>button</type>
+      		<description>Cancel button</description>
+      		<id>21</id>
+      		<posX>130</posX>
+      		<posY>540</posY>
+      		<onleft>21</onleft>
+      		<onright>25</onright>
+      		<onup>20</onup>
+      		<ondown>21</ondown>
+      		<label>222</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+  </controls>
+</window>

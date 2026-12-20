@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!-- *** Graphic Devices *** -->
+		<control>
+			<description>Devices Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>144</posY>
+			<width>38</width>
+			<height>38</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo\htpcinfo_device.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Devices</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>144</posY>
+			<label>Devices</label>
+			<font>font11</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>Graphic Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>165</posY>
+			<label>Graphic (#HTPCInfo.DisplayDeviceCount):</label>
+			<font>font10</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Graphic Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>165</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.DisplayDevice1Description (Driver version #HTPCInfo.DisplayDevice1DriverVersion)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** TV Devices *** -->
+		<!--<control Style="Label10">
+			<description>TV Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>183</posY>
+			<label>TV (#HTPCInfo.TVDeviceCount):</label>
+			<font>font10</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>183</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on #HTPCInfo.TVServerIPAddress</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>195</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type), #HTPCInfo.TVDevice2Enabled</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>>
+		</control>
+		<control>
+			<description>TV device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>211</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.TVDevice3Name (#HTPCInfo.TVDevice3Type), #HTPCInfo.TVDevice3Enabled</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+
+		<!-- *** Keyboard Devices *** -->
+		<control Style="Label10">
+			<description>Keyboard Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>183</posY>
+			<label>Keyboard (#HTPCInfo.KeyboardDeviceCount):</label>
+			<font>font10</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Keyboard Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>183</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.KeyboardDevice1Name</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Pointing Devices *** -->
+		<control Style="Label10">
+			<description>Pointing Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>201</posY>
+			<label>Pointing (#HTPCInfo.PointingDeviceCount):</label>
+			<font>font10</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>201</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.PointingDevice1Name (#HTPCInfo.PointingDevice1Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>219</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.PointingDevice2Name (#HTPCInfo.PointingDevice2Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<!--<control>
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>225</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.PointingDevice3Name (#HTPCInfo.PointingDevice3Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>241</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.PointingDevice4Name (#HTPCInfo.PointingDevice4Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+
+		<!-- *** Sound Devices *** -->
+		<control Style="Label10">
+			<description>Sound Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>237</posY>
+			<label>Sound (#HTPCInfo.SoundDeviceCount):</label>
+			<font>font10</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Sound Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>237</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.SoundDevice1Name (#HTPCInfo.SoundDevice1Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Sound Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>255</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.SoundDevice2Name (#HTPCInfo.SoundDevice2Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<!--<control>
+			<description>Sound Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>289</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.SoundDevice3Name (#HTPCInfo.SoundDevice3Manufacturer)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+
+		<!-- *** Network Devices *** -->
+		<control Style="Label10">
+			<description>Network Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>273</posY>
+			<label>Network (#HTPCInfo.NetworkDeviceCount):</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Network Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>273</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.NetworkDevice1Description (#HTPCInfo.NetworkDevice1Manufacturer) #HTPCInfo.NetworkDevice1Type</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Network Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>291</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.NetworkDevice2Description (#HTPCInfo.NetworkDevice2Manufacturer) #HTPCInfo.NetworkDevice2Type</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Network Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>309</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.NetworkDevice3Description (#HTPCInfo.NetworkDevice3Manufacturer) #HTPCInfo.NetworkDevice3Type</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Drive Devices *** -->
+		<control Style="Label10">
+			<description>Drive Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>327</posY>
+			<label>Disk Drives (#HTPCInfo.DriveCount):</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Drive Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>327</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Drive1Model, Interface #HTPCInfo.Drive1InterfaceType, Format #HTPCInfo.Drive1Type, #HTPCInfo.Drive1PartitionCount partition(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Drive Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>345</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Drive2Model, Interface #HTPCInfo.Drive2InterfaceType, Format #HTPCInfo.Drive2Type, #HTPCInfo.Drive2PartitionCount partition(s)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Optical Drive *** -->
+		<control Style="Label">
+			<description>Optical Drive Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>363</posY>
+			<label>Optical Drives (#HTPCInfo.OpticalDriveCount):</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Optical Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>363</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.OpticalDrive1Description (#HTPCInfo.OpticalDrive1Type)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Optical Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>381</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.OpticalDrive2Description (#HTPCInfo.OpticalDrive2Type)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Clients *** -->
+		<control>
+			<description>Clients Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>399</posY>
+			<width>38</width>
+			<height>38</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo\htpcinfo_client.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Clients</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>399</posY>
+			<label>Clients</label>
+			<font>font11</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>Client Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>420</posY>
+			<label>Clients (#HTPCInfo.TVClientCount):</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Client Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>420</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Client Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>438</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.TVClient2Name (#HTPCInfo.TVClient2IPAddress), #HTPCInfo.TVClient2Stream (active #HTPCInfo.TVClient2Active)</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Codecs *** -->
+		<control>
+			<description>Codecs Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>456</posY>
+			<width>38</width>
+			<height>38</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>HTPCInfo\htpcinfo_codec.png</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Codecs</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>456</posY>
+			<label>Codecs</label>
+			<font>font11</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>Codec Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>520</posX>
+			<posY>477</posY>
+			<label>Codecs (#HTPCInfo.CodecCount):</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Codec Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>495</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Codec1Description (#HTPCInfo.Codec1Manufacturer) Version #HTPCInfo.Codec1Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Codec Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>513</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Codec2Description (#HTPCInfo.Codec2Manufacturer) Version #HTPCInfo.Codec2Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Codec Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>531</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Codec3Description (#HTPCInfo.Codec3Manufacturer) Version #HTPCInfo.Codec3Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Codec Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>670</posX>
+			<posY>549</posY>
+			<font>font10</font>
+			<label>#HTPCInfo.Codec3Description (#HTPCInfo.Codec3Manufacturer) Version #HTPCInfo.Codec3Version</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

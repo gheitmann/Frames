@@ -1,0 +1,228 @@
+<window>
+   <id>10236</id>
+   <defaultcontrol>2</defaultcontrol>
+   <allowoverlay>no</allowoverlay>
+   <disabletopbar>yes</disabletopbar>
+   <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+      <control>
+         <type>image</type>
+         <id>25</id>
+         <posX>390</posX>
+         <posY>280</posY>
+         <width>500</width>
+         <height>190</height>
+         <texture>dialog_background.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+      <control>
+         <type>image</type>
+         <id>0</id>
+         <posX>392</posX>
+         <posY>321</posY>
+         <width>496</width>
+         <height>7</height>
+         <texture>osd_progress_background.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+      <control Style="Title14">
+         <type>label</type>
+         <id>24</id>
+         <posX>410</posX>
+         <posY>288</posY>
+         <label>Search for address or location</label>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+
+      <control>
+         <type>button</type>
+         <id>2</id>
+         <posX>410</posX>
+         <posY>331</posY>
+         <onleft>2</onleft>
+         <onright>21</onright>
+         <onup>17</onup>
+         <ondown>3</ondown>
+         <animation>unfocus</animation>
+         <label>Street:</label>
+    	 <font>font12</font>
+         <width>140</width>
+         <height>24</height>
+      	 <textXOff>5</textXOff>
+      	 <textYOff>-1</textYOff>
+      </control>
+      <control>
+         <type>image</type>
+         <id>0</id>
+         <posX>565</posX>
+         <posY>331</posY>
+         <width>310</width>
+         <height>24</height>
+         <texture>rss_bg.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+         <type>label</type>
+         <id>12</id>
+         <posX>575</posX>
+         <posY>330</posY>
+         <label>x</label>
+      </control>
+      <control>
+         <type>button</type>
+         <id>3</id>
+         <posX>410</posX>
+         <posY>356</posY>
+         <onleft>3</onleft>
+         <onright>21</onright>
+         <onup>2</onup>
+         <ondown>4</ondown>
+         <animation>unfocus</animation>
+         <label>City:</label>
+    	 <font>font12</font>
+         <width>140</width>
+         <height>24</height>
+      	<textXOff>5</textXOff>
+      	<textYOff>-1</textYOff>
+      </control>
+      <control>
+         <type>image</type>
+         <id>0</id>
+         <posX>565</posX>
+         <posY>356</posY>
+         <width>310</width>
+         <height>24</height>
+         <texture>rss_bg.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+         <type>label</type>
+         <id>13</id>
+         <posX>575</posX>
+         <posY>355</posY>
+         <label>x</label>
+      </control>
+      <control>
+         <type>button</type>
+         <id>4</id>
+         <posX>410</posX>
+         <posY>381</posY>
+         <onleft>4</onleft>
+         <onright>21</onright>
+         <onup>3</onup>
+         <ondown>5</ondown>
+         <animation>unfocus</animation>
+         <label>Country:</label>
+    	 <font>font12</font>
+         <width>140</width>
+         <height>24</height>
+      	<textXOff>5</textXOff>
+      	<textYOff>-1</textYOff>
+      </control>
+      <control>
+         <type>image</type>
+         <id>0</id>
+         <posX>565</posX>
+         <posY>381</posY>
+         <width>310</width>
+         <height>24</height>
+         <texture>rss_bg.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+         <type>label</type>
+         <id>14</id>
+         <posX>575</posX>
+         <posY>380</posY>
+         <label>x</label>
+      </control>
+      <control>
+         <type>button</type>
+         <id>5</id>
+         <posX>410</posX>
+         <posY>407</posY>
+         <onleft>5</onleft>
+         <onright>21</onright>
+         <onup>4</onup>
+         <ondown>21</ondown>
+         <animation>unfocus</animation>
+         <label>Placename:</label>
+    	 <font>font12</font>
+         <width>140</width>
+         <height>24</height>
+      	<textXOff>5</textXOff>
+      	<textYOff>-1</textYOff>
+      </control>
+      <control>
+         <type>image</type>
+         <id>0</id>
+         <posX>565</posX>
+         <posY>407</posY>
+         <width>310</width>
+         <height>24</height>
+         <texture>rss_bg.png</texture>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+         <type>label</type>
+         <id>15</id>
+         <posX>575</posX>
+         <posY>405</posY>
+         <label>x</label>
+      </control>
+      <control>
+         <type>button</type>
+         <id>21</id>
+         <posX>450</posX>
+         <posY>438</posY>
+         <onleft>5</onleft>
+         <onright>22</onright>
+         <onup>5</onup>
+         <ondown>21</ondown>
+         <label>Search</label>
+         <width>150</width>
+         <height>26</height>
+      	<textalign>center</textalign>
+      	<textXOff>0</textXOff>
+      	<textYOff>0</textYOff>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+         <type>button</type>
+         <id>22</id>
+         <posX>680</posX>
+         <posY>438</posY>
+         <onleft>21</onleft>
+         <onright>22</onright>
+         <onup>5</onup>
+         <ondown>22</ondown>
+         <label>Cancel</label>
+         <width>150</width>
+         <height>26</height>
+      	<textalign>center</textalign>
+      	<textXOff>0</textXOff>
+      	<textYOff>0</textYOff>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      </control>
+   </controls>
+</window>

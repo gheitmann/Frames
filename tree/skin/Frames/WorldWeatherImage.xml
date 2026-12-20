@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	
+	<controls>
+
+		<!-- *** Images *** -->
+
+	<control>
+		<description>Image 0</description>
+		<type>image</type>
+		<id>200</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<texture>#WorldWeather.ImageWeather0</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(300)</visible>
+	</control>
+
+	<control>
+		<description>Image 1</description>
+		<type>image</type>
+		<id>201</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather1</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(301)</visible>
+	</control>
+
+	<control>
+		<description>Image 2</description>
+		<type>image</type>
+		<id>202</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather2</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(302)</visible>
+	</control>
+
+	<control>
+		<description>Image 3</description>
+		<type>image</type>
+		<id>203</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather3</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(303)</visible>
+	</control>
+
+	<control>
+		<description>Image 4</description>
+		<type>image</type>
+		<id>204</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather4</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(304)</visible>
+	</control>
+
+	<control>
+		<description>Image 5</description>
+		<type>image</type>
+		<id>205</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather5</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(305)</visible>
+	</control>
+
+	<control>
+		<description>Image 6</description>
+		<type>image</type>
+		<id>206</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather6</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(306)</visible>
+	</control>
+
+	<control>
+		<description>Image 7</description>
+		<type>image</type>
+		<id>207</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather7</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(307)</visible>
+	</control>
+
+	<control>
+		<description>Image 8</description>
+		<type>image</type>
+		<id>208</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather8</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(308)</visible>
+	</control>
+
+	<control>
+		<description>Image 9</description>
+		<type>image</type>
+		<id>209</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather9</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(309)</visible>
+	</control>
+
+	<control>
+		<description>Image 10</description>
+		<type>image</type>
+		<id>210</id>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageWeather10</texture>
+		<visible>string.equals(#WorldWeather.View,Image)+Control.hasfocus(310)</visible>
+	</control>
+
+		<!-- *** Image Buttons *** -->
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>465</posX>
+		<posY>577</posY>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1, Horizontal, true)</layout>
+
+		<control>
+			<id>300</id>
+			<description>Image 0 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>300</ondown>
+			<onleft>2</onleft>
+			<onright>301</onright>
+			<label>#WorldWeather.ImageWeather0Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather0, )</visible>
+		</control>
+		<control>
+			<id>301</id>
+			<description>Image 1 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>301</ondown>
+			<onleft>300</onleft>
+			<onright>302</onright>
+			<label>#WorldWeather.ImageWeather1Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather1, )</visible>
+		</control>
+		<control>
+			<id>302</id>
+			<description>Image 2 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>302</ondown>
+			<onleft>301</onleft>
+			<onright>303</onright>
+			<label>#WorldWeather.ImageWeather2Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather2, )</visible>
+		</control>
+		<control>
+			<id>303</id>
+			<description>Image 3 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>303</ondown>
+			<onleft>302</onleft>
+			<onright>304</onright>
+			<label>#WorldWeather.ImageWeather3Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather3, )</visible>
+		</control>
+		<control>
+			<id>304</id>
+			<description>Image 4 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>304</ondown>
+			<onleft>303</onleft>
+			<onright>305</onright>
+			<label>#WorldWeather.ImageWeather4Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather4, )</visible>
+		</control>
+		<control>
+			<id>305</id>
+			<description>Image 5 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>30</height>
+			<onup>306</onup>
+			<ondown>305</ondown>
+			<onleft>304</onleft>
+			<onright>305</onright>
+			<label>#WorldWeather.ImageWeather5Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather5, )</visible>
+		</control>
+	</control>
+
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>465</posX>
+		<posY>108</posY>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1, Horizontal, true)</layout>
+
+
+		<control>
+			<id>306</id>
+			<description>Image 6 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>32</height>
+			<onup>306</onup>
+			<ondown>300</ondown>
+			<onleft>2</onleft>
+			<onright>307</onright>
+			<label>#WorldWeather.ImageWeather6Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather6, )</visible>
+		</control>
+		<control>
+			<id>307</id>
+			<description>Image 7 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>32</height>
+			<onup>307</onup>
+			<ondown>300</ondown>
+			<onleft>306</onleft>
+			<onright>308</onright>
+			<label>#WorldWeather.ImageWeather7Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather7, )</visible>
+		</control>
+		<control>
+			<id>308</id>
+			<description>Image 8 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>32</height>
+			<onup>308</onup>
+			<ondown>300</ondown>
+			<onleft>307</onleft>
+			<onright>309</onright>
+			<label>#WorldWeather.ImageWeather8Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather8, )</visible>
+		</control>
+		<control>
+			<id>309</id>
+			<description>Image 9 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>32</height>
+			<onup>309</onup>
+			<ondown>300</ondown>
+			<onleft>308</onleft>
+			<onright>310</onright>
+			<label>#WorldWeather.ImageWeather9Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather9, )</visible>
+		</control>
+		<control>
+			<id>310</id>
+			<description>Image 10 Button</description>
+			<type>button</type>
+      			<width>122</width>
+      			<height>32</height>
+			<onup>310</onup>
+			<ondown>300</ondown>
+			<onleft>309</onleft>
+			<onright>310</onright>
+			<label>#WorldWeather.ImageWeather10Description</label>
+			<font>font10</font>
+      			<textalign>center</textalign>
+      			<textXOff>0</textXOff>
+      			<textYOff>0</textYOff>
+			<visible>string.equals(#WorldWeather.View,Image)+!string.equals(#WorldWeather.ImageWeather10, )</visible>
+		</control>
+	</control>
+
+		<!-- *** Image Facade *** -->
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<visible>!control.HasFocus(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<description>Flat facade</description>
+				<type>facadeview</type>
+				<id>50</id>
+		</control>
+	</control>
+
+
+	</controls>
+</window>

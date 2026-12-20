@@ -1,0 +1,692 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>708</id>
+  <defaultcontrol>19</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>General screen image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>6025</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>buttons</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>485</posX>
+      		<posY>170</posY>
+      		<layout>StackLayout</layout>
+
+      		<control>
+        		<description>add button</description>
+        		<type>button</type>
+        		<id>19</id>
+        		<label>200039</label>
+        		<onright>2</onright>
+      		</control>
+
+      		<control>
+        		<description>remove button</description>
+        		<type>button</type>
+        		<id>20</id>
+        		<label>200040</label>
+        		<onright>2</onright>
+      		</control>
+
+      		<control>
+        		<description>reset button</description>
+        		<type>button</type>
+        		<id>18</id>
+        		<label>886</label>
+        		<ondown>22</ondown>
+        		<onright>2</onright>
+      		</control>
+
+    	</control>
+
+    	<control>
+      		<description>skip steps seconds</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>840</posX>
+      		<posY>155</posY>
+      		<layout>StackLayout(25)</layout>
+
+      		<control>
+        		<type>label</type>
+        		<description>skip steps seconds</description>
+        		<id>1</id>
+        		<label>9997</label>
+      		</control>
+
+      		<control>
+        		<description>remove button</description>
+        		<type>button</type>
+        		<id>0</id>
+        		<height>10</height>
+        		<visible>no</visible>
+      		</control>
+
+      		<control>
+        		<description>Step 1</description>
+        		<type>checkmark</type>
+        		<id>2</id>
+        		<label> 5</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>19</onleft>
+        		<onright>6</onright>
+        		<onup>5</onup>
+        		<ondown>3</ondown>
+      		</control> 
+
+      		<control>
+        		<description>Step 2</description>
+        		<type>checkmark</type>
+        		<id>3</id>
+        		<label> 15</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>20</onleft>
+        		<onright>7</onright>
+        		<onup>2</onup>
+        		<ondown>4</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 3</description>
+        		<type>checkmark</type>
+        		<id>4</id>
+        		<label> 30</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>20</onleft>
+        		<onright>8</onright>
+        		<onup>3</onup>
+        		<ondown>5</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 4</description>
+        		<type>checkmark</type>
+        		<id>5</id>
+        		<label> 45</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>18</onleft>
+        		<onright>9</onright>
+        		<onup>4</onup>
+        		<ondown>22</ondown>
+      		</control>
+
+    	</control>
+
+    	<control>
+      		<description>skip steps minutes</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>980</posX>
+      		<posY>155</posY>
+      		<layout>StackLayout(25)</layout>
+
+      		<control>
+        		<description>skip steps minutes</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<label>9998</label>
+      		</control>
+
+      		<control>
+        		<description>remove button</description>
+        		<type>button</type>
+        		<id>0</id>
+        		<height>10</height>
+        		<visible>no</visible>
+      		</control>
+
+      		<control>
+        		<description>Step 5</description>
+        		<type>checkmark</type>
+        		<id>6</id>
+        		<label> 1</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>2</onleft>
+        		<onright>14</onright>
+        		<onup>13</onup>
+        		<ondown>7</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 6</description>
+        		<type>checkmark</type>
+        		<id>7</id>
+        		<label> 3</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>3</onleft>
+        		<onright>15</onright>
+        		<onup>6</onup>
+        		<ondown>8</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 7</description>
+        		<type>checkmark</type>
+        		<id>8</id>
+        		<label> 5</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>4</onleft>
+        		<onright>16</onright>
+        		<onup>7</onup>
+        		<ondown>9</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 8</description>
+        		<type>checkmark</type>
+        		<id>9</id>
+        		<label> 7</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>5</onleft>
+        		<onright>17</onright>
+        		<onup>8</onup>
+        		<ondown>10</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 9</description>
+        		<type>checkmark</type>
+        		<id>10</id>
+        		<label> 10</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>5</onleft>
+        		<onright>17</onright>
+        		<onup>9</onup>
+        		<ondown>11</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 10</description>
+        		<type>checkmark</type>
+        		<id>11</id>
+        		<label> 15</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>5</onleft>
+        		<onright>17</onright>
+        		<onup>10</onup>
+        		<ondown>12</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 11</description>
+        		<type>checkmark</type>
+        		<id>12</id>
+        		<label> 30</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>5</onleft>
+        		<onright>17</onright>
+        		<onup>11</onup>
+        		<ondown>13</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 12</description>
+        		<type>checkmark</type>
+        		<id>13</id>
+        		<label> 45</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>5</onleft>
+        		<onright>17</onright>
+        		<onup>12</onup>
+        		<ondown>22</ondown>
+      		</control>
+
+    	</control>
+
+    	<control>
+      		<description>skip steps hours</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>1120</posX>
+      		<posY>155</posY>
+      		<layout>StackLayout(25)</layout>
+
+      		<control>
+        		<description>skip steps hours</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<label>9999</label>
+      		</control>
+
+      		<control>
+        		<description>remove button</description>
+        		<type>button</type>
+        		<id>0</id>
+        		<height>10</height>
+        		<visible>no</visible>
+      		</control>
+
+      		<control>
+        		<description>Step 13</description>
+        		<type>checkmark</type>
+        		<id>14</id>
+        		<label> 1</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>6</onleft>
+        		<onright>14</onright>
+        		<onup>17</onup>
+        		<ondown>15</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 14</description>
+        		<type>checkmark</type>
+        		<id>15</id>
+        		<label> 1.5</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>7</onleft>
+        		<onright>15</onright>
+        		<onup>14</onup>
+        		<ondown>16</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 15</description>
+        		<type>checkmark</type>
+        		<id>16</id>
+        		<label> 2</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>8</onleft>
+        		<onright>16</onright>
+        		<onup>15</onup>
+        		<ondown>17</ondown>
+      		</control>
+
+      		<control>
+        		<description>Step 16</description>
+        		<type>checkmark</type>
+        		<id>17</id>
+        		<label> 3</label>
+      			<font>font11</font>
+        		<align>right</align>
+        		<onleft>9</onleft>
+        		<onright>17</onright>
+        		<onup>16</onup>
+        		<ondown>22</ondown>
+      		</control>
+
+    	</control>
+
+    	<control>
+      		<description>skip steps labels</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<dimColor>0xFFFFFFFF</dimColor>
+
+      		<control Style="Title14">
+        		<description>Current config static</description>
+        		<type>label</type>
+        		<id>1</id>
+        		<posX>485</posX>
+        		<posY>290</posY>
+        		<label>143</label>
+      		</control>
+
+      		<control>
+        		<description>Current config dynamic</description>
+        		<type>label</type>
+        		<id>21</id>
+      			<font>font11</font>
+        		<posX>485</posX>
+        		<posY>320</posY>
+        		<label>15,30,60,300</label>
+      		</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>350</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    </control>
+
+		<!--timeout group-->
+				<control Style="Label">
+					<type>label</type>
+					<description>timeout label</description>
+					<id>1</id>
+					<label>300139</label>
+					<posX>485</posX>
+					<posY>355</posY>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+				</control>
+			<control>
+					<description>Timeout button</description>
+					<type>button</type>
+					<id>22</id>
+					<label>300140</label>
+					<onup>18</onup>
+					<ondown>23</ondown>
+					<onright>22</onright>
+					<posX>485</posX>
+					<posY>385</posY>
+      					<width>700</width>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<control>
+					<type>label</type>
+					<description>timeout value label</description>
+					<id>1</id>
+					<label>#timeoutValue</label>
+					<font>font13</font>
+					<posX>1170</posX>
+					<posY>390</posY>
+        				<align>right</align>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+			<!--skip type-->
+			<control Style="Label">
+					<type>label</type>
+					<description>skip type label</description>
+					<id>1</id>
+					<label>300141</label>
+					<posX>485</posX>
+					<posY>425</posY>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+				</control>			
+				<control>
+					<description>skip type relative button</description>
+					<type>checkbutton</type>
+					<id>23</id>
+					<label>300142</label>
+					<ondown>24</ondown>
+					<onright>23</onright>
+					<posX>485</posX>
+					<posY>455</posY>
+      					<width>700</width>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+				</control>
+				<control>
+					<description>skip type constant button</description>
+					<type>checkbutton</type>
+					<id>24</id>
+					<label>300143</label>
+					<ondown>25</ondown>
+					<onright>24</onright>
+					<posX>485</posX>
+					<posY>495</posY>
+      					<width>700</width>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+				</control>
+				<control>
+					<description>Skip value button</description>
+					<type>button</type>
+					<id>25</id>
+					<label>300144</label>
+					<onright>25</onright>
+					<posX>485</posX>
+					<posY>535</posY>
+					<ondown>19</ondown>
+      					<width>700</width>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+				</control>
+				<control>
+					<type>label</type>
+					<description>Skip value label</description>
+					<id>1</id>
+					<label>#skipValue</label>
+					<font>font13</font>
+					<posX>1170</posX>
+					<posY>540</posY>
+        				<align>right</align>
+      					<animation effect="fade" time="250">WindowOpen</animation>
+      					<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+
+
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.time.Label</label>
+		<visible>[Control.Hasfocus(18)|Control.Hasfocus(19)|Control.Hasfocus(20)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.time.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.time.Label</label>
+		<visible>[Control.Hasfocus(2)|Control.Hasfocus(3)|Control.Hasfocus(4)|Control.Hasfocus(5)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.time.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.time.Label</label>
+		<visible>[Control.Hasfocus(6)|Control.Hasfocus(7)|Control.Hasfocus(8)|Control.Hasfocus(9)|Control.Hasfocus(10)|Control.Hasfocus(11)|Control.Hasfocus(12)|Control.Hasfocus(13)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.time.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.time.Label</label>
+		<visible>[Control.Hasfocus(14)|Control.Hasfocus(15)|Control.Hasfocus(16)|Control.Hasfocus(17)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.time.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.timeout.Label</label>
+		<visible>Control.Hasfocus(22)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.timeout.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.relative.Label</label>
+		<visible>Control.Hasfocus(23)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.relative.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.constant.Label</label>
+		<visible>Control.Hasfocus(24)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.constant.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.gui.skipstep.value.Label</label>
+		<visible>Control.Hasfocus(25)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.gui.skipstep.value.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

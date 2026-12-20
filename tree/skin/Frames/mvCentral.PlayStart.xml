@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--
+   **************************************************************************************
+   This file is an import to videoFullScreen.xml
+   **************************************************************************************
+   NOTE: *** DO NOT USE WindowOpen/WindowClose Animation Types in videoFullScreen.xml ***
+   **************************************************************************************
+   -->
+    <!-- ******** Pop next Video Box for mvCentral ********* -->
+
+   	<control>
+		<description>Nowplaying fullscreen background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>620</posY>
+		<width>1280</width>
+		<height>100</height>
+		<texture>rss_bg.png</texture>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+      		<colordiffuse>e0ffffff</colordiffuse>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<description>Now Playing Label</description>
+		<type>fadelabel</type>
+		<posX>40</posX>
+		<posY>630</posY>
+		<label>4540</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control Style="Label">
+		<id>0</id>
+		<description>title label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>660</posY>
+		<label>369</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Video Title Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>660</posY>
+		<label>#Play.Current.mvVideo</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control Style="Label">
+		<id>0</id>
+		<description>artist label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>685</posY>
+		<label>484</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Artist Title Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>685</posY>
+		<label>#Play.Current.mvArtist</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<description>Playing Next Label</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>630</posY>
+		<align>right</align>
+		<label>4541</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)+!string.equals(#Play.Next.mvVideo,#Play.Current.mvVideo)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Next Video Title Value</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>660</posY>
+		<align>right</align>
+		<label>#Play.Next.mvVideo</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)+!string.equals(#Play.Next.mvVideo,#Play.Current.mvVideo)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Next Artist Title Value</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>685</posY>
+		<align>right</align>
+		<label>#Play.Next.mvArtist</label>
+		<visible>!window.isosdvisible+!window.ispauseosdvisible+string.equals(#mvCentral.Play.Started,true)+!string.equals(#Play.Next.mvVideo,#Play.Current.mvVideo)</visible>
+		<animation effect="fade" time="300" delay="300">VisibleChange</animation>
+		<animation effect="slide" start="0,200" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+	</control>
+
+  </controls>
+</window>

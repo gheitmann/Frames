@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>
+	
+		<control Style="Title16">
+			<description>Selected Category Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>60</posX>
+			<posY>25</posY>
+			<width>440</width>
+			<label>#selecteditem #TVSeries.Translation.Series_Plural.Label</label>
+			<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Group Count</description>
+			<type>label</type>
+			<label>#TVSeries.GroupCount #TVSeries.Translation.Groups.Label</label>
+			<id>0</id>
+			<posX>1204</posX>
+			<posY>575</posY>
+			<align>right</align>
+			<font>font13</font>
+			<visible>control.isvisible(1240)+[facadeview.list | facadeview.album]</visible>			
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+        	<control>
+            		<description>Shows in this Group</description>
+            		<type>textboxscrollup</type>
+            		<id>631</id>
+            		<posY>305</posY>
+            		<width>440</width>
+            		<height>350</height>
+			<label>#TVSeries.Description</label>
+            		<visible>control.isvisible(1240)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+
+		<control>
+            		<description>Shows in this Group</description>
+            		<type>textboxscrollup</type>
+            		<id>631</id>
+            		<posY>310</posY>
+            		<width>370</width>
+            		<height>330</height>
+			<label>#TVSeries.Description</label>
+            		<visible>control.isvisible(1240)+facadeview.smallicons</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+	
+	</controls>
+</window>

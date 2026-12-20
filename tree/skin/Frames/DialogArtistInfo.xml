@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>2011</id>
+<defaultcontrol>6</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+  <define>#useSelectedFanart:Yes</define>
+<controls>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.music.fanart.xml</import>
+	<import>common.time.xml</import>
+
+	<control Style="Header">
+		<description>music header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>2</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>music header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my music.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	 </control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	 </control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>20</posX>
+		<posY>20</posY>
+		<width>400</width>
+		<height>680</height>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<texture>info_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>artistinfo header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>40</posX>
+		<posY>25</posY>
+		<label>102011</label>
+		<align>Left</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>75</posX>
+		<posY>387</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1)</layout>
+		
+		<control>
+			<description>Refresh</description>
+			<type>button</type>
+			<id>6</id>
+			<label>184</label>
+			<onright>6</onright>
+			<onleft>6</onleft>
+			<onup>17</onup>
+			<ondown>99</ondown>
+		</control>
+	</control>
+
+	<control Style="Title16">
+		<description>Artist</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>155</posY>
+		<label>484</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Artist value</description>
+		<type>label</type>
+		<id>20</id>
+		<posX>620</posX>
+		<posY>155</posY>
+		<font>font16bold</font>
+		<label>#ArtistInfo.Artist</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Born</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>208</posY>
+		<label>686</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Years active</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>235</posY>
+		<label>687</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Genres</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>262</posY>
+		<label>135</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Tones</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>289</posY>
+		<label>175</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Styles</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>316</posY>
+		<label>176</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Instruments</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>343</posY>
+		<label>688</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Artist value</description>
+		<type>label</type>
+		<id>21</id>
+		<posX>620</posX>
+		<posY>155</posY>
+		<font>font16bold</font>
+		<label>#ArtistInfo.Artist</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Born value</description>
+		<type>label</type>
+		<id>22</id>
+		<posX>620</posX>
+		<posY>208</posY>
+		<width>590</width>
+		<label>#ArtistInfo.Born</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Years Active value</description>
+		<type>label</type>
+		<id>23</id>
+		<posX>620</posX>
+		<posY>235</posY>
+		<width>590</width>
+		<label>#ArtistInfo.YearsActive</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Genres value</description>
+		<type>label</type>
+		<id>24</id>
+		<posX>620</posX>
+		<posY>262</posY>
+		<label>#ArtistInfo.Genres</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Tones value</description>
+		<type>fadelabel</type>
+		<id>25</id>
+		<posX>620</posX>
+		<posY>289</posY>
+		<width>590</width>
+		<label>#ArtistInfo.Tones</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Styles value</description>
+		<type>fadelabel</type>
+		<id>26</id>
+		<posX>620</posX>
+		<posY>316</posY>
+		<width>590</width>
+		<label>#ArtistInfo.Styles</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Instruments value</description>
+		<type>label</type>
+		<id>27</id>
+		<posX>620</posX>
+		<posY>343</posY>
+		<width>590</width>
+		<label>#ArtistInfo.Instruments</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>3</id>
+		<description>Artist image</description>
+		<type>image</type>
+		<posX>110</posX>
+		<posY>80</posY>
+		<width>215</width>
+		<height>215</height>
+		<texture>#ArtistInfo.Thumb</texture>
+		<align>center</align>
+		<keepaspectratio>yes</keepaspectratio>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>372</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>textarea</description>
+		<type>textboxscrollup</type>
+		<id>4</id>
+		<label>#ArtistInfo.Bio</label>
+		<posX>470</posX>
+		<posY>380</posY>
+		<width>740</width>
+		<height>190</height>
+		<onleft>6</onleft>
+		<onright>6</onright>
+		<onup>6</onup>
+		<ondown>6</ondown>
+		<spinPosX>470</spinPosX>
+		<spinPosY>585</spinPosY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+</controls>
+</window>

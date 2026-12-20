@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2013</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>390</posX>
+      <posY>280</posY>
+      <width>500</width>
+      <height>160</height>
+      <texture>dialog_background.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="Title14">
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>410</posX>
+      <posY>287</posY>
+      <width>460</width>
+      <label>934</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Rating label</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>410</posX>
+      <posY>325</posY>
+      <label>173</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>right button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>580</posX>
+      <posY>353</posY>
+      <width>18</width>
+      <height>18</height>
+      <textureFocus>arrow_round_right_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+      <onleft>11</onleft>
+      <onright>10</onright>
+      <onup>13</onup>
+      <ondown>13</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>left button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>410</posX>
+      <posY>353</posY>
+      <width>18</width>
+      <height>18</height>
+      <textureFocus>arrow_round_left_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+      <onleft>11</onleft>
+      <onright>10</onright>
+      <onup>13</onup>
+      <ondown>13</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Exit button</description>
+      <type>button</type>
+      <id>12</id>
+      <posX>838</posX>
+      <posY>286</posY>
+      <textureFocus>osd_info_button_focus.png</textureFocus>
+      <textureNoFocus>osd_info_button_focus.png</textureNoFocus>
+      <width>30</width>
+      <height>30</height>
+      <label>-</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>next item</description>
+      <type>button</type>
+      <id>13</id>
+      <posX>470</posX>
+      <posY>409</posY>
+      <width>18</width>
+      <height>18</height>
+      <textureFocus>arrow_round_right_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+      <onleft>14</onleft>
+      <onright>12</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Play</description>
+      <type>button</type>
+      <id>14</id>
+      <posX>440</posX>
+      <posY>409</posY>
+      <width>25</width>
+      <height>17</height>
+      <textureFocus>play.png</textureFocus>
+      <textureNoFocus>play_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <font>-</font>
+      <onleft>15</onleft>
+      <onright>13</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>previous item</description>
+      <type>button</type>
+      <id>15</id>
+      <posX>410</posX>
+      <posY>409</posY>
+      <width>18</width>
+      <height>18</height>
+      <textureFocus>arrow_round_left_focus.png</textureFocus>
+      <textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+      <onleft>15</onleft>
+      <onright>14</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Title</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>410</posX>
+      <posY>381</posY>
+      <label>204</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>430</posX>
+      <posY>351</posY>
+      <texture>stargrey.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>100</id>
+      <posX>430</posX>
+      <posY>351</posY>
+      <texture>starblue.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>460</posX>
+      <posY>351</posY>
+      <texture>stargrey.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>101</id>
+      <posX>460</posX>
+      <posY>351</posY>
+      <texture>starblue.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>490</posX>
+      <posY>351</posY>
+      <texture>stargrey.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>102</id>
+      <posX>490</posX>
+      <posY>351</posY>
+      <texture>starblue.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>520</posX>
+      <posY>351</posY>
+      <texture>stargrey.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>103</id>
+      <posX>520</posX>
+      <posY>351</posY>
+      <texture>starblue.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>550</posX>
+      <posY>351</posY>
+      <texture>stargrey.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>104</id>
+      <posX>550</posX>
+      <posY>351</posY>
+      <texture>starblue.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

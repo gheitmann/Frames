@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2020</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    	<control>
+      		<id>0</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>MediaPortal header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>1900</label>
+      		<align>right</align>
+      		<animation effect="fade" time="300">WindowOpen</animation>
+      		<animation effect="fade" time="300">WindowClose</animation>
+      		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+      		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>MediaPortal header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>MP-logo.png</texture>
+      		<animation effect="fade" time="300">WindowOpen</animation>
+      		<animation effect="fade" time="300">WindowClose</animation>
+      		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+      		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>512</posX>
+      <posY>232</posY>
+      <colordiffuse>d0d0d0d0</colordiffuse>
+      <texture>warning-icon.png</texture>
+    </control>
+    <control>
+      <id>0</id>
+      <description>dialog line 1</description>
+      <type>textbox</type>
+      <posX>170</posX>
+      <posY>120</posY>
+      <width>940</width>
+      <height>320</height>
+      <align>center</align>
+      <label>#(string.format(1901, #userskin))</label>
+    </control>
+    <control>
+      <id>2</id>
+      <description>Ignore check box</description>
+      <type>checkmark</type>
+      <onleft>11</onleft>
+      <onright>11</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <posX>100</posX>
+      <posY>600</posY>
+      <width>346</width>
+      <height>28</height>
+      <label>1902</label>
+    </control>
+    <control>
+      <id>3</id>
+      <description>Continue button</description>
+      <type>button</type>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>11</onup>
+      <ondown>11</ondown>
+      <posX>780</posX>
+      <posY>586</posY>
+      <label>#(string.format(1903,#countdownseconds))</label>
+      <textalign>CENTER</textalign>
+      <textXOff>56</textXOff>
+      <textYOff>8</textYOff>
+    </control>
+  </controls>
+</window>

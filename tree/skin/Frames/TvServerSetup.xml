@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>709</id>
+  <defaultcontrol>24</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>buttons</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>75</posX>
+      		<posY>400</posY>
+      		<layout>StackLayout</layout>
+
+      		<control>
+        		<type>button</type>
+        		<id>24</id>
+        		<label>6029</label>
+      		</control>
+
+      		<control>
+        		<type>button</type>
+        		<id>25</id>
+        		<label>8008</label>
+      		</control>
+
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>Please specify the IP address or hostname</description>
+      		<id>1</id>
+      		<posX>40</posX>
+      		<posY>75</posY>
+      		<label>6026</label>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>of the master TV-Server</description>
+      		<id>1</id>
+      		<posX>40</posX>
+      		<posY>95</posY>
+      		<label>6027</label>
+    	</control>
+
+    	<control Style="Title16">
+      		<type>label</type>
+      		<description>Current setting:</description>
+      		<id>1</id>
+      		<posX>40</posX>
+      		<posY>130</posY>
+      		<label>6028</label>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>:</description>
+      		<id>30</id>
+      		<posX>40</posX>
+      		<posY>170</posY>
+      		<label>-</label>
+    	</control>
+
+    	<control>
+      		<description>TV settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my tv.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title16">
+      		<description>TV Setting label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>6014</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

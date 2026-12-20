@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- German -->
+<!-- Last Updated: 28 August 2011 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+
+<strings>
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="album.information">Album Informationen</string>
+
+	<!-- B -->
+
+	<!-- C -->
+
+	<!-- D -->
+
+	<!-- E -->
+
+	<!-- F -->
+	<string Field="format">Format:</string>
+	
+	<!-- G -->
+	<string Field="global.search.musicsearch">Musiksuche</string>
+	<string Field="global.search.lastplayed">Zuletzt Gespielt</string>
+	<string Field="global.search.filename">Dateiname</string>
+	<string Field="global.search.playcount">Abspielzähler</string>
+	<string Field="global.search.Searchphrase">Suchbegriff</string>
+	<string Field="global.search.Searchhistory">vorige Suche</string>
+	<string Field="global.search.Searchfields">Suchfelder</string>
+	<string Field="global.search.Casesensitive">Groß-und Kleinschreibung</string>
+	<string Field="global.search.Searchtype">Suchart</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string Field="info.button">F3/Gelber Button: mehr Künstler/Album Infos oder F9/Info Button: Optionen</string>
+	<string Field="info.fullscreen">Roter Button oder OK/Enter: Vollbild-Modus</string>
+	<string Field="info.video">F3/Gelber Button: IMDB-Info oder F9/Info Button: Optionen</string>
+	<string Field="info.actor">F3/Gelber Button: IMDB-Info zu Schauspieler(n)</string>
+	<string Field="info.button">F9/Info Button: Optionen</string>
+	<string Field="info.playlist">Select arrows to change track level or select cross to remove a track</string>
+	<string Field="info.menu.tvguide">Zeigt Electronic Program Guide (EPG)-Daten für die Anzeige von Programm-Namen, Sendezeiten, Beschreibungen, Genres, etc. und für die Planung Aufnahmen oder Einstellung Erinnerungen.
+Tipp: Drücken Sie 'Guide' Taste auf der Fernbedienung für direkten Zugriff auf TV Guide</string>
+	<string Field="info.menu.recordings">Anzeige, Ansehen und Verwalten aller bisherigen Aufnahmen</string>
+	<string Field="info.menu.recordnow">Start/Stop für Aufnahme der aktuellen Sendung</string>
+	<string Field="info.menu.activerecordings">Anzeige der aktuell laufenden Aufnahmen mit einer / mehreren TV-Karte(n)</string>
+	<string Field="info.menu.tvonoff">TV ein- oder ausschalten. Einstellungen -> TV -> TV Start Modus, um TV automatisch zu starten</string>
+	<string Field="info.menu.channel">'Mini-Guide': Programmanzeige der aktuell laufenden Programme</string>
+	<string Field="info.menu.activestreams">Liste aller aktuell aktiven TV-Kanäle. Die Timeshift-Puffer dieser Kanäle können genutzt werden.</string>
+	<string Field="info.menu.scheduled">Anzeige und Verwalten aller geplanten Aufzeichnungen</string>
+	<string Field="info.menu.search">Durchsuchen des EPG nach Sendungen (aktuell und zukünftig)</string>
+	<string Field="info.menu.teletext">Teletext des aktuellen Kanals</string>
+	<string Field="info.menu.tvseries">Öffnet die TV-Serie plugin. Browse, manage and play your TV episodes from inside MP in a nice graphical layout.</string>
+	<string Field="info.menu.layout">Ändern des Layouts einer Liste, Symbole, Album, Filmstreifen oder Coverflow Layout.
+Nicht alle Layouts sind in allen Fenstern verfügbar. Doch in den meisten Fenstern sind die Liste, Symbole und Filmstreifen-Layouts zur Verfügung.</string>
+	<string Field="info.menu.sort">Wählen Sie die Pfeiltaste, um zwischen aufsteigender und absteigender Sortierreihenfolge zu wechseln. Drücken Sie die Sortierung: Button zu sortier Optionen in einem Kontextmenü.</string>
+	<string Field="info.menu.view">Ansicht wechseln zwischen Gemeinsame View oder Datenbank-Views.
+Gemeinsame View - zum Browsen Ihrer Ordner / Dateien wie im Windows Explorer oder Datenbank-Views - zum Anzeigen von Daten die in eine Datenbank eingelesen wurde.</string>
+	<string Field="info.menu.cleanup">Löschen von alle Aufnahmen auf der Festplatte</string>
+	<string Field="info.menu.schedulenew">Fügen Sie neue Programme für geplanten Aufzeichnungen</string>
+	<string Field="info.menu.scheduleseries">Zeigt geplante Programme die Sie mehr als einmal aufnehmen, wie jede Woche zur gleichen Zeit.</string>
+	<string Field="info.menu.schedulecleanup">Löschen Sie alle geplanten Aufnahmen</string>
+	<string Field="info.menu.schedulesearch">Öffnen Sie ein Suchfenster, um nach Titel, Schlagwort oder Genre zu suchen</string>
+	<string Field="info.menu.advanced">Zeigt einen Dialog an, welcher Kanal zur Aufzeichnung wählen und wann es zu erfassen.</string>
+	<string Field="info.menu.startswith">Suchen nach Sendungen die beginnen mit einem bestimmten Buchstaben des Alphabets.</string>
+	<string Field="info.menu.searchtitle">Suche nach Programmentitel mit dem auf dem Bildschirm virtuelle Tastatur.</string>
+	<string Field="info.menu.searchdescription">Suchen in der Beschreibung nach Programmen mit dem auf dem Bildschirm virtuelle Tastatur.</string>
+	<string Field="info.menu.record">Aufzeichnen (oder nicht) das markierte Programm oder Folge</string>
+	<string Field="info.menu.keep">Wählen Sie, wie lange die aufgenommene Datei zu behalten.</string>
+	<string Field="info.menu.quality">Geben Sie die Bitrate für die Aufnahme.</string>
+	<string Field="info.menu.episodes">Verwalten Episoden aufzuzeichnen.</string>
+	<string Field="info.menu.pre">Da Sendezeiten nicht die Uh rübereinstimmen können, fügen Sie zusätzliche Zeit, um die der Aufnahme zu beginnen</string>
+	<string Field="info.menu.post">Da Sendezeiten nicht die Uh rübereinstimmen können, fügen Sie zusätzliche Zeit, um die der Aufnahme zu enden</string>
+	<string Field="info.menu.playcd">Abspielen der eingefügte Musik-CD.</string>
+	<string Field="info.menu.nowplaying">Zeigen Sie das 'Aktueller Titel' Fenster.
+Das 'Aktueller Titel' Musik-Fenster ist ein spezielles Fenster für Musik Informationen, albumart und Fanart an zu zeigen während der Musikwiedergabe.</string>
+	<string Field="info.menu.currentplaylist">Anzeige und Verwaltung der aktuellen Wiedergabeliste.
+Hinzufügen von Elementen zur Wiedergabeliste durch der Play-Taste, OK-Taste oder Info/F9 Taste zu Drücken.</string>
+	<string Field="info.menu.playlists">Legen Sie vorhandene oder extern erstellten Wiedergabelisten in verschiedenen Formaten: .m3u, .pls und .b4s.</string>
+	<string Field="info.menu.radio">Öffnet das Radio-Plugin.
+Play Live-Radio, durchsuchen und ändern Radio-Kanäle oder Kanal-Gruppen oder einige der radioguide</string>
+	<string Field="info.menu.lyrics">Zeigt die Liedtext des aktuell gespielten Songs.
+Das Plugin kann LRC und einfache Texte zeigen. Es nutzt Musik-Tags und Online-Zugriff bei der Suche. Sie können sogar Ihre eigenen LRC-Datei aus einer einfachen lyrischen mit dem eingebauten Editor LRC.</string>
+	<string Field="info.menu.musicsearch">Durchsuchen Sie Ihre gesamte Musik-Bibliothek (einschließlich Text, wenn verfügbar) und bietet Funktionen zur Kontrolle, was Sie mit den Suchergebnissen wollen.</string>
+	<string Field="info.menu.lastfm">Öffnet das Last.fm-Plugin.
+Hören Sie Empfehlungen auf Ihrer Geschichte spielen, tune in Ähnliche Musik, oder hören Sie Lieblingstitel von Ihrem Last.fm Freunde und Nachbarn.</string>
+	<string Field="info.menu.shuffle">Mischen Sie die Reihenfolge der Elemente in der Wiedergabeliste</string>
+	<string Field="info.menu.repeat">Wiederholen oder Loop Wiedergabeliste</string>
+	<string Field="info.menu.save">Speichern Sie die aktuelle Wiedergabeliste</string>
+	<string Field="info.menu.clear">Löschen der Playlist</string>
+	<string Field="info.menu.scrobble">Scrobbeln ein-oder ausschalten</string>
+	<string Field="info.menu.scrobblemode">Wählen Sie die Art der Scrobbeln.
+Wenn Musik abspielt, wird die aktuelle Wiedergabeliste automatisch mit der Art der Spuren in scrobblemode gewählt ausgefüllt</string>
+	<string Field="info.menu.scrobbleuser">Last.fm Account verwendet für Scrobbeln</string>
+	<string Field="info.menu.previous">Änderungen Kanal, um den Sender / stream übereinander aktuelle Sender in der Liste als nach Namen sortiert.</string>
+	<string Field="info.menu.next">Änderungen Kanal, um den Sender / Stream jeweils unter dem aktuellen Sender in der Liste als nach Namen sortiert.</string>
+	<string Field="info.menu.radioguide">Zugriff auf die Radio Guide zu EPG-Daten anzuzeigen die für Radio konfiguriert sind.</string>
+	<string Field="info.menu.playdvd">Eingefügte DVD in das DVD-Laufwerk spielen</string>
+	<string Field="info.menu.currentvideoplaylist">Anzeige und Verwaltung der aktuellen Wiedergabeliste.
+Hinzufügen von Elementen zur Wiedergabeliste über das Kontext-Menü durch Drücken Info/F9 Taste.</string>
+	<string Field="info.menu.videoplaylists">Legen Sie eine bestehende erstellte Wiedergabeliste</string>
+	<string Field="info.menu.trailers">Sehen Sie den Trailer der ausgewählten Film aus der IMDb Movie Trailers site</string>
+	<string Field="info.menu.subtitles">Herunterladen und Verwalten von Untertiteln für den Film mit dem subzentraler Plugin</string>
+	<string Field="info.menu.slideshow">Lassen Sie sich die Bilder in dem Ordner als Diashow öffnen</string>
+	<string Field="info.menu.recursive">Lassen Sie sich die Bilder in dem Ordner sowie öffnen Sie die Bilder in Unterordner als Diashow</string>
+	<string Field="info.menu.general">Wählen / Ändern der Skin oder der Sprache, Ein / Ausschalten Vollbild-Modus oder Bildschirmschoner und wählen Sie die Vorlauf / Rücklauf überspringen Sie die Schritte für Video / TV</string>
+	<string Field="info.menu.screen">Ändern Scroll-Geschwindigkeit und kalibrieren Sie Ihren Bildschirm oder Benutzeroberfläche</string>
+	<string Field="info.menu.tv">Ändern / wählen Sie die am häufigsten verwendeten Einstellungen für die Verwendung von TV wie Codecs, Seitenverhältnis, Deinterlacing oder automatisch auf das Fernsehgerät einschalten</string>
+	<string Field="info.menu.pictures">Ändern / wählen Sie die am häufigsten verwendeten Einstellungen für die Verwendung Pictures Slideshow wie Geschwindigkeit und Effekte</string>
+	<string Field="info.menu.video">Ändern / wählen Sie die am häufigsten verwendeten Einstellungen für die Verwendung von Videos wie Codecs, Seitenverhältnis, können Untertitel und Untertitel-Sprache</string>
+	<string Field="info.menu.dvd">Ändern / wählen Sie die am häufigsten verwendeten Einstellungen für die Verwendung von DVD wie Codecs, Seitenverhältnis, können Untertitel und Untertitel / Audio-Sprache</string>
+	<string Field="info.menu.music">Ändern / wählen Sie die am häufigsten verwendeten Einstellungen für die Verwendung von Musik wie shuffle Wiedergabeliste auf zu laden, aktivieren ID3-Tags, die Aktualisierung Musikdatenbank oder löschen album info</string>
+	<string Field="info.menu.stream">Anzeigen eines Menüs mit Optionen, die von Ihren Einstellungen auf der Last.fm-Website basieren</string>
+	<string Field="info.menu.artist">Wählen Sie ähnliche Tracks (kann in Audioscrobbler Konfiguration deaktiviert werden)</string>
+	<string Field="info.menu.tag">Wählen Sie Songs auf Ihrem Stichworte auf der Last.fm Website basiert</string>
+	<string Field="info.menu.friend">Wählen Sie Songs auf deine Freunde auf Last.fm Website basiert</string>
+	<string Field="info.menu.submit">Fügen Sie Songs gespielt zu Ihrem Profil</string>
+
+	<!-- L -->
+	<string Field="lyrics">Liedtext</string>
+	<string Field="lrc.lyrics">LRC Liedtext</string>
+	
+	<!-- M -->
+	<string Field="mylyrics">Liedtext</string>
+	<string Field="music.songs">Lieder:</string>
+	
+	<!-- N -->
+
+	<!-- O -->
+
+	<!-- P -->
+	
+	<!-- R -->
+	<string Field="rockstar.popular">Populäre Lieder</string>
+
+	<!-- S -->
+
+	<!-- T -->
+	<string Field="Television">Fernsehen</string>
+
+	<!-- U -->
+	<string Field="Upcoming.4TR">Nächste Programme</string>
+
+	<!-- V -->
+
+	<!-- W -->
+
+	<!-- Y -->
+
+</strings>

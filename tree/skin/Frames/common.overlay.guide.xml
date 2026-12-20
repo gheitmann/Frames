@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id></id>
+<controls>
+
+<!-- Dummy -->
+
+	<control>
+		<description>dummy (visible when music is playing)</description>
+		<type>label</type>
+		<id>3337</id>
+		<posX>2000</posX>
+		<label>#Play.Current.Artist</label>
+		<visible>Player.HasAudio+control.hastext(3337)</visible>
+	</control>
+
+<!-- TV/Video -->
+
+	<control>
+		<description>video rectangle</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>593</posY>
+		<width>207</width>
+		<height>90</height>
+		<texture>video_overlay_bg.png</texture>
+		<visible>Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<description>video preview window</description>
+		<type>videowindow</type>
+		<id>99</id>
+		<posX>68</posX>
+		<posY>596</posY>
+		<width>151</width>
+		<height>85</height>
+		<action>18</action>
+		<textureFocus>tv_focus_border.png</textureFocus>
+		<visible>Player.HasVideo</visible>
+	</control>
+
+<!--Audio-->
+
+	<control>
+		<description>no album/radio logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>47</posX>
+		<posY>610</posY>
+		<width>66</width>
+		<height>66</height>
+		<texture>audio_nothumb.png</texture>
+		<visible>Player.HasAudio+!Player.HasVideo+string.equals(#Play.Current.Thumb,)</visible>
+	</control>
+
+	<control>
+		<description>album/radio logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>46</posX>
+		<posY>608</posY>
+		<width>70</width>
+		<height>70</height>
+		<texture>#Play.Current.Thumb</texture>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>1</id>
+		<posX>35</posX>
+		<posY>598</posY>
+		<width>310</width>
+		<height>90</height>
+		<texture>overlay_guide_bg.png</texture>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>title label</description>
+		<id>1</id>
+		<posX>158</posX>
+		<posY>635</posY>
+		<width>175</width>
+		<label>#Play.Current.Title</label>
+		<font>font12</font>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>artist label</description>
+		<id>1</id>
+		<posX>123</posX>
+		<posY>660</posY>
+		<width>205</width>
+		<label>#Play.Current.Artist</label>
+		<font>font10</font>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>radio label</description>
+		<id>1</id>
+		<posX>123</posX>
+		<posY>660</posY>
+		<width>180</width>
+		<label>665</label>
+		<font>font10</font>
+		<visible>Player.HasAudio+!Player.HasVideo+!control.hastext(3337)</visible>
+	</control>
+
+	<control Style="Title16">
+		<description>nowplaying text</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>123</posX>
+		<posY>604</posY>
+		<width>160</width>
+		<height>50</height>
+		<label>4540</label>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control Style="Title16">
+		<description>nowplaying time</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>335</posX>
+		<posY>604</posY>
+		<width>80</width>
+		<height>50</height>
+		<label>#currentplaytime</label>
+		<align>right</align>
+		<visible>Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<description>play logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>122</posX>
+		<posY>638</posY>
+		<width>25</width>
+		<height>17</height>
+		<texture>play.png</texture>
+		<visible>player.playing+Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+	<control>
+		<description>Pause logo</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>122</posX>
+		<posY>638</posY>
+		<width>19</width>
+		<height>19</height>
+		<texture>pause.png</texture>
+		<visible>player.paused+Player.HasAudio+!Player.HasVideo</visible>
+	</control>
+
+</controls>
+</window>

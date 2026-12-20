@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8"-->
+<window>
+  <id>96743</id>
+  <defaultcontrol>310</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control>
+		<description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+		<type>image</type>
+		<id>400</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#MovingPictures.Backdrop</texture>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+		<animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+	</control>
+
+	<control>
+		<description>Alternate Movie Backdrop - Toggles Load with Component 1 for animations on visibiltiy</description>
+		<type>image</type>
+		<id>401</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#MovingPictures.Backdrop2</texture>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+		<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+	</control>
+
+		<import>common.fanart.overlay.xml</import>
+
+	<import>common.time.xml</import>
+
+		<control Style="Header">
+			<description>moving pictures header</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1120</posX>
+			<posY>30</posY>
+			<label>#MovingPictures.Translation.Importer.Label</label>
+			<align>right</align>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>moving pictures header logo</description>
+			<type>image</type>
+			<posX>1130</posX>
+			<posY>15</posY>
+			<width>100</width>
+			<height>80</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>hover_moving pictures.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  	<control>
+    		<description>all files list</description>
+    		<type>listcontrol</type>
+    		<id>310</id>
+		<IconXOff>1000</IconXOff>
+		<IconYOff>2</IconYOff>
+		<textXOff>-20</textXOff>
+		<textYOff>2</textYOff>
+    		<onright>311</onright>
+    		<onleft>19</onleft>
+    		<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+		<animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+		<animation effect="slide" time="250" end="800,0">WindowClose</animation>
+  	</control>
+  	<control>
+    		<description>pending List</description>
+    		<type>listcontrol</type>
+    		<id>311</id>
+		<IconXOff>1000</IconXOff>
+		<IconYOff>2</IconYOff>
+		<textXOff>-20</textXOff>
+		<textYOff>2</textYOff>
+    		<onright>312</onright>
+    		<onleft>310</onleft>
+    		<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)</visible>
+		<animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+		<animation effect="slide" time="250" end="800,0">WindowClose</animation>
+  	</control>
+  	<control>
+    		<description>complete List</description>
+    		<type>listcontrol</type>
+    		<id>312</id>
+		<IconXOff>1000</IconXOff>
+		<IconYOff>2</IconYOff>
+		<textXOff>-20</textXOff>
+		<textYOff>2</textYOff>
+    		<onleft>311</onleft>
+    		<onright>312</onright>
+    		<visible allowhiddenfocus="true">string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)</visible>
+		<animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+		<animation effect="slide" time="250" end="800,0">WindowClose</animation>
+  	</control>
+
+	<control Style="Title14">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>435</width>
+		<label>#selecteditem</label>
+		<align>left</align>
+		<visible>[Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  	<control>
+    		<description>status label</description>
+    		<type>label</type>
+    		<id>0</id>
+    		<posX>60</posX>
+    		<posY>80</posY>
+    		<width>435</width>
+    		<align>left</align>
+    		<label>#MovingPictures.Importer.Status</label>
+		<visible>[Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+	<control>
+		<type>label</type>
+		<description>all files label</description>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+      		<width>620</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>right</align>
+		<label>#MovingPictures.Translation.AllFiles.Label</label>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,ALL)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+  	<control>
+    		<description>pending files label</description>
+    		<type>label</type>
+    		<id>0</id>
+    		<label>#MovingPictures.Translation.FilesNeedingAttention.Label</label>
+    		<align>left</align>
+    		<posX>60</posX>
+    		<posY>105</posY>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,PENDING)+[Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+  	<control>
+    		<description>completed files label</description>
+    		<type>label</type>
+    		<id>0</id>
+    		<label>#MovingPictures.Translation.CompletedFiles.Label</label>
+    		<align>left</align>
+    		<posX>60</posX>
+    		<posY>130</posY>
+		<visible>string.equals(#MovingPictures.Importer.ListMode.Flag,COMPLETED)+[Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>19</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>![Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>![Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>![Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+      <control>
+        <description>scan for more movies</description>
+        <type>button</type>
+        <id>19</id>
+        <label>#MovingPictures.Translation.ScanForNewMovies.Label</label>
+        <onright>310</onright>
+        <ondown>20</ondown>
+        <onup>66661</onup>
+      </control>
+      <control>
+        <description>restore ignored movies</description>
+        <type>button</type>
+        <id>20</id>
+        <label>#MovingPictures.Translation.RestoreIgnoredFiles.Label</label>
+        <onright>310</onright>
+        <ondown>66610</ondown>
+        <onup>19</onup>
+      </control>
+      <control>
+        <description>Video Settings</description>
+        <type>button</type>
+        <id>66610</id>
+        <label>6022</label>
+        <hyperlink>703</hyperlink>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <onup>20</onup>
+        <ondown>66612</ondown>
+      </control>
+      <control>
+        <description>Skin Settings</description>
+        <type>button</type>
+        <id>66612</id>
+        <label>Skin #(L(5))</label>
+        <hyperlink>705</hyperlink>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <onup>66610</onup>
+        <ondown>66613</ondown>
+      </control>
+      <control>
+        <description>Trailers</description>
+        <id>66613</id>
+        <type>button</type>
+        <label>#(L(5900))</label>
+        <hyperlink>4755</hyperlink>
+        <hyperlinkParameter>site:#Titan.TrailerSite|search:#MovingPictures.SelectedMovie.title|return:Locked</hyperlinkParameter>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <onup>66612</onup>
+        <ondown>66611</ondown>
+      </control>
+      <control>
+        <description>SubCentral</description>
+        <id>66611</id>
+        <type>button</type>
+        <label>287</label>
+        <hyperlink>84623</hyperlink>
+        <visible>plugin.isenabled(SubCentral)</visible>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <onup>66613</onup>
+        <ondown>66661</ondown>
+      </control>
+      <control>
+        <description>Trakt</description>
+        <type>button</type>
+        <id>66661</id>
+        <label>Trakt</label>
+        <onup>66611</onup>
+        <ondown>19</ondown>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <visible>plugin.isenabled(Trakt)</visible>
+      </control>
+    </control>
+  </control>
+  </control>
+
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>[Control.HasFocus(310)|Control.HasFocus(311)|Control.HasFocus(312)]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+</controls>
+</window>

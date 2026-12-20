@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>803</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>Extensions header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>14001</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+		<id>1</id>
+		<description>Extensions header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_extensions.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control Style="Title16">
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<label>5</label>
+      		<width>440</width>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+		
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<posX>130</posX>
+		<posY>200</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(0, vertical, true)</layout>
+
+        	<control>
+          		<description>Sections</description>
+          		<type>button</type>
+          		<id>2</id>
+          		<label>#MPEI.Translation.Sections.Label</label>
+          		<onright>50</onright>
+          		<onleft>2</onleft>
+          		<onup>17</onup>
+			<ondown>3</ondown>
+        	</control>
+
+        	<control>
+          		<description>Restore Defaults</description>
+          		<type>button</type>
+          		<id>3</id>
+          		<label>#MPEI.Translation.RestoreDefaults.Label</label>
+          		<onright>50</onright>
+          		<onleft>2</onleft>
+          		<onup>2</onup>
+			<ondown>2</ondown>
+        	</control>
+	</control>
+
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+		<control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<IconXOff>1000</IconXOff>
+			<IconYOff>2</IconYOff>
+			<textXOff>-20</textXOff>
+			<textYOff>0</textYOff>
+			<onright>50</onright>
+			<onleft>3</onleft>
+		</control>
+	</control>
+
+
+	<control Style="Label">
+		<type>label</type>
+		<posX>60</posX>
+		<posY>400</posY>
+		<width>440</width>
+		<label>#MPEI.Translation.Description.Label</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<visible>!string.equals(#MPE.Selection.Description,)</visible>
+	</control>
+	<control>
+		<type>textboxscrollup</type>
+		<posX>60</posX>
+		<posY>430</posY>
+		<width>440</width>
+		<height>200</height>
+		<label>#MPE.Selection.Description</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>	
+
+
+  </controls>
+</window>

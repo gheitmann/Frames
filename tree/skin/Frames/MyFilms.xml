@@ -1,0 +1,1027 @@
+<window>
+	 <id>7986</id>
+    <defaultcontrol>50</defaultcontrol>
+	<define>#header.label:#myfilms.config.pluginname</define>
+    <allowoverlay>no</allowoverlay>
+	 <controls>
+
+	<!-- MyFilms Skin Version Check -->
+
+	<settings>
+		<skininterfaceversion>
+			<version>
+				<major>1</major>
+				<minor>0</minor>
+				<build>0</build>
+				<revision>0</revision>
+			</version>
+		</skininterfaceversion>
+	</settings>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+        <control>
+            	<type>label</type>
+            	<description>Label use for Hide or unHide some items with Skin visible conditions</description>
+            	<id>34</id>
+		<label></label>
+            	<posX>-50</posX>
+            	<posY>-50</posY>
+		<!-- to make a control visible only when you are in a VIEW do this: <visible>control.isvisible(34)</visible> -->
+		<!-- to make a control invisible when you are in a VIEW do this: <visible>!control.isvisible(34)</visible> -->
+        </control>
+
+        <control>
+            	<type>label</type>
+            	<description>Label Fanart Visible when Fanart found</description>
+            	<id>35</id>
+		<label></label>
+            	<posX>-50</posX>
+            	<posY>-50</posY>
+		<!-- to make a control Visible only when FANART is found: <visible>control.isvisible(35)</visible> -->
+		<!-- to make a control Invisible only when FANART is found: <visible>!control.isvisible(35)</visible> -->
+       	</control>
+
+	<control>
+		<description>Dummy Label for Films View</description>
+		<type>label</type>
+		<id>36</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in Film Lists do this: <visible>control.isvisible(36)</visible> -->
+		<!-- to make a control Invisible in Film Lists (Movies) do this: <visible>!control.isvisible(36)</visible> -->
+       	</control>
+
+	<control>
+		<description>Dummy Label for Grouped View</description>
+		<type>label</type>
+		<id>37</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in non person VIEWS: <visible>control.isvisible(37)</visible> -->
+		<!-- to make a control Invisible in non person VIEWS: <visible>!control.isvisible(37)</visible> -->
+	</control>
+
+	<control>
+		<description>Dummy Label for Person View</description>
+		<type>label</type>
+		<id>38</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in PERSONS VIEWS (Actors, Writer, etc.): <visible>control.isvisible(38)</visible> -->
+		<!-- to make a control Invisible in PERSONS VIEWS (Actors, Writer, etc.): <visible>!control.isvisible(38)</visible> -->
+	</control>
+
+	<control>
+		<description>Dummy control for Groups/Hierarchies like Box Sets</description>
+		<type>label</type>
+		<id>39</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in GROUP HIERARCHY: <visible>control.isvisible(39)</visible> -->
+		<!-- to make a control Invisible in GROUP HIERARCHY: <visible>!control.isvisible(39)</visible> -->
+	</control>
+
+	<control>
+		<description>Dummy control for Views Menu</description>
+		<type>label</type>
+		<id>40</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in VIEWS MENU: <visible>control.isvisible(40)</visible> -->
+		<!-- to make a control Invisible in VIEWS MENU: <visible>!control.isvisible(40)</visible> -->
+	</control>
+
+	<control>
+		<description>Dummy control for Indexed View Level</description>
+		<type>label</type>
+		<id>41</id>
+		<label></label>
+		<posX>-50</posX>
+		<posY>-50</posY>
+		<!-- to make a control Visible only in Index View level: <visible>control.isvisible(41)</visible> -->
+		<!-- to make a control Invisible in Index View level: <visible>!control.isvisible(41)</visible> -->
+	</control>
+
+        <control>
+            	<description>fanart</description>
+            	<type>image</type>
+            	<id>11</id>
+            	<posX>0</posX>
+            	<posY>0</posY>
+      	    	<width>1280</width>
+      	    	<height>720</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<zoom>yes</zoom>
+            	<texture>#myfilms.Fanart</texture>
+            	<colorkey>9fffffff</colorkey>
+            	<colordiffuse>9fffffff</colordiffuse>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+	    	<animation effect="fade" time="250">visible</animation>
+	    	<animation effect="fade" time="250" delay="250">hidden</animation>
+	    	<animation effect="fade" time="1">WindowClose</animation>	
+	    	<animation effect="fade" time="250">WindowOpen</animation>
+            	<!-- Do not modify the visibility for this component. It is handled by the plug-in -->
+        </control>
+
+        <control>
+            	<description>fanart2</description>
+            	<type>image</type>
+            	<id>21</id>
+            	<posX>0</posX>
+            	<posY>0</posY>
+            	<width>1280</width>
+            	<height>720</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<zoom>yes</zoom>
+            	<texture>#myfilms.Fanart2</texture>
+            	<colorkey>9fffffff</colorkey>
+            	<colordiffuse>9fffffff</colordiffuse>
+		<visible>!Skin.HasSetting(#skin.general.fanart)</visible>
+	    	<animation effect="fade" time="250">visible</animation>
+	    	<animation effect="fade" time="250" delay="250">hidden</animation>
+	    	<animation effect="fade" time="1">WindowClose</animation>	
+	    	<animation effect="fade" time="250">WindowOpen</animation>
+            	<!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+	</control>
+
+	<control>
+		<description>fanart overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>fanart_overlay.png</texture>
+		<colordiffuse>90ffffff</colordiffuse>
+		<visible>Control.isvisible(35)+!Skin.HasSetting(#skin.general.fanart)</visible>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.time.xml</import>
+
+	<control Style="Title16">
+		<description>my films header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>#header.label</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>my films header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_films.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+		<!-- Movie Status Icons -->
+
+	<control>
+		<type>image</type>
+		<description>Watched Icon</description>
+		<id>0</id>
+		<posX>475</posX>
+		<posY>30</posY>
+		<width>23</width>
+		<height>23</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>overlaywatched.png</texture>
+		<visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+Control.HasFocus(50)+string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>0</id>
+		<posX>475</posX>
+		<posY>30</posY>
+		<width>23</width>
+		<height>23</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>overlayunwatched.png</texture>
+		<visible>!control.isvisible(34)+[facadeview.list|facadeview.album]+Control.HasFocus(50)+!string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<description>Movie Label</description>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>310</posY>
+		<label>#(L(1091)):</label>
+      		<visible>[[facadeview.list|facadeview.album]|facadeview.album] + control.hasfocus(50)+!control.isvisible(34)+string.equals(#myfilms.user.source.isonline)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie available Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<width>15</width>
+		<posX>350</posX>
+		<posY>313</posY>
+		<texture>MyFilms\led_green.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.source.isonline,available)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie unavailable Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>313</posY>
+		<width>15</width>
+		<texture>MyFilms\led_red.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.source.isonline,unavailable)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie offline Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>313</posY>
+		<width>15</width>
+		<texture>MyFilms\led_yellow.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.source.isonline,offline)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie unknown Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>313</posY>
+		<width>15</width>
+		<texture>MyFilms\led_grey.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.source.isonline,unknown)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<description>Trailer Label</description>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>335</posY>
+		<label>#(L(5906)):</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!control.isvisible(34)+string.equals(#myfilms.user.sourcetrailer.isonline)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Trailer available Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<width>15</width>
+		<posY>338</posY>
+		<texture>MyFilms\led_green.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.sourcetrailer.isonline,available)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Trailer unavailable Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>338</posY>
+		<width>15</width>
+		<texture>MyFilms\led_red.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.sourcetrailer.isonline,unavailable)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Trailer offline Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>338</posY>
+		<width>15</width>
+		<texture>MyFilms\led_yellow.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.sourcetrailer.isonline,offline)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Trailer unknown Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>338</posY>
+		<width>15</width>
+		<texture>MyFilms\led_grey.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>!control.isvisible(34)+string.equals(#myfilms.user.sourcetrailer.isonline,unknown)+[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Config Name</description>
+		<id>1</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+      		<width>620</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>right</align>
+		<label>#myfilms.config.currentconfig #myfilms.statusmessage</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<type>fadelabel</type>
+		<description>View + Selection</description>
+		<id>1</id>
+		<posX>567</posX>
+		<posY>104</posY>
+      		<width>620</width>
+		<label>#myfilms.view - #myfilms.select</label>
+		<visible>[facadeview.list|facadeview.album]</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<type>fadelabel</type>
+		<description>View + Selection</description>
+		<id>1</id>
+		<posX>80</posX>
+		<posY>109</posY>
+      		<width>320</width>
+		<label>#myfilms.view - #myfilms.select</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>1026</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+			<control>
+				<type>button</type>
+				<description>Layout</description>
+				<id>2</id>
+				<onleft>2</onleft>
+				<onright>50</onright>
+				<onup>17</onup>
+				<ondown>3</ondown>
+				<label>101</label>
+			</control>
+
+			<control>
+				<type>sortbutton</type>
+				<id>3</id>
+				<onleft>3</onleft>
+				<onright>50</onright>
+				<onup>2</onup>
+				<ondown>5</ondown>
+				<label>103</label>
+			</control>
+
+			<control>
+				<type>button</type>
+				<description>Switch view</description>
+				<id>5</id>
+				<onleft>5</onleft>
+				<onright>50</onright>
+				<onup>3</onup>
+				<ondown>4</ondown>
+				<label>457</label>
+			</control>
+
+			<control>
+				<type>button</type>
+				<description>Search</description>
+				<id>4</id>
+				<onleft>4</onleft>
+				<onright>50</onright>
+				<onup>5</onup>
+				<ondown>6</ondown>
+				<label>137</label>
+			</control>
+
+			<control>
+				<type>button</type>
+				<description>Options</description>
+				<id>6</id>
+				<onleft>6</onleft>
+				<onright>50</onright>
+				<onup>4</onup>
+				<ondown>7</ondown>
+				<label>496</label>
+			</control>
+
+			<control>
+				<type>button</type>
+				<description>Global Filter Options</description>
+				<id>7</id>
+				<onleft>7</onleft>
+				<onright>50</onright>
+				<onup>6</onup>
+				<ondown>8</ondown>
+			</control>
+
+			<control>
+				<type>button</type>
+				<description>Global Updatess</description>
+				<id>8</id>
+				<onleft>7</onleft>
+				<onright>50</onright>
+				<onup>7</onup>
+				<ondown>10012</ondown>
+			</control>
+
+			<control>
+				<description>TV Series</description>
+				<type>button</type>
+				<id>10012</id>
+				<hyperlink>9811</hyperlink>
+				<onleft>10012</onleft>
+				<onright>50</onright>
+				<label>TV Series</label>
+				<visible>plugin.IsEnabled(MP-TV Series)</visible>
+			</control>
+
+			<control>
+				<description>MPEIUPDATE:ceddd4d1_4cac_4846_9af5_f4daee1bbddc</description>
+				<type>button</type>
+				<id>99999</id>
+				<label>#MPEI.Translation.UpdateAvailable.Label</label>
+				<ondown>99</ondown>
+				<visible>string.equals(#mpei.ceddd4d1_4cac_4846_9af5_f4daee1bbddc.haveupdate,true)</visible>
+			</control>
+
+    			</control>
+		</control>
+	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<width>415</width>
+      		<label>#selecteditem</label>
+      		<align>left</align>
+      		<visible>[facadeview.list|facadeview.album] + Control.HasFocus(50)+string.contains(#myfilms.user.mastertitle.groupcount, groupcount)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>290</posX>
+      		<posY>125</posY>
+      		<width>700</width>
+      		<label>#selecteditem</label>
+      		<align>center</align>
+      		<visible>[facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow]+string.contains(#myfilms.user.mastertitle.groupcount, groupcount)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<width>415</width>
+      		<label>#selecteditem #(iif(neq(#myfilms.user.mastertitle.groupcount,''),'[#myfilms.user.mastertitle.groupcount]',''))</label>
+      		<align>left</align>
+      		<visible>[facadeview.list|facadeview.album] + Control.HasFocus(50)+!string.contains(#myfilms.user.mastertitle.groupcount, groupcount)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>290</posX>
+      		<posY>125</posY>
+      		<width>700</width>
+      		<label>#selecteditem #(iif(neq(#myfilms.user.mastertitle.groupcount,''),'[#myfilms.user.mastertitle.groupcount]',''))</label>
+      		<align>center</align>
+      		<visible>[facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow]+!string.contains(#myfilms.user.mastertitle.groupcount, groupcount)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>imagelist</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>75</posY>
+      		<width>220</width>
+      		<height>18</height>
+      		<textureWidth>18</textureWidth>
+      		<textureHeight>16</textureHeight>
+      	<subitems>
+        	<subitem>stargrey.png</subitem>
+        	<subitem>starblue.png</subitem>
+      	</subitems>
+      		<orientation>horizontal</orientation>
+      		<align>left</align>
+      		<imagesToDraw>10</imagesToDraw>
+      		<percentage>#myfilms.db.rating.value</percentage>
+      		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)+!string.equals(#myfilms.db.rating.value,0)+!control.isvisible(34)+!window.isvisible(7997)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title14">
+      		<description>Group Label</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>95</posY>
+      		<label>971</label>
+      		<align>left</align>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+string.equals(#myfilms.user.mastertitle.groupcount)+!control.isvisible(34)+!string.contains(#myfilms.user.mastertitle.groupcount, groupcount)+!window.isvisible(7997)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!control.isvisible(34)+!window.isvisible(7997)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Plot/Description</description>
+      		<type>textboxscrollup</type>
+      		<id>1</id>
+      		<label>#myfilms.db.description.value</label>
+      		<width>440</width>
+      		<posY>365</posY>
+      		<height>280</height>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<type>image</type>
+		<description>thumb Logos ID 2001</description>
+		<id>2001</id>
+		<posX>60</posX>
+		<posY>664</posY>
+		<width>440</width>
+		<height>40</height>
+		<texture>#myfilms.logos_id2001</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<spaceBetweenItems>0</spaceBetweenItems>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!Control.isvisible(34)+!string.equals(#myfilms.user.mastertitle.groupcount)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+<!--		<control>
+			<type>image</type>
+			<description>thumb Logos ID 2003</description>
+			<id>2003</id>
+			<posX>60</posX>
+			<posY>664</posY>
+			<width>440</width>
+			<height>40</height>
+			<texture>#myfilms.logos_id2003</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<spaceBetweenItems>2</spaceBetweenItems>
+      			<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!Control.isvisible(34)</visible>
+       			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+-->
+
+    	<control Style="Label">
+      		<description>Year txt</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>147</posY>
+      		<label>201</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!Control.isvisible(34)+string.equals(#myfilms.db.year.value)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<type>label</type>
+		<description>year</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>169</posY>
+		<label>#myfilms.db.year.value</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+!Control.isvisible(34)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control Style="Label">
+      		<description>Genre txt</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>95</posY>
+      		<label>174</label>
+      		<align>left</align>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+string.equals(#myfilms.db.category.value)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>category</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>117</posY>
+		<width>220</width>
+		<label>#myfilms.db.category.value</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<description>User Label1</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>199</posY>
+		<width>220</width>
+		<label>#myfilms.user.item1.label</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>User Item1</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>221</posY>
+		<width>220</width>
+		<label>#myfilms.user.item1.value</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+string.equals(#myfilms.user.item1.value)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>fadelabel</type>
+		<description>User Label2</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>246</posY>
+		<width>220</width>
+		<label>#myfilms.user.item2.label</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>User Item2</description>
+		<id>1</id>
+		<posX>275</posX>
+		<posY>268</posY>
+		<width>220</width>
+		<label>#myfilms.user.item2.value</label>
+      		<visible>[facadeview.list|facadeview.album] + control.hasfocus(50)+string.equals(#myfilms.user.item2.value)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>Thumb of selected item</description>
+		<id>1020</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#myfilms.coverimage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>[facadeview.list|facadeview.album] + Control.HasFocus(50)+!Control.isvisible(34)+!window.isvisible(7997)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>Views Menu Image</description>
+		<id>0</id>
+		<posX>165</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<height>320</height>
+            	<texture>#myfilms.menuimage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>
+		<visible>Control.isvisible(40)+Control.hasfocus(50)+[[facadeview.list|facadeview.album]|facadeview.album]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control>
+		<type>image</type>
+		<description>View Image</description>
+		<id>0</id>
+		<posX>165</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<height>320</height>
+		<texture>#myfilms.viewcoverimage</texture>
+		<centered>yes</centered>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>Control.isvisible(37)+[facadeview.list|facadeview.album]+Control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>Person Image</description>
+		<id>0</id>
+		<posX>165</posX>
+		<posY>75</posY>
+		<width>220</width>
+		<height>320</height>
+		<texture>#myfilms.personcoverimage</texture>
+		<centered>yes</centered>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>Control.isvisible(38)+[facadeview.list|facadeview.album]+Control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+		<type>image</type>
+		<description>View Image on Film Lists (List Layout)</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#myfilms.viewcoverimage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<valign>top</valign>
+		<visible>Control.isvisible(36)+[facadeview.list|facadeview.album]+!Control.isvisible(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="zoom" time="450" end="25,25" center="48,62" condition="Control.isvisible(36)">conditional</animation>
+	</control>
+
+        <control>
+		<type>image</type>
+		<description>Person Image on Film Lists (List Layout)</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#myfilms.personcoverimage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<valign>top</valign>
+		<visible>Control.isvisible(36)+[facadeview.list|facadeview.album]+!Control.isvisible(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="zoom" time="450" end="25,25" center="48,62" condition="Control.isvisible(36)">conditional</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<description>Group Image on Group lists (List Layout)</description>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#myfilms.groupcoverimage</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>[facadeview.list|facadeview.album]+Control.isvisible(39)+Control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="zoom" time="450" end="25,25" center="48,62" condition="Control.isvisible(39)">conditional</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:ceddd4d1_4cac_4846_9af5_f4daee1bbddc</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.ceddd4d1_4cac_4846_9af5_f4daee1bbddc.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.facade.video.xml</import>
+	<import>common.overlay.xml</import>
+
+	<control>
+		<type>animation</type>
+		<description>Waiting during search</description>
+		<id>2080</id>
+		<posX>600</posX>
+		<posY>328</posY>
+		<width>64</width>
+		<height>64</height>
+		<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+		<Duration>0:0:01.5</Duration>
+            	<visible>no</visible>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+    </controls>
+</window>

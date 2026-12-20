@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the list view
+-->
+<window>
+	<controls>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>No image</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<visible>facadeview.list+Control.HasFocus(50)+!control.hasthumb(60)+string.equals(#ShowSideInfo,true)</visible>
+		<texture>video_nothumb.png</texture>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control> 
+
+	<control>
+		<description>Cover Art</description>
+		<type>image</type>
+		<id>60</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<texture>#MovingPictures.Coverart</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Watched Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>475</posX>
+		<posY>30</posY>
+		<width>23</width>
+		<height>23</height>
+		<texture>overlaywatched.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+control.isvisible(9)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		 <description>Un-Watched Icon</description>
+		 <type>image</type>
+		 <id>0</id>
+		 <posX>475</posX>
+		 <posY>30</posY>
+		 <width>23</width>
+		 <height>23</height>
+		 <texture>overlayunwatched.png</texture>
+		 <visible>facadeview.list+Control.HasFocus(50)+!control.isvisible(9)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Movie Title</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>405</width>
+		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+		<label>#MovingPictures.SelectedMovie.title</label>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Genre label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>95</posY>
+		<label>174</label>
+		<align>left</align>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Genres</description>
+		<type>label</type>
+		<label>#MovingPictures.SelectedMovie.genres</label>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>117</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Directors Label</description>
+		<type>label</type>
+		<label>#MovingPictures.Translation.Director.Label</label>
+		<posX>275</posX>
+		<posY>147</posY>
+		<align>left</align>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Directors</description>
+		<type>label</type>
+		<label>#MovingPictures.SelectedMovie.extra.directors.1</label>
+		<posX>275</posX>
+		<posY>169</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Year Label</description>
+		<type>label</type>
+		<label>#MovingPictures.Translation.Year.Label</label>
+		<posX>275</posX>
+		<posY>199</posY>
+		<align>left</align>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Year</description>
+		<type>label</type>
+		<label>#MovingPictures.SelectedMovie.year</label>
+		<posX>275</posX>
+		<posY>221</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Runtime label</description>
+		<type>label</type>
+		<label>#MovingPictures.Translation.Runtime.Label</label>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>251</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>runtime</description>
+		<type>fadelabel</type>
+		<label>#MovingPictures.SelectedMovie.runtime.localized.long</label>
+		<id>0</id>
+		<posX>275</posX>
+		<posY>273</posY>
+		<width>200</width>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>50</posX>
+		<posY>360</posY>
+		<width>445</width>
+		<texture>seperator.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Summary</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<posY>365</posY>
+		<width>440</width>
+		<height>290</height>
+		<scrollStartDelaySec>#textboxscrolldelay.list</scrollStartDelaySec>
+		<label>#MovingPictures.SelectedMovie.summary</label>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>101</id>
+		<posX>275</posX>
+		<posY>75</posY>
+		<width>84</width>
+		<height>16</height>
+		<align>left</align>
+		<texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		 <id>0</id>
+		 <type>label</type>
+		 <label>#MovingPictures.SelectedMovie.score.localized / 10</label>
+		 <posX>375</posX>
+		 <posY>73</posY>
+		 <width>100</width>
+		 <visible>facadeview.list+Control.HasFocus(50)+string.equals(#ShowSideInfo,true)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	</controls>
+</window>

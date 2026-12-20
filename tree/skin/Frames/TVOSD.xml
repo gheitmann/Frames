@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>3003</id>
+<defaultcontrol>990</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<define>#percentage:#TV.View.Percentage</define>
+<define>#currentplaytime:#TV.View.start</define>
+<define>#currentremaining:#TV.View.stop</define>
+<controls>
+
+
+	<control>
+		<description>OSD background</description>
+		<type>image</type>
+		<id>992</id>
+		<posX>200</posX>
+		<posY>502</posY>
+		<width>880</width>
+		<height>146</height>
+		<texture>osd_bg.png</texture>
+		<visible>window.isosdvisible</visible>
+	</control>
+
+	<control>
+		<description>TV Logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>516</posY>
+		<width>100</width>
+		<height>80</height>
+		<texture>#TV.View.thumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+	</control>
+
+	<import>common.progressbar.tv.xml</import>
+
+	<control>
+		<description>rec logo</description>
+		<type>image</type>
+		<id>39</id>
+		<posX>202</posX>
+		<posY>606</posY>
+		<width>36</width>
+		<height>44</height>
+		<texture>tvguide_record_button.png</texture>
+	</control>
+
+	<control>
+		<description>OSD logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1018</posX>
+		<posY>508</posY>
+		<width>55</width>
+		<height>40</height>
+		<texture>hover_my tv.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+	<control>
+		<description>On tv NEXT</description>
+		<id>37</id>
+		<type>textbox</type>
+		<width>550</width>
+		<height>24</height>
+		<posX>-2000</posX>
+		<posY>545</posY>
+		<font>font13</font>
+	</control>
+
+	<control>
+		<description>On tv NEXT</description>
+		<id>0</id>
+		<type>label</type>
+		<width>550</width>
+		<height>24</height>
+		<posX>335</posX>
+		<posY>545</posY>
+		<label>#(L(790)) #TV.Next.title</label>
+		<font>font13</font>
+	</control>
+
+	<control>
+		<description>Program Button Up</description>
+		<type>button</type>
+		<id>33</id>
+		<posX>2000</posX>
+		<posY>600</posY>
+		<width>37</width>
+		<height>37</height>
+		<textureFocus>arrow_round_up_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_up_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<onleft>31</onleft>
+		<onright>210</onright>
+		<onup>31</onup>
+		<ondown>34</ondown>
+		<visible>yes</visible>
+	</control>
+
+	<control>
+		<description>Program Button Down</description>
+		<type>button</type>
+		<id>34</id>
+		<posX>2000</posX>
+		<posY>645</posY>
+		<width>37</width>
+		<height>37</height>
+		<textureFocus>arrow_round_down_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_down_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<onleft>31</onleft>
+		<onright>210</onright>
+		<onup>33</onup>
+		<ondown>210</ondown>
+		<visible>yes</visible>
+	</control>
+
+	<control>
+		<description>On tv NOW</description>
+		<id>36</id>
+		<type>textbox</type>
+		<posX>-2000</posX>
+	</control>
+	
+	<control Style="Title16">
+		<description>On tv NOW</description>
+		<id>0</id>
+		<type>fadelabel</type>
+		<width>535</width>
+		<height>24</height>
+		<posX>335</posX>
+		<posY>513</posY>
+		<label>#TV.View.title</label>
+	</control>
+
+    	<control>
+      		<description>Current channel</description>
+      		<type>label</type>
+      		<id>35</id>
+      		<posX>902</posX>
+      		<posY>575</posY>
+      		<width>400</width>
+      		<label>-</label>
+      		<align>right</align>
+      		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+      		<visible>yes</visible>
+    	</control>
+
+	<control Style="Title16">
+		<type>label</type>
+		<id>0</id>
+		<description>time</description>
+		<posX>890</posX>
+		<posY>532</posY>
+		<width>144</width>
+		<align>center</align>
+		<label>#time</label>
+	</control>
+	
+	<control>
+		<description>Plot</description>
+		<type>textboxscrollup</type>
+		<id>38</id>
+		<posX>350</posX>
+		<posY>245</posY>
+		<width>580</width>
+		<height>205</height>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>	<seperator>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+		<label>#TV.View.description</label>
+	</control>
+
+	<control>
+		<description>Info bg</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>340</posX>
+		<posY>200</posY>
+		<width>600</width>
+		<height>300</height>
+		<texture>osd_bg_info.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Info logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>890</posX>
+		<posY>208</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+    	<control>
+		<description>Info Menu focus</description>
+		<type>button</type>
+		<id>991</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<textureFocus>osd_info_button_focus.png</textureFocus>
+		<textureNoFocus>osd_info_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<font>-</font>
+		<onleft>991</onleft>
+		<onright>991</onright>
+		<onup>990</onup>
+		<ondown>990</ondown>
+	</control>
+
+	<control>
+		<description>Info focus</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Trigger button</description>
+		<posY>584</posY>
+		<type>button</type>
+		<id>990</id>
+		<label>-</label>
+		<textureFocus>-</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<onup>991</onup>
+		<ondown>991</ondown>
+		<onright>221</onright>
+		<onleft>991</onleft>
+	</control>
+
+	<control>
+		<description>Channel Button Down</description>
+		<type>button</type>
+		<id>32</id>
+		<posX>-2000</posX>
+		<posY>694</posY>
+		<width>37</width>
+		<height>37</height>
+		<textureFocus>arrow_round_left_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<onleft>221</onleft>
+		<onright>31</onright>
+		<onup>33</onup>
+		<ondown>210</ondown>
+		<visible>yes</visible>
+	</control>
+
+	<control>
+		<description>Channel Button Up</description>
+		<type>button</type>
+		<id>31</id>
+		<posX>-2000</posX>
+		<posY>694</posY>
+		<width>37</width>
+		<height>37</height>
+		<textureFocus>arrow_round_right_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<onleft>32</onleft>
+		<onright>210</onright>
+		<onup>33</onup>
+		<ondown>210</ondown>
+		<visible>yes</visible>
+	</control>
+
+    <import>common.osd.xml</import>
+
+
+</controls>
+</window>

@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>240782</id>
+<defaultcontrol>18</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>BG</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<id>1</id>
+		<description>Settings Text Label</description>
+		<type>label</type>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<align>RIGHT</align>
+		<label>5</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<texture>hover_settings.png</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>20</posX>
+		<posY>20</posY>
+		<width>400</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>6</id>
+		<description>Single Black Bar Height</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>5</onup>
+		<ondown>7</ondown>
+		<posX>315</posX>
+		<posY>278</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>7</id>
+		<description>Double Black Bar Height</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>6</onup>
+		<ondown>8</ondown>
+		<posX>315</posX>
+		<posY>318</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control Style="Label">
+		<id>16</id>
+		<description>Single Black Bar Height Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>275</posY>
+		<label>Single Black Bar Height</label>
+	</control>
+
+	<control Style="Label">
+		<id>17</id>
+		<description>Double Black Bar Height Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>315</posY>
+		<label>Double Black Bar Height</label>
+	</control>
+
+	<control>
+		<id>8</id>
+		<description>Verbose Logging</description>
+		<type>checkbutton</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>7</onup>
+		<ondown>99</ondown>
+		<posX>40</posX>
+		<posY>370</posY>
+		<application/>
+		<arguments/>
+		<label>Verbose Logging</label>
+		<textYOff>3</textYOff>
+	</control>
+
+	<control Style="Label">
+		<id>15</id>
+		<description>Stabilizer Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>235</posY>
+		<label>Stabilizer</label>
+	</control>
+
+	<control Style="Label">
+		<id>14</id>
+		<description>Max Brightness Threshold Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>195</posY>
+		<label>Max Brightness Threshold</label>
+	</control>
+
+	<control Style="Label">
+		<id>13</id>
+		<description>Min Brightness Threshold Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>155</posY>
+		<label>Min Brightness Threshold</label>
+	</control>
+
+	<control Style="Label">
+		<id>12</id>
+		<description>Detection Counter Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>115</posY>
+		<label>Detection Counter</label>
+	</control>
+
+	<control Style="Label">
+		<id>11</id>
+		<description>Scan Interval Label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>75</posY>
+		<label>Scan Interval</label>
+	</control>
+
+	<control>
+		<id>18</id>
+		<description>Scan Interval</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>17</onup>
+		<ondown>2</ondown>
+		<visible/>
+		<posX>315</posX>
+		<posY>78</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>2</id>
+		<description>Detection Counter</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>18</onup>
+		<ondown>3</ondown>
+		<posX>315</posX>
+		<posY>118</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>3</id>
+		<description>Min Brightness Treshold</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>2</onup>
+		<ondown>4</ondown>
+		<posX>315</posX>
+		<posY>158</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>4</id>
+		<description>Max Brightness Treshold</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>3</onup>
+		<ondown>5</ondown>
+		<posX>315</posX>
+		<posY>198</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>5</id>
+		<description>Stabilizer</description>
+		<type>spincontrol</type>
+		<onleft>9</onleft>
+		<onright>9</onright>
+		<onup>4</onup>
+		<ondown>6</ondown>
+		<posX>315</posX>
+		<posY>238</posY>
+		<textcolor>ffffffff</textcolor>
+		<digits>2</digits>
+		<spintype>INT</spintype>
+		<showrange>NO</showrange>
+		<align>RIGHT</align>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>Screen settings image</description>
+		<type>image</type>
+		<posX>450</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<texture>settings_screen.png</texture>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+	</control>
+
+	<control Style="Title16">
+		<id>0</id>
+		<description>I.F.C. Setting label</description>
+		<type>label</type>
+		<posX>470</posX>
+		<posY>109</posY>
+		<label>Intelligent Frame Correction</label>
+		<animation effect="Fade" time="250">WindowOpen</animation>
+		<animation effect="Fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

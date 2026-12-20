@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>1599</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<define>#header.label:2</define>
+<define>#useSelectedFanart:Yes</define>
+<controls>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.music.fanart.xml</import>
+	<import>common.time.xml</import>
+	
+	<control Style="Header">
+		<description>music header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>MusicInfoHandler</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>music header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my music.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<!--            :: LISTVIEW ::            -->
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>175</posX>
+		<posY>100</posY>
+		<width>200</width>
+		<height>200</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<visible>[facadeview.list|facadeview.album]+!control.hasthumb(500)+Control.HasFocus(50)+string.equals(#selecteditem,..)</visible>
+		<texture>DefaultFolderBackBig.png</texture>
+		<animation effect="slide" time="250" start="-500,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>165</posX>
+		<posY>85</posY>
+		<width>215</width>
+		<height>215</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<visible>[facadeview.list|facadeview.album]+!control.hasthumb(500)+Control.HasFocus(50)+!string.equals(#selecteditem,..)+!Skin.HasSetting(#skin.general.largethumb)</visible>
+		<texture>audio_nothumb.png</texture>
+		<animation effect="slide" time="250" start="-500,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>100</posX>
+		<posY>75</posY>
+		<width>350</width>
+		<height>350</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<visible>[facadeview.list|facadeview.album]+!control.hasthumb(400)+Control.HasFocus(50)+!string.equals(#selecteditem,..)+Skin.HasSetting(#skin.general.largethumb)</visible>
+		<texture>audio_nothumb.png</texture>
+		<animation effect="slide" time="250" start="-500,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>500</id>
+		<type>image</type>
+		<posX>165</posX>
+		<posY>85</posY>
+		<width>215</width>
+		<height>215</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)+!Skin.HasSetting(#skin.general.largethumb)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>400</id>
+		<type>image</type>
+		<posX>100</posX>
+		<posY>75</posY>
+		<width>350</width>
+		<height>350</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#selectedthumb</texture>
+		<visible>[facadeview.list|facadeview.album]+Control.HasFocus(50)+Skin.HasSetting(#skin.general.largethumb)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    
+    <include condition="#skin.general.albumview">common.facade.music_albumview.xml</include>
+    <include condition="#(not(#skin.general.albumview))">common.facade.music.xml</include>
+	<import>common.overlay.xml</import>
+	
+</controls>
+</window>
+				

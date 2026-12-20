@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+	<controls>	
+
+		<control Style="Title16">
+			<description>Movie Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>640</posX>
+			<posY>567</posY>
+			<align>center</align>
+		  	<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>facadeview.coverflow+Control.IsVisible(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>1001</id>
+			<width>84</width>
+			<height>16</height>
+			<posX>598</posX>
+			<posY>527</posY>
+			<align>center</align>
+		  	<texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+			<visible>facadeview.coverflow+Control.IsVisible(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

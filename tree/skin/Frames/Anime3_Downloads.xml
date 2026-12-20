@@ -1,0 +1,1123 @@
+﻿<window>
+  <id>6110</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+
+  <controls>
+
+	<!-- ********************** DUMMY CONTROLS FOR VISIBILITY ************************************** -->
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for torrents page</description>
+	  <id>1600</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for search page</description>
+	  <id>1601</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for browse torrents page</description>
+	  <id>1602</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for torrent files page</description>
+	  <id>1603</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+	<control>
+	  <type>label</type>
+	  <description>Dummy Label for torrent files page</description>
+	  <id>1604</id>
+	  <posX>-50</posX>
+	  <posY>-50</posY>
+	  <label>torrents</label>
+	  <visible>false</visible>
+	</control>
+
+	<!-- ********************** BACKGROUNDS************************************** -->
+	  
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+
+	<import>common.time.xml</import>
+
+
+	<!-- ************************** TOP BAR ***********************************-->
+
+	<control Style="Header">
+		<description>MyAnime header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>My Anime 3</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>MyAnime header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_My Anime3.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	  <control>
+		<type>label</type>
+		<description>Downloads</description>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<textcolor>ffb1b1b1</textcolor>
+		<label>Downloads</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+
+	<!-- ************************** Facade ***********************************-->
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control>
+			<description>composite control </description>
+			<type>facadeview</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<id>50</id>
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<IconXOff>1000</IconXOff>
+				<IconYOff>2</IconYOff>
+				<textXOff>-20</textXOff>
+				<textYOff>2</textYOff>
+				<onleft>801</onleft>
+				<onright>50</onright>
+			</control>
+		</control>
+
+		<!--  ************** HIDDEN MENU *****************  -->
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>801</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+		  		<control>
+					<description>Torrent Monitor</description>
+					<type>button</type>
+					<id>801</id>
+					<label>Torrent Monitor</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>17</onup>
+					<ondown>802</ondown>
+				</control>
+				<control>
+					<description>Search</description>
+					<type>button</type>
+					<id>802</id>
+					<label>Search</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>801</onup>
+					<ondown>803</ondown>
+				</control>
+				<control>
+					<description>Browse Torrents</description>
+					<type>button</type>
+					<id>803</id>
+					<label>Browse Torrents</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>802</onup>
+					<ondown>920</ondown>
+				</control>
+		
+				<control>
+					<description>Continue Watching...</description>
+					<type>button</type>
+					<id>920</id>
+					<label>Continue Watching...</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>803</onup>
+					<ondown>921</ondown>
+				</control>
+				<control>
+					<description>Utilities</description>
+					<type>button</type>
+					<id>921</id>
+					<label>Utilities</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>920</onup>
+					<ondown>922</ondown>
+				</control>
+				<control>
+					<description>Calendar</description>
+					<type>button</type>
+					<id>922</id>
+					<label>Calendar</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>921</onup>
+					<ondown>925</ondown>
+				</control>
+				<control>
+					<description>Recommendations</description>
+					<type>button</type>
+					<id>925</id>
+					<label>Recommendations</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>922</onup>
+					<ondown>926</ondown>
+				</control>
+				<control>
+					<description>Something Random</description>
+					<type>button</type>
+					<id>926</id>
+					<label>Something Random</label>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>925</onup>
+					<ondown>801</ondown>
+				</control>
+		</control>
+	  </control>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENTS PAGE :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+	  	<type>label</type>
+	  	<label>Torrents</label>
+	  	<posX>565</posX>
+	  	<posY>107</posY>
+		<visible>Control.IsVisible(1600)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.Torrent.Summary</label>
+	  	<posX>720</posX>
+	  	<posY>107</posY>
+	  	<width>440</width>
+		<font>font14bold</font>
+		<visible>Control.IsVisible(1600)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT DETAILS :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+		<type>label</type>
+		<label>Torrent Details</label>
+		<posX>60</posX>
+		<posY>25</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Name</label>
+		<posX>60</posX>
+		<posY>80</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Name</label>
+		<posX>220</posX>
+		<posY>80</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Size</label>
+		<posX>60</posX>
+		<posY>105</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Size</label>
+		<posX>220</posX>
+		<posY>105</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Done</label>
+		<posX>60</posX>
+		<posY>130</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Done</label>
+		<posX>220</posX>
+		<posY>130</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Down Speed</label>
+		<posX>60</posX>
+		<posY>155</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.DownloadSpeed</label>
+		<posX>220</posX>
+		<posY>155</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Up Speed</label>
+		<posX>60</posX>
+		<posY>180</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.UploadSpeed</label>
+		<posX>220</posX>
+		<posY>180</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Downloaded</label>
+		<posX>60</posX>
+		<posY>205</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Downloaded</label>
+		<posX>220</posX>
+		<posY>205</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Uploaded</label>
+		<posX>60</posX>
+		<posY>230</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Uploaded</label>
+		<posX>220</posX>
+		<posY>230</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Ratio</label>
+		<posX>60</posX>
+		<posY>255</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Ratio</label>
+		<posX>220</posX>
+		<posY>255</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Seeds</label>
+		<posX>60</posX>
+		<posY>280</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Seeds (#Anime3.Torrent.SInSwarm)</label>
+		<posX>220</posX>
+		<posY>280</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Peers</label>
+		<posX>60</posX>
+		<posY>305</posY>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.Torrent.Peers (#Anime3.Torrent.PInSwarm)</label>
+		<posX>220</posX>
+		<posY>305</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1600)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT FILES PAGE :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+	  	<type>label</type>
+	  	<label>Torrent Files</label>
+	  	<posX>565</posX>
+	  	<posY>107</posY>
+		<visible>Control.IsVisible(1603)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.TorrentFile.Summary</label>
+	  	<posX>740</posX>
+	  	<posY>107</posY>
+	  	<width>420</width>
+		<font>font14bold</font>
+		<visible>Control.IsVisible(1603)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+	<!-- :::::::::::::::::::::::::::::: TORRENT FILE DETAILS :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+		<type>label</type>
+		<label>File Details</label>
+		<posX>60</posX>
+		<posY>25</posY>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Name</label>
+		<posX>60</posX>
+		<posY>80</posY>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentFile.Name</label>
+		<posX>220</posX>
+		<posY>80</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Size</label>
+		<posX>60</posX>
+		<posY>105</posY>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentFile.Size</label>
+		<posX>220</posX>
+		<posY>105</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Downloaded</label>
+		<posX>60</posX>
+		<posY>130</posY>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentFile.Downloaded</label>
+		<posX>220</posX>
+		<posY>130</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Priority</label>
+		<posX>60</posX>
+		<posY>155</posY>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentFile.Priority</label>
+		<posX>220</posX>
+		<posY>155</posY>
+		<width>360</width>
+		<visible>Control.IsVisible(1603)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: SEARCH PAGE :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+	  	<type>label</type>
+	  	<label>Current Search</label>
+	  	<posX>565</posX>
+	  	<posY>107</posY>
+	  	<visible>Control.IsVisible(1601)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.Search.Summary</label>
+	  	<posX>740</posX>
+	  	<posY>107</posY>
+	  	<width>420</width>
+		<font>font14bold</font>
+	  	<visible>Control.IsVisible(1601)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.Search.ResultDescription</label>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+	  	<visible>Control.IsVisible(1601)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<type>label</type>
+		<label>Torrent Details</label>
+		<posX>60</posX>
+		<posY>25</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Source</label>
+		<posX>60</posX>
+		<posY>80</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.SourceLong</label>
+		<posX>220</posX>
+		<posY>80</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Name</label>
+		<posX>60</posX>
+		<posY>105</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Name</label>
+		<posX>220</posX>
+		<posY>105</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Size</label>
+		<posX>60</posX>
+		<posY>130</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Size</label>
+		<posX>220</posX>
+		<posY>130</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Seeders</label>
+		<posX>60</posX>
+		<posY>155</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Seeders</label>
+		<posX>220</posX>
+		<posY>155</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Leechers</label>
+		<posX>60</posX>
+		<posY>180</posY>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Leechers</label>
+		<posX>220</posX>
+		<posY>180</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+	<!-- :::::::::::::::::::::::::::::: SEARCH PAGE - Sub Group Details :::::::::::::::::::::::::::::: -->
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Sub Group Details</label>
+		<posX>60</posX>
+		<posY>210</posY>
+		<visible>Control.IsVisible(1601)+Control.IsVisible(1604)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.SubGroup.AnimeName</label>
+		<posX>60</posX>
+		<posY>240</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.IsVisible(1604)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.SubGroup.EpisodeName</label>
+		<posX>60</posX>
+		<posY>265</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1601)+Control.IsVisible(1604)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>50</posX>
+      		<posY>290</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(1601)+Control.IsVisible(1604)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<description>Description Value</description>
+            	<type>textboxscrollup</type>
+            	<id>0</id>
+            	<posY>295</posY>
+            	<width>440</width>
+            	<height>330</height>
+            	<label>#Anime3.SubGroup.FileDetails</label>
+		<scrollStartDelaySec>3</scrollStartDelaySec>
+		<visible>Control.IsVisible(1601)+Control.IsVisible(1604)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Info Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>50</posX>
+		<posY>668</posY>
+		<width>22</width>
+		<height>22</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>[Control.IsVisible(1601)|Control.IsVisible(1602)]+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Info label</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>80</posX>
+		<posY>668</posY>
+		<width>420</width>
+		<label>Press F9 or ENTER or the Info button on your remote for options</label>
+		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+		<visible>[Control.IsVisible(1601)|Control.IsVisible(1602)]+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<!-- :::::::::::::::::::::::::::::: BROWSE TORRENTS PAGE :::::::::::::::::::::::::::::: -->
+
+	<control Style="Title14">
+	  	<type>label</type>
+	  	<label>Source</label>
+	  	<posX>565</posX>
+	  	<posY>107</posY>
+	  	<visible>Control.IsVisible(1602)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.Browse.Source</label>
+	  	<posX>720</posX>
+	  	<posY>107</posY>
+	  	<width>440</width>
+		<font>font14bold</font>
+	  	<visible>Control.IsVisible(1602)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+	  	<type>label</type>
+	  	<label>#Anime3.Browse.ResultDescription</label>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+	  	<visible>Control.IsVisible(1602)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>Torrent Details</label>
+		<posX>60</posX>
+		<posY>25</posY>
+		<font>font14bold</font>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Name</label>
+		<posX>60</posX>
+		<posY>80</posY>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Name</label>
+		<posX>220</posX>
+		<posY>80</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Size</label>
+		<posX>60</posX>
+		<posY>105</posY>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Size</label>
+		<posX>220</posX>
+		<posY>105</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Seeders</label>
+		<posX>60</posX>
+		<posY>130</posY>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Seeders</label>
+		<posX>220</posX>
+		<posY>130</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<type>label</type>
+		<label>Leechers</label>
+		<posX>60</posX>
+		<posY>155</posY>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<label>#Anime3.TorrentLink.Leechers</label>
+		<posX>220</posX>
+		<posY>155</posY>
+		<width>260</width>
+		<visible>Control.IsVisible(1602)+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+  </controls>
+</window>

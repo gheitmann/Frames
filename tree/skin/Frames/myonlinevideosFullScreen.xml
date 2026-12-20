@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4758</id>
+  <defaultcontrol>990</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.play.fullscreen.xml</import>
+    <import>common.progressbar.onlinevideos.xml</import>
+
+    <control>
+      <type>image</type>
+      <id>502</id>
+      <posX>1035</posX>
+      <posY>100</posY>
+      <texture>video.action.forbidden.png</texture>
+      <colorkey>0</colorkey>
+      <colordiffuse>White</colordiffuse>
+      <visible>no</visible>
+    </control>
+  </controls>
+</window>

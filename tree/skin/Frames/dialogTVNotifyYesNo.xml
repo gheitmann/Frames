@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2019</id>
+    <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>390</posX>
+      <posY>280</posY>
+      <width>500</width>
+      <height>165</height>
+      <texture>dialog_background.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="Title14">
+      <description>Dialog Heading</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>410</posX>
+      <posY>287</posY>
+      <width>460</width>
+      <label>-</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>dialog line 1</description>
+      <type>fadelabel</type>
+      <id>2</id>
+      <posX>490</posX>
+      <posY>323</posY>
+      <width>380</width>
+      <label>-</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>dialog line 2</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>490</posX>
+      <posY>345</posY>
+      <label>-</label>
+      <width>380</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>dialog line 3</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>490</posX>
+      <posY>367</posY>
+      <label>-</label>
+      <width>380</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>dialog line 4</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>490</posX>
+      <posY>389</posY>
+      <label>-</label>
+      <width>380</width>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+        <control>
+            <id>10</id>
+            <description>No button</description>
+            <type>button</type>
+            <onleft>11</onleft>
+            <onright>11</onright>
+            <onup>10</onup>
+            <ondown>10</ondown>
+            <posX>712</posX>
+            <posY>413</posY>
+            <width>150</width>
+            <height>26</height>
+            <label>106</label>
+            <textalign>center</textalign>
+            <textXOff>0</textXOff>
+            <textYOff>0</textYOff>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>11</id>
+            <description>Yes button</description>
+            <type>button</type>
+            <onleft>10</onleft>
+            <onright>10</onright>
+            <onup>11</onup>
+            <ondown>11</ondown>
+            <posX>505</posX>
+            <posY>413</posY>
+            <width>150</width>
+            <height>26</height>
+            <label>107</label>
+            <textalign>center</textalign>
+            <textXOff>0</textXOff>
+            <textYOff>0</textYOff>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <type>image</type>
+            <posX>838</posX>
+            <posY>286</posY>
+            <width>30</width>
+            <height>30</height>
+            <texture>button_question.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>12</id>
+            <description>logo</description>
+            <type>image</type>
+            <posX>410</posX>
+            <posY>325</posY>
+            <width>75</width>
+            <height>75</height>
+            <texture>#thumb</texture>
+            <keepaspectratio>yes</keepaspectratio>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+    </controls>
+</window>

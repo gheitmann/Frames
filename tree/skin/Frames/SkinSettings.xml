@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="booleansettings">
+    <entry name="#skin.general.useinfotags">True</entry>
+    <entry name="#skin.general.expanded">False</entry>
+    <entry name="#skin.tvguide.usecolorsforgenre">False</entry>
+    <entry name="#skin.tvguide.useborderhighlight">False</entry>
+    <entry name="#skin.tvguide.showgenrekey">False</entry>
+    <entry name="#skin.tvguide.usecolorsforbuttons">True</entry>
+    <entry name="#skin.general.fanart">False</entry>
+    <entry name="#skin.guide.rows">False</entry>
+    <entry name="#skin.general.albumview">False</entry>
+    <entry name="#skin.general.largethumb">False</entry>
+    <entry name="#skin.general.infoframe">False</entry>
+    <entry name="#skin.infoframe">False</entry>
+  </section>
+  <section name="theme">
+    <entry name="name">Skin default</entry>
+  </section>
+  <section name="tvguidecolors">
+    <entry name="0">FFD2691E,FFD2691E</entry>
+    <entry name="1">FF55FFFD,FF56FFFD</entry>
+    <entry name="2">FFAC3CB4,FFAF3CB4</entry>
+    <entry name="3">FF007DB2,FF0079B2</entry>
+    <entry name="4">FF90EE90,FF90EE90</entry>
+    <entry name="5">FFFFD700,FFFFD700</entry>
+    <entry name="6">FF216421,FF216421</entry>
+    <entry name="guidecolorchannelbutton">FFA7A7A7</entry>
+    <entry name="guidecolorchannelbuttonselected">FF66BAE3</entry>
+    <entry name="guidecolorgroupbutton">FFFFFFFF</entry>
+    <entry name="guidecolorgroupbuttonselected">FFFFFFFF</entry>
+    <entry name="guidecolorprogramselected">FF66BAE3</entry>
+    <entry name="guidecolorprogramended">FFA7A7A7</entry>
+    <entry name="guidecolorborderhighlight">FF66BAE3</entry>
+    <entry name="defaultgenre">FF5F5F5F,FFA7A7A7</entry>
+  </section>
+</profile>

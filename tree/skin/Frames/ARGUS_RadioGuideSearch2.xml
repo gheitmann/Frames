@@ -1,0 +1,360 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>49851</id>
+<defaultcontrol>10</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>radio search header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>665</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>radio header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my radio.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>4201</id>
+		<posX>200</posX>
+		<posY>668</posY>
+		<width>180</width>
+		<height>30</height>
+		<texture>ARGUS_logo.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Number of Files Label</description>
+		<type>label</type>
+		<id>12</id>
+		<posX>1204</posX>
+		<posY>570</posY>
+		<align>right</align>
+		<label>#currentmodule/ #itemcount #itemtype</label>
+		<visible>string.equals(#currentmodule)+string.equals(#itemcount)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Search label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>724</label>
+		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>10</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(10)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+				<control>
+					<type>button</type>
+					<description>Search</description>
+					<id>2</id>
+					<onleft>2</onleft>
+					<onright>10</onright>
+					<onup>17</onup>
+					<ondown>6</ondown>
+					<label>137</label>
+				</control>
+
+				<control>
+					<type>button</type>
+					<description>Search Method</description>
+					<id>6</id>
+					<onleft>6</onleft>
+					<onright>10</onright>
+					<onup>2</onup>
+					<ondown>7</ondown>
+					<label>Search method:</label>
+				</control>
+
+				<control>
+					<type>button</type>
+					<description>Channels</description>
+					<id>7</id>
+					<onleft>7</onleft>
+					<onright>10</onright>
+					<onup>6</onup>
+					<ondown>8</ondown>
+					<label>602</label>
+				</control>
+
+				<control>
+					<type>button</type>
+					<description>Categories</description>
+					<id>8</id>
+					<onleft>8</onleft>
+					<onright>10</onright>
+					<onup>7</onup>
+					<ondown>3</ondown>
+					<label>174</label>
+				</control>
+
+				<control>
+					<type>button</type>
+					<description>Clear</description>
+					<id>3</id>
+					<onleft>3</onleft>
+					<onright>10</onright>
+					<onup>8</onup>
+					<ondown>4</ondown>
+					<label>192</label>
+				</control>
+
+				<control>
+					<type>sortbutton</type>
+					<description>Sort by</description>
+					<id>4</id>
+					<onleft>4</onleft>
+					<onright>10</onright>
+					<onup>3</onup>
+					<ondown>99</ondown>
+					<label>620</label>
+				</control>
+
+			</control>
+		</control>
+	</control>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+
+		<control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>10</id>
+			<onleft>2</onleft>
+    			<textXOff3>70</textXOff3>
+		</control>
+	</control>
+
+	<control Style="Title16">
+		<description>Selected channel</description>
+		<type>label</type>
+		<id>1</id>
+		<width>435</width>
+		<posX>60</posX>
+		<posY>25</posY>
+		<label>#selecteditem</label>
+		<align>left</align>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current channel thumb</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>80</posY>
+		<width>153</width>
+		<height>150</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>#selectedthumb</texture>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Current program title</description>
+		<type>fadelabel</type>
+		<id>13</id>
+		<posX>60</posX>
+		<posY>240</posY>
+		<width>440</width>
+		<label>#Radio.Search.Title</label>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current program time</description>
+		<id>14</id>
+		<type>label</type>
+		<width>300</width>
+		<posX>60</posX>
+		<posY>275</posY>
+		<label>#Radio.Search.Time</label>
+		<align>left</align>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+ 		<posX>50</posX>
+		<posY>300</posY>
+		<width>445</width>
+		<texture>seperator.png</texture>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>EPG description</description>
+		<type>textboxscrollup</type>
+		<id>15</id>
+		<posY>305</posY>
+		<width>440</width>
+		<height>330</height>
+		<label>#Radio.Search.Description</label>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

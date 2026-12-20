@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>90478</id>
+    <defaultcontrol>5101</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<define>#usePlayFanart:Yes</define>
+	<controls>
+
+	<control Style="Header">
+		<description>lyrics header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1140</posX>
+		<posY>30</posY>
+            	<label>#currentmodule</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>Status</description>
+      		<id>11</id>
+      		<posX>480</posX>
+      		<posY>114</posY>
+      		<label>No media playing</label>
+    	</control>
+
+        <control>
+            	<id>1011</id>
+            	<description>LrcPick status</description>
+            	<type>label</type>
+            	<posX>480</posX>
+            	<posY>114</posY>
+            	<font>font14bold</font>
+      	    	<label></label>
+            	<animation effect="Fade" time="250">VisibleChange</animation>
+        </control>
+
+        <control>
+            	<id>20</id>
+            	<description>The Lyric area</description>
+            	<type>textbox</type>
+           	<onleft>5101</onleft>
+            	<onright>5101</onright>
+            	<onup>20</onup>
+            	<ondown>20</ondown>
+            	<visible/>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<height>432</height>
+            	<spinPosX>1190</spinPosX>
+            	<spinPosY>585</spinPosY>
+    	    	<spinWidth>18</spinWidth>
+    	    	<spinHeight>18</spinHeight>
+    	    	<spinColor>ffffffff</spinColor>
+    	    	<textureUp>arrow_round_up_nofocus.png</textureUp>
+    	    	<textureDown>arrow_round_down_nofocus.png</textureDown>
+    	    	<textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+    	    	<textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+            	<seperator>----------------------------------------------------------------------------------------------</seperator>
+            	<text>6</text>
+        </control>
+
+        <control>
+            	<id>21</id>
+            	<description>The Lyric area wide</description>
+            	<type>textbox</type>
+           	<onleft>5101</onleft>
+            	<onright>5101</onright>
+            	<onup>20</onup>
+            	<ondown>20</ondown>
+            	<visible/>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<height>432</height>
+            	<spinPosX>1190</spinPosX>
+            	<spinPosY>585</spinPosY>
+    	    	<spinWidth>18</spinWidth>
+    	    	<spinHeight>18</spinHeight>
+    	    	<spinColor>ffffffff</spinColor>
+    	    	<textureUp>arrow_round_up_nofocus.png</textureUp>
+    	    	<textureDown>arrow_round_down_nofocus.png</textureDown>
+    	    	<textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+    	    	<textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+            	<seperator>----------------------------------------------------------------------------------------------</seperator>
+            	<text>6</text>
+        </control>
+
+        <control>
+            	<id>1020</id>
+            	<description>The Lyric area</description>
+            	<type>textboxscrollup</type>
+            	<onleft>5101</onleft>
+            	<onright>5101</onright>
+            	<onup>20</onup>
+            	<ondown>20</ondown>
+            	<visible>no</visible>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<height>432</height>
+            	<seperator>----------------------------------------------------------------------------------------------</seperator>
+            	<text>6</text>
+        </control>
+
+        <control>
+            	<id>600</id>
+            	<description>time 0</description>
+            	<type>label</type>
+            	<posX>460</posX>
+            	<posY>144</posY>
+            	<width>100</width>
+            	<textcolor>80ffffff</textcolor>
+            	<align>RIGHT</align>
+            	<label>(xx:xx:xx)</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>300</id>
+            	<description>line 0</description>
+            	<type>label</type>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<textcolor>ffffffff</textcolor>
+            	<label>line 0</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+            	<disabledcolor>ffffffff</disabledcolor>
+        </control>
+
+        <control>
+            	<id>200</id>
+            	<description>line 0</description>
+            	<type>label</type>
+            	<colordiffuse>80ffffff</colordiffuse>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>900</width>
+            	<textcolor>80ffffff</textcolor>
+            	<label>line 0</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+            	<disabledcolor>ffffffff</disabledcolor>
+        </control>
+
+        <control>
+            	<id>500</id>
+            	<description>line 0</description>
+            	<type>label</type>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<textcolor>ffffffff</textcolor>
+            	<label>line 0</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+            	<disabledcolor>ffffffff</disabledcolor>
+        </control>
+
+        <control>
+            	<id>400</id>
+            	<description>line 0</description>
+            	<type>label</type>
+            	<colordiffuse>80ffffff</colordiffuse>
+            	<posX>480</posX>
+            	<posY>144</posY>
+            	<width>758</width>
+            	<textcolor>80ffffff</textcolor>
+            	<label>line 0</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+            	<disabledcolor>ffffffff</disabledcolor>
+        </control>
+
+        <control>
+            	<id>601</id>
+            	<description>time 1</description>
+            	<type>label</type>
+            	<posX>460</posX>
+            	<posY>174</posY>
+            	<width>100</width>
+            	<textcolor>80ffffff</textcolor>
+            	<align>RIGHT</align>
+            	<label>(xx:xx:xx)</label>
+            	<animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            	<animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+
+        <control>
+            <id>602</id>
+            <description>time 2</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>204</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+
+        <control>
+            <id>603</id>
+            <description>time 3</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>234</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>604</id>
+            <description>time 4</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>264</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>605</id>
+            <description>time 5</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>294</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>606</id>
+            <description>time 6</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>324</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>607</id>
+            <description>time 7</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>354</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>608</id>
+            <description>time 8</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>384</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>609</id>
+            <description>time 9</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>414</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>610</id>
+            <description>time 10</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>444</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>611</id>
+            <description>time 11</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>474</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>612</id>
+            <description>time 12</description>
+            <type>label</type>
+            <posX>460</posX>
+            <posY>504</posY>
+            <width>100</width>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>(xx:xx:xx)</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>301</id>
+            <description>line 1</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>174</posY>
+            <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 1</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>201</id>
+            <description>line 1</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>174</posY>
+            <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 1</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>501</id>
+            <description>line 1</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>174</posY>
+            <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 1</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>401</id>
+            <description>line 1</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>174</posY>
+            <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 1</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>302</id>
+            <description>line 2</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>204</posY>
+            <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 2</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>202</id>
+            <description>line 2</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>204</posY>
+            <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 2</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>502</id>
+            <description>line 2</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>204</posY>
+            <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 2</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>402</id>
+            <description>line 2</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>204</posY>
+            <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 2</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>303</id>
+            <description>line 3</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>234</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 3</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>203</id>
+            <description>line 3</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>234</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 3</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>503</id>
+            <description>line 3</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>234</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 3</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>403</id>
+            <description>line 3</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>234</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 3</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>304</id>
+            <description>line 4</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>264</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 4</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>204</id>
+            <description>line 4</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>264</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 4</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>504</id>
+            <description>line 4</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>264</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 4</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>404</id>
+            <description>line 4</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>264</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 4</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>305</id>
+            <description>line 5</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>294</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 5</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>205</id>
+            <description>line 5</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>294</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 5</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>505</id>
+            <description>line 5</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>294</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 5</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>405</id>
+            <description>line 5</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>294</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 5</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>306</id>
+            <description>line 6</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>324</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 6</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>206</id>
+            <description>line 6</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>324</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 6</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>506</id>
+            <description>line 6</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>324</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 6</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>406</id>
+            <description>line 6</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>324</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 6</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>307</id>
+            <description>line 7</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>354</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 7</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>207</id>
+            <description>line 7</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>354</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 7</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>507</id>
+            <description>line 7</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>354</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 7</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>407</id>
+            <description>line 7</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>354</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 7</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>308</id>
+            <description>line 8</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>384</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 8</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>208</id>
+            <description>line 8</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>384</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 8</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>508</id>
+            <description>line 8</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>384</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 8</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>408</id>
+            <description>line 8</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>384</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 8</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>309</id>
+            <description>line 9</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>414</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 9</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>209</id>
+            <description>line 9</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>414</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 9</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>509</id>
+            <description>line 9</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>414</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 9</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>409</id>
+            <description>line 9</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>414</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 9</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>310</id>
+            <description>line 10</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>444</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 10</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>210</id>
+            <description>line 10</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>444</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 10</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>510</id>
+            <description>line 10</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>444</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 10</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>410</id>
+            <description>line 10</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>444</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 10</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>211</id>
+            <description>line 11</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>474</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 11</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>511</id>
+            <description>line 11</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>474</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 11</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>311</id>
+            <description>line 11</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>474</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 11</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>411</id>
+            <description>line 11</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>474</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 11</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>312</id>
+            <description>line 12</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>504</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 12</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>212</id>
+            <description>line 12</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>504</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 12</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>512</id>
+            <description>line 12</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>504</posY>
+             <width>758</width>
+            <textcolor>ffffffff</textcolor>
+            <label>line 12</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+        <control>
+            <id>412</id>
+            <description>line 12</description>
+            <type>label</type>
+            <posX>480</posX>
+            <posY>504</posY>
+             <width>758</width>
+            <textcolor>80ffffff</textcolor>
+            <label>line 12</label>
+            <animation delay="200" effect="Fade" end="0" start="0" time="400">WindowOpen</animation>
+            <animation effect="Fade" time="300">WindowClose</animation>
+        </control>
+
+	<import>MyMusicPlayingNow.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>lyrics header logo</description>
+		<type>image</type>
+		<posX>1150</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my lyrics.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:acdc23fa_19b4_4867_bf25_176e79753869</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.acdc23fa_19b4_4867_bf25_176e79753869.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    </controls>
+</window>

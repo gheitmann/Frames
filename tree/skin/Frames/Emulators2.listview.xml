@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the list view
+-->
+<window>
+  <controls>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>f0ffffff</colordiffuse>
+		<visible>facadeview.list+Control.HasFocus(50)+Control.IsVisible(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+            	<description>Cover Art</description>
+            	<type>image</type>
+            	<id>60</id>
+            	<posX>60</posX>
+            	<posY>75</posY>
+            	<width>205</width>
+            	<height>280</height>
+      		<keepaspectratio>yes</keepaspectratio>
+            	<texture>#Emulators2.CurrentItem.coverpath</texture>
+            	<visible>facadeview.list+Control.HasFocus(50)+[!string.equals(#Emulators2.CurrentItem.company,)+!string.equals(#Emulators2.CurrentItem.year,)+!string.equals(#Emulators2.CurrentItem.genre,)+!string.equals(#Emulators2.CurrentItem.latestplaydate,)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+            	<description>Cover Art</description>
+            	<type>image</type>
+            	<id>60</id>
+            	<posX>180</posX>
+            	<posY>75</posY>
+            	<width>205</width>
+            	<height>280</height>
+      		<keepaspectratio>yes</keepaspectratio>
+            	<texture flipY="true" diffuse="Thumb_Mask.png">#Emulators2.CurrentItem.coverpath</texture>
+            	<visible>facadeview.list+Control.HasFocus(50)+[string.equals(#Emulators2.CurrentItem.company,)+string.equals(#Emulators2.CurrentItem.year,)+string.equals(#Emulators2.CurrentItem.genre,)+string.equals(#Emulators2.CurrentItem.latestplaydate,)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Title14">
+            	<description>Game Title</description>
+            	<type>label</type>
+            	<id>0</id>
+            	<posX>60</posX>
+            	<posY>25</posY>
+            	<width>405</width>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+      		<align>left</align>
+            	<label>#Emulators2.CurrentItem.title</label>
+           	<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+      		<description>Company label</description>
+      		<type>label</type>
+      		<id>0</id>
+            	<label>Company</label>
+            	<posX>275</posX>
+            	<posY>199</posY>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Emulators2.CurrentItem.company,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+      		<description>Company value</description>
+      		<type>label</type>
+      		<id>0</id>
+            	<label>#Emulators2.CurrentItem.company</label>
+            	<posX>275</posX>
+            	<posY>221</posY>
+		<width>220</width>
+            	<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+  
+	<control>
+		<description>Goodmerge Image</description>
+		<type>image</type>
+		<id>0</id>
+		<width>32</width>
+		<height>32</height>
+		<posX>465</posX>
+		<posY>665</posY>
+		<texture>Emulators2_goodmerge.png</texture>
+		<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.goodmerge,yes)+!string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Goodmerge/Favourite Image</description>
+		<type>image</type>
+		<id>0</id>
+		<width>32</width>
+		<height>32</height>
+		<posX>425</posX>
+		<posY>665</posY>
+		<texture>Emulators2_goodmerge.png</texture>
+		<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.goodmerge,yes)+string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Favourite Image</description>
+		<type>image</type>
+		<id>0</id>
+		<width>32</width>
+		<height>32</height>
+		<posX>465</posX>
+		<posY>665</posY>
+		<texture>Emulators2_favourite.png</texture>
+		<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.favourite,yes)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    
+	<control>
+		<id>0</id>
+		<type>label</type>
+		<label>#Emulators2.CurrentItem.grade / 10</label>
+		<posX>380</posX>
+		<posY>70</posY>
+		<width>100</width>
+		<visible>facadeview.list+control.hasfocus(50)+[string.contains(#Emulators2.CurrentItem.isemulator,yes)|string.contains(#Emulators2.CurrentItem.isgame,yes)]+[!string.equals(#Emulators2.CurrentItem.company,)+!string.equals(#Emulators2.CurrentItem.year,)+!string.equals(#Emulators2.CurrentItem.genre,)+!string.equals(#Emulators2.CurrentItem.latestplaydate,)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<type>image</type>
+            	<id>101</id>
+            	<width>84</width>
+            	<height>16</height>
+            	<posX>275</posX>
+            	<posY>75</posY>
+		<align>left</align>
+            	<texture>star#Emulators2.CurrentItem.grade.png</texture>
+            	<visible>facadeview.list+control.hasfocus(50)+[string.contains(#Emulators2.CurrentItem.isemulator,yes)|string.contains(#Emulators2.CurrentItem.isgame,yes)]+[!string.equals(#Emulators2.CurrentItem.company,)+!string.equals(#Emulators2.CurrentItem.year,)+!string.equals(#Emulators2.CurrentItem.genre,)+!string.equals(#Emulators2.CurrentItem.latestplaydate,)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Emulators2.CurrentItem.description,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<description>Summary</description>
+            	<type>textboxscrollup</type>
+            	<id>0</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+            	<label>#Emulators2.CurrentItem.description</label>
+		<scrollStartDelaySec>10</scrollStartDelaySec>
+            	<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+		<description>Year Label</description>
+		<id>0</id>
+            	<type>label</type>
+            	<label>#Emulators2.Label.year</label>
+            	<posX>275</posX>
+            	<posY>147</posY>
+      		<align>left</align>
+            	<visible>facadeview.list+control.hasfocus(50)+[string.contains(#Emulators2.CurrentItem.isgame,yes)|string.contains(#Emulators2.CurrentItem.isemulator,yes]+!string.equals(#Emulators2.CurrentItem.year,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+		<description>Year value</description>
+		<id>1001</id>
+            	<type>label</type>
+            	<label>#Emulators2.CurrentItem.year</label>
+            	<posX>275</posX>
+            	<posY>169</posY>
+		<width>220</width>
+            	<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control Style="Label">
+      		<description>Genre label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>275</posX>
+      		<posY>95</posY>
+      		<label>#Emulators2.Label.genre</label>
+      		<align>left</align>
+		<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)+!string.equals(#Emulators2.CurrentItem.genre,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+		
+        <control>
+            	<description>Genre</description>
+            	<type>fadelabel</type>
+            	<label>#Emulators2.CurrentItem.genre</label>
+            	<id>1002</id>
+            	<posX>275</posX>
+            	<posY>117</posY>
+            	<width>220</width>
+            	<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+		<description>Last Played Label</description>
+            	<type>label</type>
+            	<id>0</id>
+            	<label>#Emulators2.Label.lastplayed</label>
+            	<posX>275</posX>
+            	<posY>251</posY>
+      		<align>left</align>
+            	<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)+!string.equals(#Emulators2.CurrentItem.latestplaydate,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+		<description>Last Played value</description>
+            	<type>label</type>
+            	<id>1003</id>
+            	<label>#Emulators2.CurrentItem.latestplaydate</label>
+            	<posX>275</posX>
+            	<posY>273</posY>
+		<width>220</width>
+            	<visible>facadeview.list+control.hasfocus(50)+string.contains(#Emulators2.CurrentItem.isgame,yes)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+  </controls>
+</window>

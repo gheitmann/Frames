@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Skin translation file -->
+<!-- Dutch (NL)-->
+<!-- Last Updated: 7 November 2012 -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+
+<strings>
+	<!-- # -->
+
+	<!-- A -->
+	<string Field="album.information">Albuminformatie</string>
+
+	<!-- B -->
+
+	<!-- C -->
+
+	<!-- D -->
+
+	<!-- E -->
+
+	<!-- F -->
+	<string Field="format">Formaat:</string>
+	
+	<!-- G -->
+	<string Field="global.search.musicsearch">Muziek zoeken</string>
+	<string Field="global.search.lastplayed">Laatste keer afgespeeld</string>
+	<string Field="global.search.filename">Bestandsnaam</string>
+	<string Field="global.search.playcount">Aantal keer afgespeeld</string>
+	<string Field="global.search.Searchphrase">Zoekwoorden</string>
+	<string Field="global.search.Searchhistory">Zoekgeschiedenis</string>
+	<string Field="global.search.Searchfields">Zoekvelden</string>
+	<string Field="global.search.Casesensitive">Hoofdletter gevoelig</string>
+	<string Field="global.search.Searchtype">Zoektype</string>
+	<string Field="skinsettings.infotags">Info-tags weergeven</string>
+	<string Field="skinsettings.osd">Uitgeklapte OSD</string>
+	<string Field="skinsettings.fanart">Geen Fanart weergeven</string>
+	<string Field="skinsettings.rows">TV/Radio-gids: 10 rijen</string>
+	<string Field="skinsettings.albumview">Albumweergave: 8 rijen</string>
+	<string Field="skinsettings.largethumb">Grote albumcovers</string>
+	<string Field="skinsettings.infoframe">Geen lijstinfo weergeven</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string Field="info.music">Druk op F3/Gele knop voor meer artiest/album info of F9/Info voor opties</string>
+	<string Field="info.fullscreen">Druk rode knop of OK/Enter voor volledig scherm</string>
+	<string Field="info.video">Druk op F3/Gele knop voor IMDb info of F9/Info voor opties</string>
+	<string Field="info.actor">Druk op F3/Gele knop voor acteur IMDb info</string>
+	<string Field="info.button">Druk F9/Info knop voor opties</string>
+	<string Field="info.pics">Druk F3/Gele knop voor afbeeldingsinformatie of F9/Info voor opties</string>
+	<string Field="info.playlist">Selecteer de pijlen om de plaats van het nummer te veranderen of het kruis om het nummer te verwijderen</string>
+	<string Field="info.menu.tvguide">Elektronische Programma Gids (EPG) data voor het bekijken van programma namen, tijden, beschrijvingen, genre's, etc. en voor het plannen van opnames of een herinnering in te stellen.
+Tip: Druk 'Guide' knop op afstandsbediening voor rechtstreekse toegang tot de TV-gids</string>
+	<string Field="info.menu.recordings">Bekijken en beheren van gemaakte opnames</string>
+	<string Field="info.menu.recordnow">Opname starten/stoppen van huidig programma</string>
+	<string Field="info.menu.activerecordings">Bekijken van actuele opnames van een enkele of meerdere TV-kaart(en)</string>
+	<string Field="info.menu.tvonoff">In- uitschakelen van TV.
+Ga naar Instellingen-->TV om TV automatisch in te schakelen wanneer de TV-module wordt geopend</string>
+	<string Field="info.menu.channel">Beschikbare kanalen met actuele programmainfo en status weergeven via een mini TV-gids</string>
+	<string Field="info.menu.activestreams">Weergeven van een lijst met alle huidig afgestemde TV-kanalen. Het is mogelijk om de bestaande timeshift buffers van deze TV-kanalen te gebruiken</string>
+	<string Field="info.menu.scheduled">Weergeven en beheren van alle geplande opnames van TV-programma's</string>
+	<string Field="info.menu.search">Zoeken in alle programma's in de gids</string>
+	<string Field="info.menu.teletext">Teletekst weergeven</string>
+	<string Field="info.menu.tvseries">Opent de TV series uitbreiding. Blader door, afspelen van en beheren van afleveringen</string>
+	<string Field="info.menu.layout">Verander de weergave naar een Lijst, Pictogrammen, Album, Filmstrip, of Coverflow weergave.
+Niet alle layouts zijn beschikbaar in alle schermen. Hoewel, in de meeste schermen zijn de Lijst, Pictogrammen en Filmstrip layouts beschikbaar</string>
+	<string Field="info.menu.sort">Selecteer de pijlknop om te wisselen tussen een oplopende of aflopende sorteer volgorde. Druk de Sorteer op: knop voor het selecteren van de sorteer opties in een context menu</string>
+	<string Field="info.menu.view">Wissel tussen een bestands- of database scherm.
+Bestandsscherm - voor het bladeren door mappen/bestanden zoals in de Windows Verkenner of Database scherm - voor het bekijken van gegevens opgenomen in de database</string>
+	<string Field="info.menu.cleanup">Verwijder alle opnames van de vaste schijf</string>
+	<string Field="info.menu.schedulenew">Voeg nieuwe programma's toe aan geplande opnames</string>
+	<string Field="info.menu.scheduleseries">Weergeven van geplande programma's die meerdere malen worden opgenomen zoals elke week op hetzelfde tijdstip.</string>
+	<string Field="info.menu.schedulecleanup">Verwijder alle geplande opnames</string>
+	<string Field="info.menu.schedulesearch">Open een zoekscherm om te zoeken op programmatitel, genre of zoekwoord</string>
+	<string Field="info.menu.advanced">Weergeven van een dialoog om de op te nemen zender te selecteren en wanneer de opname te maken</string>
+	<string Field="info.menu.startswith">Zoeken van programma's op basis van een letter in het alfabet</string>
+	<string Field="info.menu.searchtitle">Zoeken in de titel van programma's via het virtueel toetsenbord op het scherm</string>
+	<string Field="info.menu.searchdescription">Zoeken in de beschrijving van programma's via het virtueel toetsenbord op het scherm</string>
+	<string Field="info.menu.record">Opnemen (of niet) van het geselecteerde programma of aflevering</string>
+	<string Field="info.menu.keep">Kies hoe lang een opname bewaart moet worden</string>
+	<string Field="info.menu.quality">Kies de bitrate van een opname</string>
+	<string Field="info.menu.episodes">Beheer de op te nemen afleveringen</string>
+	<string Field="info.menu.pre">Doordat uitzendtijden van een programma niet altijd juist zijn, voeg extra tijd toe aan het begin van de opname</string>
+	<string Field="info.menu.post">Doordat uitzendtijden van een programma niet altijd juist zijn, voeg extra tijd toe aan het eind van de opname</string>
+	<string Field="info.menu.playcd">Speel een ingebrachte CD in het CD station</string>
+	<string Field="info.menu.nowplaying">Weergeven van het 'Nu Speelt' scherm.
+Het muziek 'Nu Speelt' scherm is een speciaal ontworpen scherm waar muziek informatie, album/artiest afbeeldingen en fanart wordt weergegeven van de muziek die speelt</string>
+	<string Field="info.menu.currentplaylist">Weergeven en beheren van de de huidige afspeellijst.
+Voeg items aan de afspeellijst toe door op de afspeel- of OK knop te drukken of via het context menu door op de Info/F9 knop te drukken</string>
+	<string Field="info.menu.playlists">Laad een bestaande of extern gecreëerde afspeellijst in verschillende formaten: .m3u, .pls en .b4s.</string>
+	<string Field="info.menu.radio">Opent de Radio plugin.
+Speel live radio, blader door en verander van radiostation of groep of blader door de radiogids</string>
+	<string Field="info.menu.lyrics">Geef de songteksten weer van het huidige nummer.
+De plugin kan LRC's en gewone songteksten weergeven. De plugin gebruikt tags en online toegang voor het zoeken naar songteksten. Er kunnen eventueel eigen LRC bestanden van gewone songteksten gemaakt worden met de ingebouwde LRC-bewerker.</string>
+	<string Field="info.menu.musicsearch">Zoek door de complete muziek bibliotheek (inclusief songteksten wanneer beschikbaar) en kies wat er gedaan moet worden met de zoekresultaten</string>
+	<string Field="info.menu.lastfm">Opent de Last.fm plugin.
+Luister naar aanbevelingen gebasseerd op de afspeelhistorie, speel gelijknamige nummers of luister naar favoriete nummers van Last.fm vrienden</string>
+	<string Field="info.menu.shuffle">Willekeurige volgorde van nummers in de afspeellijst</string>
+	<string Field="info.menu.repeat">Herhaal de afspeellijst</string>
+	<string Field="info.menu.save">Opslaan van de huidige afspeellijst</string>
+	<string Field="info.menu.clear">Leegmaken van de afspeellijst</string>
+	<string Field="info.menu.scrobble">In- of uitschakelen van last.fm scrobbling</string>
+	<string Field="info.menu.scrobblemode">Kies de mode gebruikt voor last.fm scrobbling.
+Wanneer muziek speelt, wordt de huidige afspeellijst automatisch gevuld met het soort nummers gekozen in de scrobblemode</string>
+	<string Field="info.menu.scrobbleuser">Het last.fm account dat gebruikt wordt voor scrobbling</string>
+	<string Field="info.menu.previous">Verander het kanaal naar het radiostation/stream één hoger dan het huidige station in de lijst gesorteerd op naam</string>
+	<string Field="info.menu.next">Verander het kanaal naar het radiostation/stream één lager dan het huidige station in de lijst gesorteerd op naam</string>
+	<string Field="info.menu.radioguide">Toegang tot de radiogids om eventuele EPG data voor radio weer te geven</string>
+	<string Field="info.menu.playdvd">Speel een ingebrachte DVD in het DVD station</string>
+	<string Field="info.menu.currentvideoplaylist">Weergeven en beheren van de de huidige afspeellijst.
+Voeg items aan de afspeellijst toe via het context menu door op de Info/F9 knop te drukken</string>
+	<string Field="info.menu.videoplaylists">Laad een bestaande afspeellijst</string>
+	<string Field="info.menu.videonew">Scan voor nieuwe video's</string>
+	<string Field="info.menu.trailers">Bekijk de trailer van de geselecteerde film via de IMDb Movie Trailers site</string>
+	<string Field="info.menu.subtitles">Download en beheer ondertitels van de geselecteerde film  met de SubCentral plugin</string>
+	<string Field="info.menu.slideshow">Bekijk de afbeeldingen in de huidig geopende map als diavoorstelling</string>
+	<string Field="info.menu.recursive">Bekijk de afbeeldingen in de huidig geopende map inclusief de onderliggende map(pen) als diavoorstelling</string>
+	<string Field="info.menu.general">De algemene sectie bevat instellingen die geldig zijn voor MediaPortal als geheel zoals volume instellingen, dynamische verversingsfrequentie en start/hervatten</string>
+	<string Field="info.menu.gui">De GUI sectie bevat instellingen die geldig zijn voor grafische gebruikersomgeving zoals de skin keuze, taal instellingen, miniatuurweergaven, schermbeveiliging, op-scherm weergave en stap grootte</string>
+	<string Field="info.menu.bluray">Verander/selecteer de meest gebruike instellingen voor Blu-Ray's zoals de gebruikte codecs, regio, inschakelen van ondertitels en de ondertitel/audio taal</string>
+	<string Field="info.menu.weather">Verander/selecteer de meest gebruike instellingen voor de Weer optie in MediaPortal zoals de locatie, verversings interval</string>
+	<string Field="info.menu.pin">PIN-beveiliging instellen om de instellingen te beschermen tegen ongewenste wijzigingen</string>
+	<string Field="info.menu.screen">Verander de rolsnelheid van tekst, instellen van het schermbereik en kalibreer de gebruikers interface</string>
+	<string Field="info.menu.tv">Verander/selecteer de meest gebruike instellingen voor TV zoals de gebruikte codecs, beeldverhouding, TV-gids genre kleuren inschakelen of automatisch de TV inschakelen</string>
+	<string Field="info.menu.pictures">Verander/selecteer de meest gebruike instellingen voor Afbeeldingen zoals de diavoorstelling snelheid en effecten</string>
+	<string Field="info.menu.video">Verander/selecteer de meest gebruike instellingen voor Video's zoals de gebruikte codecs, beeldverhouding, inschakelen van ondertitels en de taal voor ondertitels</string>
+	<string Field="info.menu.dvd">Verander/selecteer de meest gebruike instellingen voor DVD's zoals de gebruikte codecs, beeldverhouding, inschakelen van ondertitels en de ondertitel/audio taal</string>
+	<string Field="info.menu.music">Verander/selecteer de meest gebruike instellingen voor Muziek zoals willekeurige volgorde van de afspeellijst tijdens het laden, inschakelen van ID3 tags, bijwerken van de muziekdatabase en het verwijderen van albuminfo</string>
+	<string Field="info.menu.stream">Weergeven van een context menu met opties die zijn gebasseerd op de last.fm website instellingen om een stream te starten</string>
+	<string Field="info.menu.artist">Kies gelijksoortige nummers (kan worden uitgeschakeld in de Audioscrobbler configuratie)</string>
+	<string Field="info.menu.tag">Selecteer liedjes gebasseerd op tags op de last.fm site</string>
+	<string Field="info.menu.friend">Selecteer liedjes gebasseerd op vrienden op de last.fm site</string>
+	<string Field="info.menu.submit">Gespeelde liedjes toevoegen aan je last.fm profiel</string>
+	<string Field="info.menu.skin">Kies tussen geïnstalleerde skins en verander de weergave naar uw wens. Een voorbeeld van de geselecteerde skin wordt weergegeven in het venster aan de rechterkant. De geselecteerde skin worden onmiddellijk geladen.</string>
+	<string Field="info.menu.theme">U kunt kiezen tussen geïnstalleerde skin thema's voor de geselecteerde skin. De geselecteerde skin thema zal onmiddellijk worden geladen.</string>
+	<string Field="info.menu.language">Selecteer welke taal wordt gebruikt in de grafische gebruikersomgeving. MediaPortal ondersteunt op dit moment meer dan 20 talen.
+(Standaard: Engels)</string>
+	<string Field="info.menu.prefix">Voegt "Mijn" toe aan het begin van de meeste items in het thuismenu.
+(Standaard: uitgeschakeld)</string>
+	<string Field="info.menu.rows">Selecteer deze optie wanneer de TV, Radio en TVMinigids met 10 rijen moet worden weergegeven in plaats van de standaard 8 rijen.</string>
+	<string Field="info.menu.infotags">Met deze optie wordt een korte beschrijving van de gemarkeerde knop in het linker menu weergegeven</string>
+	<string Field="info.menu.expanded">Met deze optie kan de volledig uitgeklapte OSD (Beschrijving) weergeven worden als de info-knop wordt gebruikt in volledig scherm voor TV of video.</string>
+	<string Field="info.menu.nofanart">Deze optie schakelt alle gebruik van Fanart in de skin uit, zoals bijvoorbeeld in Muziek, Videos of Moving Pictures</string>
+	<string Field="info.menu.calibration">Pas de venstergrootte en posities voor de MediaPortal weergave op uw monitor of tv aan.</string>
+	<string Field="info.menu.screencalibration">Met de optie schermbereik kunt u de overscan compensatie voor uw TV instellen.</string>
+	<string Field="info.menu.scroll">Selecteer hoe snel de verticale en horizontale tekst loopt op uw scherm en het maximale aantal beelden per seconde (FPS)</string>
+	<string Field="info.menu.guiskin">Kies tussen de geïnstalleerde skins, gebruikte taal en andere skin-opties.</string>
+	<string Field="info.menu.guigeneral">Kies algemene gebruikersomgeving instellingen zoals geluidseffecten, bestand cache, of onthoud laatst geselecteerde items.</string>
+	<string Field="info.menu.screensaver">Selecteer opties om uw scherm te beschermen of verminder het energieverbruik wanneer MediaPortal niet actief is.</string>
+	<string Field="info.menu.thumbnails">Selecteer de instellingen om de kwaliteit te verbeteren en het beheren van miniatuurafbeeldingen in MediaPortal.</string>
+	<string Field="info.menu.filemenu">Schakel het bestandsmenu in om bestanden en mappen te verplaatsen, verwijderen of hernoemen in MediaPortal.</string>
+	<string Field="info.menu.osd">Kies op-scherm weergave instellingen zoals de time-out of de zap vertraging.</string>
+	<string Field="info.menu.skipsteps">Bepaal de hoeveelheid tijd die u vooruit en achteruit kunt overslaan bij het bekijken van een video, film, opgenomen TV-programma of timeshift TV-programma.</string>
+	<string Field="info.menu.filepin">Bescherm het bestandsmenu met een pincode.</string>
+	<string Field="info.menu.settings.playlist">Set the playlist folder and enable loop/repeat mode.</string>
+	<string Field="info.menu.settings.behaviour">Set Play all behaviour for videos inside folder (play order).</string>
+	<string Field="info.menu.settings.folders">Select the folders from your system as Video Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.database">The Video Database settings allow you almost complete control over your Video Database.
+You can control what data is downloaded for your movies from IMDB and what images display, including whether you wish to download and use fanart or not.  You can even edit your Video database.</string>
+	<string Field="info.menu.settings.extensions">Here you can specify, by file extension, what files you want MediaPortal to show in the folders.</string>
+	<string Field="info.menu.settings.video">Select the video codecs, renderer and language you wish to use for Video.</string>
+	<string Field="info.menu.settings.audio">Select the audio codecs, renderer and language you wish to use for Audio.</string>
+	<string Field="info.menu.settings.nowplaying">The Now Playing window is a special window for an eye candy, fullscreen display while music is playing. With this option you can customize several features.</string>
+	<string Field="info.menu.settings.audiofolders">Select the folders from your system as Music Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.audiodatabase">The Music Database is the key to using the Music features in MediaPortal. Here's how you scan your music and add to to the MediaPortal Music Database.</string>
+	<string Field="info.menu.settings.albumbutton">Selecteer een album om te verwijderen.</string>
+	<string Field="info.menu.settings.albuminfo">Selecteer een album waarvoor alle albumgegevens moet worden verwijderd.</string>
+	<string Field="info.menu.settings.other">Selecteer de algemene instellingen voor het afspelen van video's zoals ComSkip en audio/video vertraging.</string>
+	<string Field="info.menu.settings.slideshow">These settings allow you to customize the display when Using or Viewing Pictures in MediaPortal like several options for slideshow effects and transitions, as well as rotation settings.</string>
+	<string Field="info.menu.settings.picturefolders">Select the folders from your system as Picture Folders: local folders, network shares, removable drives or secure folders..</string>
+	<string Field="info.menu.settings.picturedatabase">The Picture Database not only improves performance but also records information to enable sorting by date.</string>
+	<string Field="info.menu.settings.subtitles">Check this if you want to show subtitles.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.cc">Check this if you want to show closed captions.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.dxva">Check this to turn DXVA (DirectX Video Acceleration) off 
+DXVA enables hardware acceleration which can offload video processing to your GPU (Graphics Processing Unit) or video card if it supports hardware acceleration.
+(Default: disabled)</string>
+	<string Field="info.menu.settings.region">Select the region you live in (or the region of your Blu-ray discs). The colors in the world map should give you an idea what setting you should choose here.</string>
+	<string Field="info.menu.settings.audiotype">Select the preferred Audio Type here. If the selected Audio Type isn't available on your disc, the first Audio Stream on the disc will be used.
+Note: Audio Type selection only works in Title Mode.</string>
+	<string Field="info.menu.settings.age">Set the Parental control age limit. for playing Blu-Ray disks (99 is no limit).</string>
+
+	<!-- L -->
+	<string Field="lyrics">Songteksten</string>
+	<string Field="lrc.lyrics">LRC songtekst</string>
+	
+	<!-- M -->
+	<string Field="mylyrics">Songteksten</string>
+	<string Field="music.songs">Liedjes:</string>
+
+	<!-- N -->
+
+	<!-- O -->
+
+	<!-- P -->
+	
+	<!-- R -->
+	<string Field="rockstar.popular">Populaire nummers</string>
+
+	<!-- S -->
+
+	<!-- T -->
+	<string Field="Television">Televisie</string>
+	<string Field="TVGuideColors">Genre kleuren inschakelen</string>
+	<string Field="TVGuideBorders">Selectierand weergeven</string>
+	<string Field="TVGuideColorKey">Legenda weergeven</string>
+
+	<!-- U -->
+	<string Field="Upcoming.4TR">Komende programma's</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string Field="weather.detailsday">Druk OK voor details per dag</string>
+	<string Field="weather.toggleday">Druk OK om te wisselen van dag</string>
+	<string Field="weather.toggleimage">Druk OK voor het wisselen van afbeelding</string>
+
+	<!-- Y -->
+
+</strings>

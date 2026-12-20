@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <!-- #Trakt.Settings.Account.Dialog.Visible is true when account controls are visible -->
+  <controls>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>trakt header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Trakt</label>
+		<align>right</align>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>trakt header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_trakt.png</texture>
+	</control>
+
+    	<control>
+      		<description>Trakt image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>Background_moving.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture background</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+  
+	<control>
+		<description>action menu background</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>350</width>
+		<texture>left_menu_bg.png</texture>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>action menu button open</description>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_open.png</texture>
+	</control>
+
+	<control Style="MenuHeader">
+		<description>Heading text label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>47</posX>
+		<posY>40</posY>
+		<label>924</label>
+	</control>
+		
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>30</posX>
+		<posY>122</posY>
+		<layout>StackLayout(1)</layout>
+
+      <control>
+        <description>User Profile</description>
+        <type>button</type>
+        <id>9990</id>
+        <label>#Trakt.Translation.Profile.Label</label>
+        <hyperlink>87400</hyperlink>
+        <onup>9998</onup>
+        <onright>#defaultcontrol</onright>
+      </control>
+
+      <control>
+        <description>Trakt Calendar</description>
+        <type>button</type>
+        <id>9991</id>
+        <label>#Trakt.Translation.Calendar.Label</label>
+        <hyperlink>87259</hyperlink>
+        <onup>9990</onup>
+        <onright>#defaultcontrol</onright>
+      </control>      
+      <control>
+        <description>Network</description>
+        <type>button</type>
+        <id>9992</id>
+        <label>#Trakt.Translation.Network.Label</label>
+        <hyperlink>87283</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Recommendations</description>
+        <type>button</type>
+        <id>9993</id>
+        <label>#Trakt.Translation.Recommendations.Label</label>
+        <hyperlink>87261</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Trending</description>
+        <type>button</type>
+        <id>9994</id>
+        <label>#Trakt.Translation.Trending.Label</label>
+        <hyperlink>87264</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Watch List</description>
+        <type>button</type>
+        <id>9995</id>
+        <label>#Trakt.Translation.WatchList.Label</label>
+        <hyperlink>87267</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Lists</description>
+        <type>button</type>
+        <id>9996</id>
+        <label>#Trakt.Translation.Lists.Label</label>
+        <hyperlink>87275</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Settings</description>
+        <type>button</type>
+        <id>9997</id>
+        <label>#Trakt.Translation.Settings.Label</label>
+        <hyperlink>87271</hyperlink>
+        <onright>#defaultcontrol</onright>
+      </control>
+      <control>
+        <description>Search</description>
+        <type>button</type>
+        <id>9998</id>
+        <label>#Trakt.Translation.Search.Label</label>
+        <hyperlink>874001</hyperlink>
+        <onright>#defaultcontrol</onright>
+        <ondown>9990</ondown>
+      </control>
+    </control>
+
+  </controls>
+</window>

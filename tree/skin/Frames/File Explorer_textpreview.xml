@@ -1,0 +1,66 @@
+﻿<window>
+	<id>557312</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+	<import>common.time.xml</import>
+
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>file explorer header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>File Explorer</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>file explorer logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_file explorer.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>textbox background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>105</posY>
+		<width>1160</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control>
+			<type>textbox</type>
+			<id>2</id>
+			<posX>75</posX>
+			<posY>150</posY>
+			<width>1140</width>
+			<height>430</height>
+			<spinPosX>1120</spinPosX>
+			<spinPosY>560</spinPosY>
+		</control>
+	</controls>
+</window>

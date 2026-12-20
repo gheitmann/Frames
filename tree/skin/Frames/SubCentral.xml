@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>84623</id>
+	<defaultcontrol>912</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+
+	<controls>
+		<!-- 
+		This is the main subcentral skin file and should contain all screen elements that are common
+		to all views in the GUI. Anything that belongs only in a specific view should be placed in the
+		coresponding subfile.
+		-->
+
+		<!-- Dummy Controls meant for visibility and status purposes. -->
+		<control>
+			<description>Visible when in the main view mode.</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visible when in the file view mode.</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visible when in the manual search mode.</description>
+			<type>label</type>
+			<id>103</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control>
+		<description>Backdrop</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#SubCentral.Search.Media.FanArt</texture>
+	</control>
+
+	<control Style="Header">
+		<description>subcentral header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>SubCentral</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>subcentral header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_subcentral.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+		<!-- Imports for various views of the GUI -->
+		<import>SubCentral.Main.xml</import>
+		<import>SubCentral.Search.xml</import>
+		<import>SubCentral.ModifySearch.xml</import>
+		<import>common.overlay.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)|Control.HasFocus(912)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>202</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>350</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)+!Control.HasFocus(912)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)+!Control.HasFocus(912)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)+!Control.HasFocus(912)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+					<control>
+						<description>Cancel Button</description>
+						<type>button</type>
+						<id>202</id>
+						<label>Cancel</label>
+						<onup>201</onup>
+						<ondown>203</ondown>
+						<onleft>202</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Languages Button</description>
+						<type>button</type>
+						<id>203</id>
+						<label>Languages</label>
+						<onup>202</onup>
+						<ondown>204</ondown>
+						<onleft>203</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Modify Search Button</description>
+						<type>button</type>
+						<id>204</id>
+						<label>Modify search</label>
+						<onup>203</onup>
+						<ondown>206</ondown>
+						<onleft>204</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Delete Subtitles Button</description>
+						<type>button</type>
+						<id>206</id>
+						<label>Delete subtitles</label>
+						<onup>204</onup>
+						<ondown>205</ondown>
+						<onleft>206</onleft>
+						<onright>912</onright>
+					</control>
+					<control>
+						<description>Sort</description>
+						<type>sortbutton</type>
+						<id>205</id>
+						<label>Sort</label>
+						<onup>206</onup>
+						<ondown>99999</ondown>
+						<onleft>205</onleft>
+						<onright>912</onright>
+					</control>
+				<control>
+					<description>MPEIUPDATE:f8f30e5e_cc8a_44a0_91a9_1175fe55732f</description>
+					<type>button</type>
+					<id>99999</id>
+					<label>#MPEI.Translation.UpdateAvailable.Label</label>
+					<onup>205</onup>
+					<ondown>99</ondown>
+					<onleft>99999</onleft>
+					<visible>string.equals(#mpei.f8f30e5e_cc8a_44a0_91a9_1175fe55732f.haveupdate,true)</visible>
+				</control>
+				</control>			
+			</control>
+		</control>
+
+	<control>
+		<description>MPEIUPDATE:f8f30e5e_cc8a_44a0_91a9_1175fe55732f</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.f8f30e5e_cc8a_44a0_91a9_1175fe55732f.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	</controls>
+</window>

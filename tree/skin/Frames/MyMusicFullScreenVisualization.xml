@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- 
+Notes:
+
+1.) The MyMusic FullScreen Visualization Window is NOT a typical MP GUIWindow 
+but rather a standard Windows control. As such, skin settings don't really 
+apply.  However, this skin file allows us to control how the Now Playing 
+popup is rendered when in fullscreen visualization mode.
+
+2.) posX and posY values for the "CoverArt Image", "Label 1", "Label 2", 
+"Label 3", and "Label 4" are relative to the "Now Playing Screen Overlay 
+Image" position.
+
+3.) nowplayingoverlay alpha controls transparency of the entire control
+including the text (the alpha component of textcolor is ignored) 
+-->
+<controls>
+
+  <control>
+    <description>Now Playing Screen Overlay Image</description>
+    <type>nowplayingoverlay</type>
+    <id>1</id>
+    <posX>0</posX>
+    <posY>0</posY>
+    <width>1280</width>
+    <height>720</height>
+    <texture>hover_my music.png</texture>
+    <alpha>0xff</alpha>
+  </control>
+
+  <control>
+    <description>CoverArt Image</description>
+    <type>image</type>
+    <id>2</id>
+    <posX>25</posX>
+    <posY>25</posY>
+    <width>77</width>
+    <height>77</height>
+    <texture>-</texture>
+  </control>
+
+
+</controls>

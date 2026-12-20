@@ -1,0 +1,1365 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3231</id>
+  <defaultcontrol>5</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+
+  <controls>
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+
+	<control Style="Header">
+		<description>weather header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>yr#(L(8))</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>weather header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_yrWeather.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>frame</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>105</posY>
+		<width>1180</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Provider Logo</description>
+		<type>image</type>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<id>0</id>
+		<posX>590</posX>
+		<posY>556</posY>
+		<width>100</width>
+		<height>25</height>
+		<texture>yr-logo.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <!--  **********  Buttons  **********  -->
+
+	<control>
+		<description>Choose Location</description>
+		<type>button</type>
+		<id>3</id>
+		<label>3014</label>
+		<posX>60</posX>
+		<posY>108</posY>
+		<width>220</width>
+		<textalign>center</textalign>
+		<textXOff>0</textXOff>
+		<textYOff>0</textYOff>
+		<onup>17</onup>
+		<ondown>2</ondown>
+		<onleft>3</onleft>
+		<onright>4</onright>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Forecast Selection</description>
+		<type>button</type>
+		<id>2</id>
+		<label>3014</label>
+		<posX>60</posX>
+		<posY>551</posY>
+		<width>220</width>
+		<textalign>center</textalign>
+		<textXOff>0</textXOff>
+		<textYOff>0</textYOff>
+		<onup>3</onup>
+		<ondown>99</ondown>
+		<onleft>2</onleft>
+		<onright>4</onright>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Button left</description>
+		<type>button</type>
+		<id>4</id>
+		<posX>1130</posX>
+		<posY>555</posY>
+		<width>25</width>
+		<height>25</height>
+		<textureFocus>arrow_round_left_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+		<onup>3</onup>
+		<ondown>4</ondown>
+		<onright>5</onright>
+		<onleft>2</onleft>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Button right</description>
+		<type>button</type>
+		<id>5</id>
+		<posX>1160</posX>
+		<posY>555</posY>
+		<width>25</width>
+		<height>25</height>
+		<textureFocus>arrow_round_right_focus.png</textureFocus>
+		<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+		<onup>3</onup>
+		<ondown>5</ondown>
+		<onright>5</onright>
+		<onleft>4</onleft>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<!-- *** Actual selected location *** -->
+
+	<control>
+		<description>Weather image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>64</width>
+		<height>64</height>
+		<texture>#yrWeather.selectedLocation.weatherIcon</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Condition</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>20</posY>
+		<width>500</width>
+		<label>#yrWeather.selectedLocation.weatherDescription</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Temperature</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>42</posY>
+		<width>500</width>
+		<label>#yrWeather.selectedLocation.temperature</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Wind</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>64</posY>
+		<width>500</width>
+		<label>#yrWeather.selectedLocation.windSpeed - #yrWeather.selectedLocation.windDir</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+
+
+    <!--  **********  8 Day Forecast  **********  -->
+
+
+	<control Style="Title16">
+		<description>Location and date label</description>
+		<type>fadelabel</type>
+		<id>100</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<label>???</label>
+		<align>center</align>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Night Group  **********  -->
+
+	<control Style="Label">
+		<description>Night Current Temp static label</description>
+		<type>label</type>
+		<id>101</id>
+		<posX>55</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Night Current Temp label</description>
+		<type>label</type>
+		<id>102</id>
+		<posX>180</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>Night Current Wind static label</description>
+		<type>label</type>
+		<id>103</id>
+		<posX>55</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Night Current Wind label</description>
+		<type>label</type>
+		<id>104</id>
+		<posX>180</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+	<control Style="Label">
+		<description>Night Current Preciptation static label</description>
+		<type>label</type>
+		<id>105</id>
+		<posX>55</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Night Current Preciptation label</description>
+		<type>label</type>
+		<id>106</id>
+		<posX>180</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Night current weather icon</description>
+		<type>image</type>
+		<id>107</id>
+		<posX>120</posX>
+		<posY>350</posY>
+		<width>128</width>
+		<height>128</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+	<control Style="Title14">
+		<description>Night static label</description>
+		<type>label</type>
+		<id>108</id>
+		<posX>50</posX>
+		<posY>190</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Night Type of weather label</description>
+		<type>label</type>
+		<id>109</id>
+		<posX>50</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  AM Group  **********  -->
+
+	<control Style="Label">
+		<description>AM Current Temp static label</description>
+		<type>label</type>
+		<id>110</id>
+		<posX>345</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>AM Current Temp label</description>
+		<type>label</type>
+		<id>111</id>
+		<posX>470</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>AM Current Wind static label</description>
+		<type>label</type>
+		<id>112</id>
+		<posX>345</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>AM Current Wind label</description>
+		<type>label</type>
+		<id>113</id>
+		<posX>470</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>AM Current Preciptation static label</description>
+		<type>label</type>
+		<id>114</id>
+		<posX>345</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>AM Current Preciptation label</description>
+		<type>label</type>
+		<id>115</id>
+		<posX>470</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>AM current weather icon</description>
+		<type>image</type>
+		<id>116</id>
+		<posX>410</posX>
+		<posY>340</posY>
+		<width>128</width>
+		<height>128</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title14">
+		<description>AM static label</description>
+		<type>label</type>
+		<id>117</id>
+		<posX>340</posX>
+		<posY>190</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>AM Type of weather label</description>
+		<type>label</type>
+		<id>118</id>
+		<posX>340</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  PM Group  **********  -->
+	
+	<control Style="Label">
+		<description>PM Current Temp static label</description>
+		<type>label</type>
+		<id>119</id>
+		<posX>635</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>PM Current Temp label</description>
+		<type>label</type>
+		<id>120</id>
+		<posX>760</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>PM Current Wind static label</description>
+		<type>label</type>
+		<id>121</id>
+		<posX>635</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>PM Current Wind label</description>
+		<type>label</type>
+		<id>122</id>
+		<posX>760</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>PM Current Preciptation static label</description>
+		<type>label</type>
+		<id>123</id>
+		<posX>635</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>PM Current Preciptation label</description>
+		<type>label</type>
+		<id>124</id>
+		<posX>760</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>PM current weather icon</description>
+		<type>image</type>
+		<id>125</id>
+		<posX>700</posX>
+		<posY>350</posY>
+		<width>128</width>
+		<height>128</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title14">
+		<description>PM static label</description>
+		<type>label</type>
+		<id>126</id>
+		<posX>630</posX>
+		<posY>190</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>PM Type of weather label</description>
+		<type>label</type>
+		<id>127</id>
+		<posX>630</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Evening Group  **********  -->
+	
+	<control Style="Label">
+		<description>Evening Current Temp static label</description>
+		<type>label</type>
+		<id>128</id>
+		<posX>935</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Evening Current Temp label</description>
+		<type>label</type>
+		<id>129</id>
+		<posX>1060</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>Evening Current Wind static label</description>
+		<type>label</type>
+		<id>130</id>
+		<posX>935</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Evening Current Wind label</description>
+		<type>label</type>
+		<id>131</id>
+		<posX>1060</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Label">
+		<description>Evening Current Preciptation static label</description>
+		<type>label</type>
+		<id>132</id>
+		<posX>935</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Evening Current Preciptation label</description>
+		<type>label</type>
+		<id>133</id>
+		<posX>1060</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Evening current weather icon</description>
+		<type>image</type>
+		<id>134</id>
+		<posX>1000</posX>
+		<posY>350</posY>
+		<width>128</width>
+		<height>128</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control Style="Title14">
+		<description>Evening static label</description>
+		<type>label</type>
+		<id>135</id>
+		<posX>930</posX>
+		<posY>190</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Evening Type of weather label</description>
+		<type>label</type>
+		<id>136</id>
+		<posX>930</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByDay,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Hour By Hour Forecast  **********  -->
+
+	<control Style="Title16">
+		<description>Location</description>
+		<type>fadelabel</type>
+		<id>200</id>
+		<posX>290</posX>
+		<posY>125</posY>
+		<width>700</width>
+		<label>???</label>
+		<align>center</align>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <!--  **********  Static labels  **********  -->
+
+	<control Style="Label">
+		<description>Temperature Label</description>
+		<type>label</type>
+		<id>201</id>
+		<posX>55</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Wind Label</description>
+		<type>label</type>
+		<id>203</id>
+		<posX>55</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Preciptation Label</description>
+		<type>label</type>
+		<id>202</id>
+		<posX>55</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  First Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>300</id>
+		<posX>115</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>301</id>
+		<posX>115</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>302</id>
+		<posX>185</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>304</id>
+		<posX>185</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>303</id>
+		<posX>185</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>305</id>
+		<posX>200</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>306</id>
+		<posX>115</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Second Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>310</id>
+		<posX>290</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>311</id>
+		<posX>290</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>312</id>
+		<posX>360</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>314</id>
+		<posX>360</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>313</id>
+		<posX>360</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>315</id>
+		<posX>375</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>316</id>
+		<posX>290</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Third Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>320</id>
+		<posX>465</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>321</id>
+		<posX>465</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>322</id>
+		<posX>535</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>324</id>
+		<posX>535</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>323</id>
+		<posX>535</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>325</id>
+		<posX>550</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>326</id>
+		<posX>465</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Fourth Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>330</id>
+		<posX>640</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>331</id>
+		<posX>640</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>332</id>
+		<posX>710</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>334</id>
+		<posX>710</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>333</id>
+		<posX>710</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>335</id>
+		<posX>725</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>336</id>
+		<posX>640</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Fifth Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>340</id>
+		<posX>815</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>341</id>
+		<posX>815</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>342</id>
+		<posX>885</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>344</id>
+		<posX>885</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>343</id>
+		<posX>885</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>345</id>
+		<posX>900</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>346</id>
+		<posX>815</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--  **********  Sixth Data  **********  -->
+
+	<control>
+		<description>WeekDay label</description>
+		<type>label</type>
+		<id>350</id>
+		<posX>990</posX>
+		<posY>180</posY>
+		<label>???</label>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Time label</description>
+		<type>label</type>
+		<id>351</id>
+		<posX>990</posX>
+		<posY>210</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temp label</description>
+		<type>label</type>
+		<id>352</id>
+		<posX>1060</posX>
+		<posY>250</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Wind label</description>
+		<type>label</type>
+		<id>354</id>
+		<posX>1060</posX>
+		<posY>280</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>	
+
+	<control>
+		<description>Preciptation label</description>
+		<type>label</type>
+		<id>353</id>
+		<posX>1060</posX>
+		<posY>310</posY>
+		<label>???</label>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Weather icon</description>
+		<type>image</type>
+		<id>355</id>
+		<posX>1075</posX>
+		<posY>360</posY>
+		<width>96</width>
+		<height>96</height>
+		<texture>-</texture>
+		<colorkey>FFFF00FF</colorkey>
+		<colordiffuse>FFFFFFFF</colordiffuse>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+
+	<control>
+		<description>Condition label</description>
+		<type>label</type>
+		<id>356</id>
+		<posX>990</posX>
+		<posY>510</posY>
+		<label>???</label>
+		<align>center</align>
+		<width>260</width>
+		<font>font11</font>
+		<visible>string.equals(#yrWeather.forecastByHour,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:55bb986b_bd76_41c6_a9be_a1f60ca56fdd</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.55bb986b_bd76_41c6_a9be_a1f60ca56fdd.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+  </controls>
+</window>

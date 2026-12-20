@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>607</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Priorities Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>877</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>television header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my tv.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Number of Files Label</description>
+		<type>label</type>
+		<id>12</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<label>#selectedindex/#itemcount #itemtype</label>
+		<visible>string.equals(#selectedindex)+string.equals(#itemcount)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>group element</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+
+      		<control>
+        		<description>scheduler recordings listcontrol</description>
+          		<type>listcontrol</type>
+          		<id>10</id>
+        	</control>
+    	</control>
+
+    	<control>
+      		<description>Selected channel thumb</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>80</posY>
+      		<width>153</width>
+      		<height>150</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<texture>#selectedthumb</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Scheduled channel</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<width>440</width>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<label>#TV.Scheduled.Channel</label>
+      		<align>left</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Current program title</description>
+      		<type>fadelabel</type>
+      		<id>13</id>
+      		<posX>60</posX>
+      		<posY>240</posY>
+      		<width>440</width>
+      		<label>#TV.Scheduled.Title</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>300</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Current program time</description>
+      		<id>14</id>
+      		<type>label</type>
+      		<posX>60</posX>
+      		<posY>275</posY>
+      		<width>300</width>
+      		<label>#TV.Scheduled.Time</label>
+      		<align>left</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>EPG description</description>
+      		<type>textboxscrollup</type>
+      		<id>15</id>
+      		<posY>305</posY>
+      		<width>440</width>
+    		<height>330</height>
+      		<label>#TV.Scheduled.Description</label>
+      		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Genre</description>
+      		<type>label</type>
+      		<id>17</id>
+      		<posX>-2000</posX>
+      		<posY>104</posY>
+      		<width>620</width>
+      		<label>#TV.Scheduled.Genre</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

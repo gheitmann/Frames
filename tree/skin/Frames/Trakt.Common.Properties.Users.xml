@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<!-- User Info -->
+
+	<control>
+		<description>Avatar</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>60</posX>
+		<posY>75</posY>
+		<height>160</height>
+		<width>160</width>
+		<keepaspectratio>yes</keepaspectratio>
+		<zoom>yes</zoom>
+		<texture>#selectedthumb</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+            	<visible>Control.HasFocus(50)+!string.equals(#Trakt.User.Username,)</visible>
+	</control>
+		
+	<control Style="Title16">
+      		<description>FullName</description>
+		<type>label</type>
+		<label>#Trakt.User.FullName</label>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>440</width>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.Username,)</visible>
+	</control>
+   
+	<control Style="Label">
+		<description>Join Date</description>
+		<id>0</id>
+		<label>#Trakt.Translation.JoinDate.Label</label>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>265</posY>
+            	<visible>!string.equals(#Trakt.User.JoinDate,)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+	<control>
+		<description>Join Date Value</description>
+		<id>12001</id>
+		<label>#Trakt.User.JoinDate</label>
+		<type>label</type>
+		<posX>250</posX>
+		<posY>265</posY>
+		<width>320</width>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.JoinDate,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Location</description>
+		<id>0</id>
+		<label>#Trakt.Translation.Location.Label</label>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>290</posY>
+            	<visible>!string.equals(#Trakt.User.Location,)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+   
+	<control>
+		<description>Location Value</description>
+		<id>12001</id>
+		<label>#Trakt.User.Location</label>
+		<type>label</type>
+		<posX>250</posX>
+		<posY>290</posY>
+		<width>320</width>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.Location,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Age txt</description>
+		<id>0</id>
+		<label>#Trakt.Translation.Age.Label</label>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>315</posY>
+            	<visible>!string.equals(#Trakt.User.Age,)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+   
+	<control>
+		<description>Age</description>
+		<id>12001</id>
+		<label>#Trakt.User.Age</label>
+		<type>label</type>
+		<posX>250</posX>
+		<posY>315</posY>
+		<width>320</width>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.Age,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Gender txt</description>
+		<id>0</id>
+		<label>#Trakt.Translation.Gender.Label</label>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>340</posY>
+            	<visible>!string.equals(#Trakt.User.Gender,)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+   
+	<control>
+		<description>Gender</description>
+		<id>12001</id>
+		<label>#Trakt.User.Gender</label>
+		<type>label</type>
+		<posX>250</posX>
+		<posY>340</posY>
+		<width>320</width>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.Gender,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Protected</description>
+		<id>0</id>
+		<label>#Trakt.Translation.Protected.Label</label>
+		<type>label</type>
+		<posX>60</posX>
+		<posY>365</posY>
+            	<visible>!string.equals(#Trakt.User.Protected,)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+   
+	<control>
+		<description>Protected Value</description>
+		<id>12001</id>
+		<label>#(iif(eq(#Trakt.User.Protected,'true'),'#Trakt.Translation.Yes.Label','#Trakt.Translation.No.Label'))</label>
+		<type>label</type>
+		<posX>250</posX>
+		<posY>365</posY>
+		<width>320</width>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.Protected,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>390</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.About,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+	<control>
+		<description>Plot value</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+            	<posY>395</posY>
+            	<width>440</width>
+            	<height>260</height>
+		<label>#Trakt.User.About</label>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.User.About,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+	</controls>
+</window>

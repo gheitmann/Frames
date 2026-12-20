@@ -1,0 +1,1749 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<allowoverlay>yes</allowoverlay>
+	
+	<controls>
+
+		<!-- *** Location *** -->
+
+		<!-- *** Graphic Forecast labels *** -->
+		<control Style="Label10">
+			<description>temperature label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>255</posY>
+			<label>#WorldWeather.TranslationCondition</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>wind label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>295</posY>
+			<label>#WorldWeather.TranslationWind</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>temperature label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>335</posY>
+			<label>#WorldWeather.TranslationTemperature</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>pressure label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>375</posY>
+			<label>#WorldWeather.TranslationPressure</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>humidity label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>415</posY>
+			<label>#WorldWeather.TranslationHumidity</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>precipitation label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>455</posY>
+			<label>#WorldWeather.TranslationPrecipitation</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="Label10">
+			<description>cloud coverage label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>495</posY>
+			<label>#WorldWeather.TranslationCloudCoverage</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Label10">
+			<description>fog coverage label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>465</posX>
+			<posY>535</posY>
+			<label>#WorldWeather.TranslationFogCoverage</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Separator *** -->
+
+		<control>
+			<description>Horizontal seperator</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>465</posX>
+			<posY>215</posY>
+			<width>740</width>
+			<texture>seperator.png</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+
+		<!-- *** Graphic Forecast (Hour) *** -->
+		<control Style="Label10">
+			<description>hour 0 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour0StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour0PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 0 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour0CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 0 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour0FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 1) *** -->
+		<control Style="Label10">
+			<description>hour 1 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>650</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour1StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>650</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>660</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>660</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>660</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>660</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>660</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour1PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 1 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>650</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour1CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 1 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>650</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour1FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour1StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 2) *** -->
+		<control Style="Label10">
+			<description>hour 2 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>700</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour2StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>700</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>710</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour2PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 2 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>700</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour2CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour2StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 2 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>700</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour2FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 3) *** -->
+		<control Style="Label10">
+			<description>hour 3 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>750</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour3StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>750</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>760</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>760</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>760</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>760</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>760</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour3PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 3 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>750</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour3CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour3StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 3 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>750</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour3FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 4) *** -->
+		<control Style="Label10">
+			<description>hour 4 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>800</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour4StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>800</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>810</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>810</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>810</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>810</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>810</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour4PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 4 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>800</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour4CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour4StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 4 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>800</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour4FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 5) *** -->
+		<control Style="Label10">
+			<description>hour 5 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour5StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>860</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>860</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>860</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>860</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>860</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour5PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 5 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour5CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour5StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 5 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour5FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 6) *** -->
+		<control Style="Label10">
+			<description>hour 6 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour6StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>910</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>910</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>910</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>910</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>910</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour6PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 6 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour6CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour6StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 6 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>900</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour6FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 7) *** -->
+		<control Style="Label10">
+			<description>hour 7 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>950</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour7StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>950</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour7PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 7 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>950</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour7CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour7StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 7 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>950</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour7FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 8) *** -->
+		<control Style="Label10">
+			<description>hour 8 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1000</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour8StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1000</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1010</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1010</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1010</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1010</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1010</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour8PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 8 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1000</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour8CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour8StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 8 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1000</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour8FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 9) *** -->
+		<control Style="Label10">
+			<description>hour 9 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1050</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour9StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1050</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1060</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1060</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1060</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1060</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1060</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour9PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 9 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1050</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour9CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour9StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 9 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1050</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour9FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 10) *** -->
+		<control Style="Label10">
+			<description>hour 10 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1100</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour10StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1100</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1110</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1110</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1110</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1110</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1110</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour10PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 10 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1100</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour10CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour10StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 10 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1100</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour10FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Graphic Forecast (Hour + 11) *** -->
+		<control Style="Label10">
+			<description>hour 11 start time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>190</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour11StartTime</label>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 condition icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>230</posY>
+			<width>50</width>
+			<height>50</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11IconImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 wind icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1160</posX>
+			<posY>290</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11WindDirectionImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 temperature icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1160</posX>
+			<posY>330</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11TemperatureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 pressure icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1160</posX>
+			<posY>370</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11PressureImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 humidity icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1160</posX>
+			<posY>410</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11HumidityImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 precipitation icon</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1160</posX>
+			<posY>450</posY>
+			<width>30</width>
+			<height>30</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<texture>#WorldWeather.ForecastHour11PrecipitationImage</texture>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>hour 11 cloud coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour11CloudCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour11StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>hour 11 fog coverage</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>545</posY>
+			<width>50</width>
+			<align>center</align>
+			<label>#WorldWeather.ForecastHour11FogCoverage</label>
+			<font>font10</font>
+			<textcolor>ffb1b1b1</textcolor>
+			<visible>string.equals(#WorldWeather.View,Condition)+string.equals(#WorldWeather.ConditionView,Graphic)+!string.equals(#WorldWeather.ForecastHour0StartDay, )</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

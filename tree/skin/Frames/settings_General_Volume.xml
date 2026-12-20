@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1007</id>
+  <defaultcontrol>9</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+   	<control>
+      		<description>General settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_settings.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture background</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+        <control>
+            	<id>1</id>
+            	<description>picture background</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>101007</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--Options-->
+	<control Style="Title14">
+		<description>Control label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>109</posY>
+		<width>400</width>
+		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>	
+	</control>
+
+    <control>
+      <description>Control label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>470</posX>
+      <posY>581</posY>
+      <width>700</width>
+      <label>#SkinTranslation.Translations.settings.general.volume.remark.Label</label>
+		<textcolor>ffb1b1b1</textcolor>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!--Control-->
+    <control>
+      <description>Master volume</description>
+      <type>checkbutton</type>
+      <id>2</id>
+      <posX>485</posX>
+      <posY>150</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>17</onup>
+      <ondown>2</ondown>
+      <align>right</align>
+      <label>300112</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Wave</description>
+      <type>checkbutton</type>
+      <id>3</id>
+      <posX>485</posX>
+      <posY>190</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300113</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>235</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--Scale-->
+    <control Style="Label">
+      <description>Scale label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>240</posY>
+      <width>400</width>
+      <label>300114</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>WinXP</description>
+      <type>checkbutton</type>
+      <id>4</id>
+      <posX>485</posX>
+      <posY>270</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300115</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Classic</description>
+      <type>checkbutton</type>
+      <id>5</id>
+      <posX>485</posX>
+      <posY>310</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300116</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Logarithmic</description>
+      <type>checkbutton</type>
+      <id>6</id>
+      <posX>485</posX>
+      <posY>350</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300117</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Vista/Win7</description>
+      <type>checkbutton</type>
+      <id>7</id>
+      <posX>485</posX>
+      <posY>390</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300118</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Custom</description>
+      <type>checkbutton</type>
+      <id>8</id>
+      <posX>485</posX>
+      <posY>430</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>993</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Custom values label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>470</posY>
+      <width>700</width>
+      <font>font10</font>
+      <label>#customScalevalues</label>
+		<visible>Control.Hasfocus(8)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>495</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <!--OSD-->
+    <control Style="Label">
+      <description>OSD label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>500</posY>
+      <width>400</width>
+      <label>478</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>OSD button</description>
+      <type>checkbutton</type>
+      <id>9</id>
+      <posX>485</posX>
+      <posY>530</posY>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <align>right</align>
+      <label>300119</label>
+      <width>700</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.master.Label</label>
+		<visible>[Control.Hasfocus(2)|Control.Hasfocus(3)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.master.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.xp.Label</label>
+		<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.xp.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.classic.Label</label>
+		<visible>Control.Hasfocus(5)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.classic.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.log.Label</label>
+		<visible>Control.Hasfocus(6)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.log.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.win7.Label</label>
+		<visible>Control.Hasfocus(7)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.win7.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.custom.Label</label>
+		<visible>Control.Hasfocus(8)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.custom.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.general.volume.osd.Label</label>
+		<visible>Control.Hasfocus(9)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.general.volume.osd.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

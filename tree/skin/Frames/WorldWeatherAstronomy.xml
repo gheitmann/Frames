@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <controls>
+
+    <!-- *** Starry Sky *** -->
+
+	<control Style="Label">
+		<description>Timezone</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>123</posY>
+		<width>730</width>
+      		<align>center</align>
+		<label>#WorldWeather.LocationTimezoneDescription</label>
+		<visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Starry sky image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>450</posX>
+		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageStarrySky</texture>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,false)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Starry sky image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>450</posX>
+		<posY>144</posY>
+      		<width>568</width>
+      		<height>432</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>left</align>
+		<texture>#WorldWeather.ImageStarrySky</texture>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Zodiac image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>950</posX>
+		<posY>180</posY>
+      		<width>200</width>
+      		<height>200</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.ImageZodiac</texture>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current Zodiac image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>950</posX>
+		<posY>400</posY>
+      		<width>200</width>
+      		<height>100</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+		<texture>#WorldWeather.TodayZodiacImage</texture>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current Zodiac label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>950</posX>
+		<posY>515</posY>
+		<width>200</width>
+		<align>center</align>
+		<label>#WorldWeather.TodayZodiac</label>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current Zodiac DateRange label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>950</posX>
+		<posY>540</posY>
+		<width>200</width>
+		<align>center</align>
+		<label>#WorldWeather.TodayZodiacDateRange</label>
+		<visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  </controls>
+</window>

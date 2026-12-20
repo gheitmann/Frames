@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+		</control>
+
+		<control>
+			<type>group</type>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      				<control>
+        				<description>UI Calibration button</description>
+        				<type>button</type>
+        				<id>2</id>
+        				<label>213</label>
+        				<hyperlink>10</hyperlink>
+        				<onup>17</onup>
+        				<onright>2</onright>
+      				</control>
+
+			      	<control>
+        				<description>Screen Calibration button</description>
+        				<type>button</type>
+        				<id>3</id>
+        				<label>214</label>
+        				<hyperlink>11</hyperlink>
+        				<onright>3</onright>
+      				</control>
+
+      				<control>
+        				<description>Scroll speed button</description>
+        				<type>button</type>
+        				<id>4</id>
+        				<label>673</label>
+        				<hyperlink>31</hyperlink>
+        				<ondown>99</ondown>
+        				<onright>4</onright>
+      				</control>
+    			</control>
+
+		<!--========================= MENU INFO ============================-->
+
+		<control Style="Label">
+			<description>Skin Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.calibration.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.info.menu.calibration.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Theme Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.screencalibration.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.info.menu.screencalibration.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+		<control Style="Label">
+			<description>Language Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.scroll.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.info.menu.scroll.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+		</control>
+
+	</control>
+
+    	<control>
+      		<description>Screen settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>settings_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>6023</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

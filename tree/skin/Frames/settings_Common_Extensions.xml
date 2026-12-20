@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1001</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>Map settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_file explorer.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>300162</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    <!--Add/Remove/Default-->
+
+    <control>
+      <description>buttons</description>
+      <type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      <posX>485</posX>
+      <posY>160</posY>
+      <layout>StackLayout(5, Horizontal, True)</layout>
+      <control>
+        <description>Add</description>
+        <type>button</type>
+        <id>3</id>
+        <onright>2</onright>
+        <onup>17</onup>
+        <label>300063</label>
+      </control>
+      <control>
+        <description>Remove</description>
+        <type>button</type>
+        <id>4</id>
+        <onright>2</onright>
+        <label>300064</label>
+      </control>
+      <control>
+        <description>Default</description>
+        <type>button</type>
+        <id>5</id>
+        <onright>2</onright>
+        <ondown>99</ondown>
+        <label>886</label>
+      </control>
+    </control>
+    <control>
+      <description>Extensions listcontrol</description>
+      <type>listcontrol</type>
+      <id>2</id>
+      <posX>820</posX>
+      <posY>160</posY>
+      <height>450</height>
+      <width>360</width>
+			<IconXOff>1000</IconXOff>
+			<IconYOff>2</IconYOff>
+			<textXOff>110</textXOff>
+			<textYOff>0</textYOff>
+    	<textureHeight>34</textureHeight>
+        <onright>3</onright>
+        <onleft>3</onleft>
+    	<spinPosX>1110</spinPosX>
+    	<spinPosY>584</spinPosY>
+    </control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.extension.list.Label</label>
+		<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.extension.list.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.extension.add.Label</label>
+		<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.extension.add.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.extension.remove.Label</label>
+		<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.extension.remove.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.extension.default.Label</label>
+		<visible>Control.Hasfocus(5)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.extension.default.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+     <import>common.overlay.xml</import>
+
+  </controls>
+</window>

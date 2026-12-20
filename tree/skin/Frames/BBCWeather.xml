@@ -1,0 +1,1974 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>8192</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<import>common.time.xml</import>
+
+<!-- Header controls -->
+<!-- Control ids 50 - 60 -->
+
+	<control Style="Header">
+		<description>weather header</description>
+		<type>label</type>
+		<id>52</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>BBC Weather</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>50</id>
+		<description>weather header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my weather.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>53</id>
+		<description>Forecast background</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>54</id>
+		<description>Actual Weather background</description>
+		<type>image</type>
+		<posX>20</posX>
+		<posY>20</posY>
+		<width>410</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>location label</description>
+		<type>label</type>
+		<id>51</id>
+		<posX>40</posX>
+		<posY>25</posY>
+		<label>-</label>
+		<align>Left</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>55</id>
+		<description>BBC weather logo</description>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>253</width>
+		<height>100</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>BBCWeather\header_BBCWeather.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+<!-- Plugin buttons group -->
+<!-- Control ids 2 - 10 -->
+<control> 
+	<type>group</type>
+	<animation effect="fade" time="250">WindowClose</animation>
+	<animation effect="fade" time="250">WindowOpen</animation>
+	<description>Plugin buttons</description>
+	<layout>StackLayout</layout>
+	<posX>80</posX>
+	<posY>450</posY>
+	<control>
+	<description>5 days button</description>
+	<type>button</type>
+	<id>2</id>
+	<label>5 Day Forecast</label>
+	<onup>17</onup>
+	</control>
+	<control>
+	<description>24 hour button</description>
+	<type>button</type>
+	<id>3</id>
+	<label>Next 24 Hours</label>
+	</control>
+	<control>
+	<description>Monthly button</description>
+	<type>button</type>
+	<id>4</id>
+	<label>Monthly Outlook</label>
+	</control>
+	<control>
+	<description>Maps button</description>
+	<type>button</type>
+	<id>5</id>
+	<label>Forecast Maps</label>
+	</control>
+</control>
+
+
+<!-- Current weather start -->
+<!-- Control ids 100 - 199 -->
+<control>
+	<type>group</type>
+	<animation effect="fade" time="250">WindowClose</animation>
+	<animation effect="fade" time="250">WindowOpen</animation>
+	<dimColor>FFFFFFFF</dimColor>
+	<control Style="Label">
+	<description>Current summary static label</description>
+	<type>label</type>
+	<id>100</id>
+	<posX>40</posX>
+	<posY>200</posY>
+	<label>Summary:</label>
+	</control>
+	<control>
+	<description>Current summary value label</description>
+	<type>label</type>
+	<id>101</id>
+	<posX>180</posX>
+	<posY>200</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current temp static label</description>
+	<type>label</type>
+	<id>102</id>
+	<posX>40</posX>
+	<posY>225</posY>
+	<label>Temp:</label>
+	</control>
+	<control>
+	<description>Current temp value label</description>
+	<type>label</type>
+	<id>103</id>
+	<posX>180</posX>
+	<posY>225</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current wind static label</description>
+	<type>label</type>
+	<id>104</id>
+	<posX>40</posX>
+	<posY>250</posY>
+	<label>Wind:</label>
+	</control>
+	<control>
+	<description>Current wind value label</description>
+	<type>label</type>
+	<id>105</id>
+	<posX>180</posX>
+	<posY>250</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current humidity static label</description>
+	<type>label</type>
+	<id>106</id>
+	<posX>40</posX>
+	<posY>275</posY>
+	<label>Humidity:</label>
+	</control>
+	<control>
+	<description>Current humidity value label</description>
+	<type>label</type>
+	<id>107</id>
+	<posX>180</posX>
+	<posY>275</posY>
+	<label>-</label>
+		</control>
+
+	<control Style="Label">
+	<description>Current pressure static label</description>
+	<type>label</type>
+	<id>108</id>
+	<posX>40</posX>
+	<posY>300</posY>
+	<label>Pressure:</label>
+	</control>
+	<control>
+	<description>Current pressure value label</description>
+	<type>label</type>
+	<id>109</id>
+	<posX>180</posX>
+	<posY>300</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current visibility static label</description>
+	<type>label</type>
+	<id>110</id>
+	<posX>40</posX>
+	<posY>325</posY>
+	<label>Visibility:</label>
+	</control>
+	<control>
+	<description>Current visibility value label</description>
+	<type>label</type>
+	<id>111</id>
+	<posX>180</posX>
+	<posY>325</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current obs time static label</description>
+	<type>label</type>
+	<id>112</id>
+	<posX>40</posX>
+	<posY>350</posY>
+	<label>Observed:</label>
+	</control>
+	<control>
+	<description>Current obs time  value label</description>
+	<type>label</type>
+	<id>113</id>
+	<posX>180</posX>
+	<posY>350</posY>
+	<label>-</label>
+	</control>
+
+	<control Style="Label">
+	<description>Current obs station static label</description>
+	<type>label</type>
+	<id>114</id>
+	<posX>40</posX>
+	<posY>375</posY>
+	<label>Station:</label>
+	</control>
+	<control>
+	<description>Current obs station  value label</description>
+	<type>label</type>
+	<id>115</id>
+	<posX>180</posX>
+	<posY>375</posY>
+	<label>-</label>
+	</control>
+</control>
+<!-- Current weather end -->
+
+<!-- 5 day forecast start -->
+<!-- Control ids 200 - 299 -->
+<control>
+<type>group</type>
+<dimColor>FFFFFFFF</dimColor>
+<animation effect="fade" time="100">VisibleChange</animation>
+<animation effect="fade" time="100">VisibleChange</animation>
+<!-- Day 0 start -->
+
+	<control>
+	<description>Day 0 divider</description>
+	<type>image</type>
+	<id>218</id>
+		<posX>465</posX>
+		<posY>234</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control Style="Title14">
+	<description>Day 0 day label</description>
+	<type>label</type>
+	<id>206</id>
+	<posX>670</posX>
+	<posY>165</posY>
+	<label>-</label>
+	<align>right</align>
+	</control>
+
+	<control>
+	<description>Day 0 summary image</description>
+	<type>image</type>
+	<id>207</id>
+	<posX>690</posX>
+	<posY>160</posY>
+	<height>65</height>
+	<width>65</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 0 summary label</description>
+	<type>fadelabel</type>
+	<id>208</id>
+	<posX>670</posX>
+	<posY>195</posY>
+	<label>-</label>
+	<font>font11</font>
+	<align>right</align>
+	<width>205</width>
+	</control>
+
+	<control>
+	<description>Day 0 max image</description>
+	<type>image</type>
+	<id>209</id>
+	<posX>810</posX>
+	<posY>175</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 0 max label</description>
+	<type>label</type>
+	<id>210</id>
+	<posX>810</posX>
+	<posY>195</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 0 min image</description>
+	<type>image</type>
+	<id>211</id>
+	<posX>890</posX>
+	<posY>175</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 0 min label</description>
+	<type>label</type>
+	<id>212</id>
+	<posX>890</posX>
+	<posY>195</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 0 wind image</description>
+	<type>image</type>
+	<id>213</id>
+	<posX>970</posX>
+	<posY>175</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 0 wind label</description>
+	<type>label</type>
+	<id>214</id>
+	<posX>970</posX>
+	<posY>195</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 0 humidity label</description>
+	<type>label</type>
+	<id>215</id>
+	<posX>1050</posX>
+	<posY>165</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 0 pressure label</description>
+	<type>label</type>
+	<id>216</id>
+	<posX>1050</posX>
+	<posY>185</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 0 visibility label</description>
+	<type>label</type>
+	<id>217</id>
+	<posX>1050</posX>
+	<posY>205</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Day 0 end -->
+
+<!-- Day 1 start -->
+
+	<control>
+	<description>Day 1 divider</description>
+	<type>image</type>
+	<id>238</id>
+		<posX>465</posX>
+		<posY>318</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control Style="Title14">
+	<description>Day 1 day label</description>
+	<type>label</type>
+	<id>226</id>
+	<posX>670</posX>
+	<posY>249</posY>
+	<label>-</label>
+	<align>right</align>
+	</control>
+
+	<control>
+	<description>Day 1 summary image</description>
+	<type>image</type>
+	<id>227</id>
+	<posX>690</posX>
+	<posY>244</posY>
+	<height>65</height>
+	<width>65</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 1 summary label</description>
+	<type>fadelabel</type>
+	<id>228</id>
+	<posX>670</posX>
+	<posY>279</posY>
+	<label>-</label>
+	<font>font11</font>
+	<align>right</align>
+	<width>205</width>
+	</control>
+
+	<control>
+	<description>Day 1 max image</description>
+	<type>image</type>
+	<id>229</id>
+	<posX>810</posX>
+	<posY>259</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 1 max label</description>
+	<type>label</type>
+	<id>230</id>
+	<posX>810</posX>
+	<posY>279</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 1 min image</description>
+	<type>image</type>
+	<id>231</id>
+	<posX>890</posX>
+	<posY>259</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 1 min label</description>
+	<type>label</type>
+	<id>232</id>
+	<posX>890</posX>
+	<posY>279</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 0 wind image</description>
+	<type>image</type>
+	<id>233</id>
+	<posX>970</posX>
+	<posY>259</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 1 wind label</description>
+	<type>label</type>
+	<id>234</id>
+	<posX>970</posX>
+	<posY>279</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 1 humidity label</description>
+	<type>label</type>
+	<id>235</id>
+	<posX>1050</posX>
+	<posY>249</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 1 pressure label</description>
+	<type>label</type>
+	<id>236</id>
+	<posX>1050</posX>
+	<posY>269</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 1 visibility label</description>
+	<type>label</type>
+	<id>237</id>
+	<posX>1050</posX>
+	<posY>289</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Day 1 end -->
+
+<!-- Day 2 start -->
+
+	<control>
+	<description>Day 2 divider</description>
+	<type>image</type>
+	<id>258</id>
+		<posX>465</posX>
+		<posY>402</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control Style="Title14">
+	<description>Day 2 day label</description>
+	<type>label</type>
+	<id>246</id>
+	<posX>670</posX>
+	<posY>333</posY>
+	<label>-</label>
+	<align>right</align>
+	</control>
+
+	<control>
+	<description>Day 2 summary image</description>
+	<type>image</type>
+	<id>247</id>
+	<posX>690</posX>
+	<posY>328</posY>
+	<height>65</height>
+	<width>65</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 2 summary label</description>
+	<type>fadelabel</type>
+	<id>248</id>
+	<posX>670</posX>
+	<posY>363</posY>
+	<label>-</label>
+	<font>font11</font>
+	<align>right</align>
+	<width>205</width>
+	</control>
+
+	<control>
+	<description>Day 2 max image</description>
+	<type>image</type>
+	<id>249</id>
+	<posX>810</posX>
+	<posY>343</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 2 max label</description>
+	<type>label</type>
+	<id>250</id>
+	<posX>810</posX>
+	<posY>363</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+ 	</control>
+
+	<control>
+	<description>Day 2 min image</description>
+	<type>image</type>
+	<id>251</id>
+	<posX>890</posX>
+	<posY>343</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 2 min label</description>
+	<type>label</type>
+	<id>252</id>
+	<posX>890</posX>
+	<posY>363</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 0 wind image</description>
+	<type>image</type>
+	<id>253</id>
+	<posX>970</posX>
+	<posY>343</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 2 wind label</description>
+	<type>label</type>
+	<id>254</id>
+	<posX>970</posX>
+	<posY>363</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 2 humidity label</description>
+	<type>label</type>
+	<id>255</id>
+	<posX>1050</posX>
+	<posY>333</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 2 pressure label</description>
+	<type>label</type>
+	<id>256</id>
+	<posX>1050</posX>
+	<posY>353</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 2 visibility label</description>
+	<type>label</type>
+	<id>257</id>
+	<posX>1050</posX>
+	<posY>373</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Day 2 end -->
+
+<!-- Day 3 start -->
+
+	<control>
+	<description>Day 3 divider</description>
+	<type>image</type>
+	<id>278</id>
+		<posX>465</posX>
+		<posY>486</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control Style="Title14">
+	<description>Day 3 day label</description>
+	<type>label</type>
+	<id>266</id>
+	<posX>670</posX>
+	<posY>417</posY>
+	<label>-</label>
+	<align>right</align>
+	</control>
+
+	<control>
+	<description>Day 3 summary image</description>
+	<type>image</type>
+	<id>267</id>
+	<posX>690</posX>
+	<posY>412</posY>
+	<height>65</height>
+	<width>65</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 3 summary label</description>
+	<type>fadelabel</type>
+	<id>268</id>
+	<posX>670</posX>
+	<posY>447</posY>
+	<label>-</label>
+	<font>font11</font>
+	<align>right</align>
+	<width>205</width>
+	</control>
+
+	<control>
+	<description>Day 3 max image</description>
+	<type>image</type>
+	<id>269</id>
+	<posX>810</posX>
+	<posY>427</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 3 max label</description>
+	<type>label</type>
+	<id>270</id>
+	<posX>810</posX>
+	<posY>447</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 3 min image</description>
+	<type>image</type>
+	<id>271</id>
+	<posX>890</posX>
+	<posY>427</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 3 min label</description>
+	<type>label</type>
+	<id>272</id>
+	<posX>890</posX>
+	<posY>447</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 3 wind image</description>
+	<type>image</type>
+	<id>273</id>
+	<posX>970</posX>
+	<posY>427</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 3 wind label</description>
+	<type>label</type>
+	<id>274</id>
+	<posX>970</posX>
+	<posY>447</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 3 humidity label</description>
+	<type>label</type>
+	<id>275</id>
+	<posX>1050</posX>
+	<posY>417</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 3 pressure label</description>
+	<type>label</type>
+	<id>276</id>
+	<posX>1050</posX>
+	<posY>437</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 3 visibility label</description>
+	<type>label</type>
+	<id>277</id>
+	<posX>1050</posX>
+	<posY>457</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Day 3 end -->
+
+<!-- Day 4 start -->
+
+	<control Style="Title14">
+	<description>Day 4 day label</description>
+	<type>label</type>
+	<id>286</id>
+	<posX>670</posX>
+	<posY>501</posY>
+	<label>-</label>
+	<align>right</align>
+	</control>
+
+ 	<control>
+	<description>Day 4 summary image</description>
+	<type>image</type>
+	<id>287</id>
+	<posX>690</posX>
+	<posY>496</posY>
+	<height>65</height>
+	<width>65</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 4 summary label</description>
+	<type>fadelabel</type>
+	<id>288</id>
+	<posX>670</posX>
+	<posY>531</posY>
+	<label>-</label>
+	<font>font11</font>
+	<align>right</align>
+	<width>205</width>
+	</control>
+
+	<control>
+	<description>Day 4 max image</description>
+	<type>image</type>
+	<id>289</id>
+	<posX>810</posX>
+	<posY>511</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 4 max label</description>
+	<type>label</type>
+	<id>290</id>
+	<posX>810</posX>
+	<posY>531</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 4 min image</description>
+	<type>image</type>
+	<id>291</id>
+	<posX>890</posX>
+	<posY>511</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 4 min label</description>
+	<type>label</type>
+	<id>292</id>
+	<posX>890</posX>
+	<posY>531</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 4 wind image</description>
+	<type>image</type>
+	<id>293</id>
+	<posX>970</posX>
+	<posY>511</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Day 4 wind label</description>
+	<type>label</type>
+	<id>294</id>
+	<posX>970</posX>
+	<posY>531</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Day 4 humidity label</description>
+	<type>label</type>
+	<id>295</id>
+	<posX>1050</posX>
+	<posY>501</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 4 pressure label</description>
+	<type>label</type>
+	<id>296</id>
+	<posX>1050</posX>
+	<posY>521</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Day 4 visibility label</description>
+	<type>label</type>
+	<id>297</id>
+	<posX>1050</posX>
+	<posY>541</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Day 4 end -->
+</control>
+<!-- 5 day forecast end -->
+
+<!-- 24 hour forecast start -->
+<!-- Control ids 300 - 499 -->
+<control>
+<type>group</type>
+<dimColor>FFFFFFFF</dimColor>
+<animation effect="fade" time="100">VisibleChange</animation>
+<animation effect="fade" time="100">VisibleChange</animation>
+<!-- Hour 0 start -->
+	<control>
+	<description>Day 0 divider</description>
+	<type>image</type>
+	<id>300</id>
+		<posX>465</posX>
+		<posY>252</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control>
+	<description>Hour 0 hour label</description>
+	<type>fadelabel</type>
+	<id>301</id>
+	<posX>465</posX>
+	<posY>176</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 0 summary image</description>
+	<type>image</type>
+	<id>302</id>
+	<posX>525</posX>
+	<posY>149</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 0 summary label</description>
+	<type>label</type>
+	<id>303</id>
+	<posX>525</posX>
+	<posY>226</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 0 max image</description>
+	<type>image</type>
+	<id>304</id>
+	<posX>625</posX>
+	<posY>166</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 0 max label</description>
+	<type>label</type>
+	<id>305</id>
+	<posX>625</posX>
+	<posY>186</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 0 wind image</description>
+	<type>image</type>
+	<id>306</id>
+	<posX>685</posX>
+	<posY>166</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 0 wind label</description>
+	<type>label</type>
+	<id>307</id>
+	<posX>685</posX>
+	<posY>186</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 0 humidity label</description>
+	<type>label</type>
+	<id>308</id>
+	<posX>745</posX>
+	<posY>156</posY>
+	<label>-</label>
+	<font>font11</font>
+	<textcolor>White</textcolor>
+	</control>
+	<control>
+	<description>Hour 0 pressure label</description>
+	<type>label</type>
+	<id>309</id>
+	<posX>745</posX>
+	<posY>176</posY>
+	<label>-</label>
+	<font>font11</font>
+	<textcolor>White</textcolor>
+	</control>
+	<control>
+	<description>Hour 0 visibility label</description>
+	<type>label</type>
+	<id>310</id>
+	<posX>745</posX>
+	<posY>196</posY>
+	<label>-</label>
+	<font>font11</font>
+	<textcolor>White</textcolor>
+	</control>
+<!-- Hour 0 end -->
+
+<!-- Hour 1 start -->
+	<control>
+	<description>Hour 1 divider</description>
+	<type>image</type>
+	<id>320</id>
+		<posX>465</posX>
+		<posY>360</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control>
+	<description>Hour 1 hour label</description>
+	<type>fadelabel</type>
+	<id>321</id>
+	<posX>465</posX>
+	<posY>284</posY>
+	<label>-</label>
+	<font>font11</font>
+	<textcolor>White</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 1 summary image</description>
+	<type>image</type>
+	<id>322</id>
+	<posX>525</posX>
+	<posY>258</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 1 summary label</description>
+	<type>label</type>
+	<id>323</id>
+	<posX>525</posX>
+	<posY>334</posY>
+	<label>-</label>
+	<font>font11</font>
+	<textcolor>White</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 1 max image</description>
+	<type>image</type>
+	<id>324</id>
+	<posX>625</posX>
+	<posY>274</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 1 max label</description>
+	<type>label</type>
+	<id>325</id>
+	<posX>625</posX>
+	<posY>294</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 1 wind image</description>
+	<type>image</type>
+	<id>326</id>
+	<posX>685</posX>
+	<posY>274</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 1 wind label</description>
+	<type>label</type>
+	<id>327</id>
+	<posX>685</posX>
+	<posY>294</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 1 humidity label</description>
+	<type>label</type>
+	<id>328</id>
+	<posX>745</posX>
+	<posY>264</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 1 pressure label</description>
+	<type>label</type>
+	<id>329</id>
+	<posX>745</posX>
+	<posY>284</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 1 visibility label</description>
+	<type>label</type>
+	<id>330</id>
+	<posX>745</posX>
+	<posY>304</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 1 end -->
+
+<!-- Hour 2 start -->
+	<control>
+	<description>Hour 2 divider</description>
+	<type>image</type>
+	<id>340</id>
+		<posX>465</posX>
+		<posY>468</posY>
+		<width>740</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control>
+	<description>Hour 2 hour label</description>
+	<type>fadelabel</type>
+	<id>341</id>
+	<posX>465</posX>
+	<posY>392</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 2 summary image</description>
+	<type>image</type>
+	<id>342</id>
+	<posX>525</posX>
+	<posY>367</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 2 summary label</description>
+	<type>label</type>
+	<id>343</id>
+	<posX>525</posX>
+	<posY>442</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 2 max image</description>
+	<type>image</type>
+	<id>344</id>
+	<posX>625</posX>
+	<posY>382</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 2 max label</description>
+	<type>label</type>
+	<id>345</id>
+	<posX>625</posX>
+	<posY>402</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 2 wind image</description>
+	<type>image</type>
+	<id>346</id>
+	<posX>685</posX>
+	<posY>382</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 2 wind label</description>
+	<type>label</type>
+	<id>347</id>
+	<posX>685</posX>
+	<posY>402</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 2 humidity label</description>
+	<type>label</type>
+	<id>348</id>
+	<posX>745</posX>
+	<posY>372</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 2 pressure label</description>
+	<type>label</type>
+	<id>349</id>
+	<posX>745</posX>
+	<posY>392</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 2 visibility label</description>
+	<type>label</type>
+	<id>350</id>
+	<posX>745</posX>
+	<posY>412</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 2 end -->
+
+<!-- Hour 3 start -->
+
+	<control>
+	<description>Hour 3 hour label</description>
+	<type>fadelabel</type>
+	<id>361</id>
+	<posX>465</posX>
+	<posY>500</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 3 summary image</description>
+	<type>image</type>
+	<id>362</id>
+	<posX>525</posX>
+	<posY>475</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 3 summary label</description>
+	<type>label</type>
+	<id>363</id>
+	<posX>525</posX>
+	<posY>550</posY>
+	<label>-</label>
+	</control>
+
+	<control>
+	<description>Hour 3 max image</description>
+	<type>image</type>
+	<id>364</id>
+	<posX>625</posX>
+	<posY>490</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 3 max label</description>
+	<type>label</type>
+	<id>365</id>
+	<posX>625</posX>
+	<posY>510</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 3 wind image</description>
+	<type>image</type>
+	<id>366</id>
+	<posX>685</posX>
+	<posY>490</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 3 wind label</description>
+	<type>label</type>
+	<id>367</id>
+	<posX>685</posX>
+	<posY>510</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 3 humidity label</description>
+	<type>label</type>
+	<id>368</id>
+	<posX>745</posX>
+	<posY>480</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 3 pressure label</description>
+	<type>label</type>
+	<id>369</id>
+ 		<posX>745</posX>
+	<posY>500</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 3 visibility label</description>
+	<type>label</type>
+	<id>370</id>
+	<posX>745</posX>
+	<posY>520</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 3 end -->
+
+<!-- Hour 4 start -->
+	<control>
+	<description>Hour 4 hour label</description>
+	<type>fadelabel</type>
+	<id>381</id>
+	<posX>850</posX>
+	<posY>176</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 4 summary image</description>
+	<type>image</type>
+	<id>382</id>
+	<posX>910</posX>
+	<posY>149</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 4 summary label</description>
+	<type>label</type>
+	<id>383</id>
+	<posX>910</posX>
+	<posY>226</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 4 max image</description>
+	<type>image</type>
+	<id>384</id>
+	<posX>1010</posX>
+	<posY>166</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 4 max label</description>
+	<type>label</type>
+	<id>385</id>
+	<posX>1010</posX>
+	<posY>186</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 4 wind image</description>
+	<type>image</type>
+	<id>386</id>
+	<posX>1070</posX>
+	<posY>166</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 4 wind label</description>
+	<type>label</type>
+	<id>387</id>
+	<posX>1070</posX>
+	<posY>186</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 4 humidity label</description>
+	<type>label</type>
+	<id>388</id>
+	<posX>1130</posX>
+	<posY>156</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 4 pressure label</description>
+	<type>label</type>
+	<id>389</id>
+	<posX>1130</posX>
+	<posY>176</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 4 visibility label</description>
+	<type>label</type>
+	<id>390</id>
+	<posX>1130</posX>
+	<posY>196</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 4 end -->
+
+<!-- Hour 5 start -->
+	<control>
+	<description>Hour 5 hour label</description>
+	<type>fadelabel</type>
+	<id>401</id>
+	<posX>850</posX>
+	<posY>284</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 5 summary image</description>
+	<type>image</type>
+	<id>402</id>
+	<posX>910</posX>
+	<posY>258</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 5 summary label</description>
+	<type>label</type>
+	<id>403</id>
+	<posX>910</posX>
+	<posY>334</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 5 max image</description>
+	<type>image</type>
+	<id>404</id>
+	<posX>1010</posX>
+	<posY>274</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 5 max label</description>
+	<type>label</type>
+	<id>405</id>
+	<posX>1010</posX>
+	<posY>294</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 5 wind image</description>
+	<type>image</type>
+	<id>406</id>
+	<posX>1070</posX>
+	<posY>274</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 5 wind label</description>
+	<type>label</type>
+	<id>407</id>
+	<posX>1070</posX>
+	<posY>294</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 5 humidity label</description>
+	<type>label</type>
+	<id>408</id>
+	<posX>1130</posX>
+	<posY>264</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 5 pressure label</description>
+	<type>label</type>
+	<id>409</id>
+	<posX>1130</posX>
+	<posY>284</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 5 visibility label</description>
+	<type>label</type>
+	<id>410</id>
+	<posX>1130</posX>
+	<posY>304</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 5 end -->
+
+<!-- Hour 6 start -->
+
+	<control>
+	<description>Hour 6 hour label</description>
+	<type>fadelabel</type>
+	<id>421</id>
+	<posX>850</posX>
+	<posY>392</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 6 summary image</description>
+	<type>image</type>
+	<id>422</id>
+	<posX>910</posX>
+	<posY>367</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 6 summary label</description>
+	<type>label</type>
+	<id>423</id>
+	<posX>910</posX>
+	<posY>442</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 6 max image</description>
+	<type>image</type>
+	<id>424</id>
+	<posX>1010</posX>
+	<posY>382</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 6 max label</description>
+	<type>label</type>
+	<id>425</id>
+	<posX>1010</posX>
+	<posY>402</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 6 wind image</description>
+	<type>image</type>
+	<id>426</id>
+	<posX>1070</posX>
+	<posY>382</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 6 wind label</description>
+	<type>label</type>
+	<id>427</id>
+	<posX>1070</posX>
+	<posY>402</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 6 humidity label</description>
+	<type>label</type>
+	<id>428</id>
+	<posX>1130</posX>
+	<posY>372</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 6 pressure label</description>
+	<type>label</type>
+	<id>429</id>
+	<posX>1130</posX>
+	<posY>392</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 6 visibility label</description>
+	<type>label</type>
+	<id>430</id>
+	<posX>1130</posX>
+	<posY>412</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 6 end -->
+
+<!-- Hour 7 start -->
+	<control>
+	<description>Hour 7 hour label</description>
+	<type>fadelabel</type>
+	<id>441</id>
+	<posX>850</posX>
+	<posY>500</posY>
+	<height>60</height>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 7 summary image</description>
+	<type>image</type>
+	<id>442</id>
+	<posX>910</posX>
+	<posY>475</posY>
+	<height>75</height>
+	<width>75</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 7 summary label</description>
+	<type>label</type>
+	<id>443</id>
+	<posX>910</posX>
+	<posY>550</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+
+	<control>
+	<description>Hour 7 max image</description>
+	<type>image</type>
+	<id>444</id>
+	<posX>1010</posX>
+	<posY>490</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 7 max label</description>
+	<type>label</type>
+	<id>445</id>
+	<posX>1010</posX>
+	<posY>510</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 7 wind image</description>
+	<type>image</type>
+	<id>446</id>
+	<posX>1070</posX>
+	<posY>490</posY>
+	<height>40</height>
+	<width>40</width>
+	<texture>-</texture>
+	</control>
+	<control>
+	<description>Hour 7 wind label</description>
+	<type>label</type>
+	<id>447</id>
+	<posX>1070</posX>
+	<posY>510</posY>
+	<width>40</width>
+	<align>center</align>
+	<label>-</label>
+	<font>font10</font>
+	<textcolor>Black</textcolor>
+	</control>
+
+	<control>
+	<description>Hour 7 humidity label</description>
+	<type>label</type>
+	<id>448</id>
+	<posX>1130</posX>
+	<posY>480</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 7 pressure label</description>
+	<type>label</type>
+	<id>449</id>
+	<posX>1130</posX>
+	<posY>500</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+	<control>
+	<description>Hour 7 visibility label</description>
+	<type>label</type>
+	<id>450</id>
+	<posX>1130</posX>
+	<posY>520</posY>
+	<label>-</label>
+	<font>font11</font>
+	</control>
+<!-- Hour 7 end -->	
+</control>
+<!-- 24 hour forecast end -->
+
+<!-- Monthly forecast start -->
+<!-- Control ids 500 - 599 -->
+<control>
+<type>group</type>
+<dimColor>FFFFFFFF</dimColor>
+<animation effect="fade" time="100">VisibleChange</animation>
+<animation effect="fade" time="100">VisibleChange</animation>
+	<control Style="Title16">
+	<description>Monthly outlook label</description>
+	<type>label</type>
+	<id>500</id>
+	<posX>470</posX>
+	<posY>107</posY>
+	<label>UK Monthly Outlook</label>
+	</control>
+	<control>
+	<description>Monthly outlook published label</description>
+	<type>label</type>
+	<id>501</id>
+	<posX>470</posX>
+	<posY>210</posY>
+	<label>-</label>
+	</control>
+	<control>
+	<description>Monthly outlook author label</description>
+	<type>label</type>
+	<id>502</id>
+	<posX>470</posX>
+	<posY>185</posY>
+	<label>-</label>
+	</control>
+	<control Style="Title16">
+	<description>Monthly outlook headline label</description>
+	<type>label</type>
+	<id>503</id>
+	<posX>470</posX>
+	<posY>150</posY>
+	<label>-</label>
+	</control>
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>505</id>
+		<posX>470</posX>
+		<posY>240</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+	</control>
+	<control>
+	<description>Monthly outlook textbox</description>
+	<type>textboxscrollup</type>
+	<id>504</id>
+	<posX>470</posX>
+	<posY>245</posY>
+	<height>320</height>
+	<width>730</width>
+	<label>-</label>
+	</control>
+</control>
+<!-- Monthly forecast end -->
+
+<!-- Maps start -->
+<!-- Control ids 600 - 699 -->
+<control>
+<type>group</type>
+<dimColor>FFFFFFFF</dimColor>
+<animation effect="fade" time="100">VisibleChange</animation>
+<animation effect="fade" time="100">VisibleChange</animation>
+
+<control>
+	<description>Maps multi image</description>
+	<type>multiimage</type>
+	<keepaspectratio>yes</keepaspectratio>
+	<id>601</id>
+	<posX>638</posX>
+	<posY>144</posY>
+	<width>768</width>
+	<height>432</height>
+	<imagepath>BBCWeather</imagepath>
+	<timeperimage>1000</timeperimage>
+	<fadetime>100</fadetime>
+	<randomize>no</randomize>
+	<loop>no</loop>
+</control>
+<control>
+	<description>Maps overlay image (placenames)</description>
+	<type>image</type>
+	<keepaspectratio>yes</keepaspectratio>
+	<id>602</id>
+	<posX>638</posX>
+	<posY>144</posY>
+	<width>768</width>
+	<height>432</height>
+	<texture>BBCWeather\overlay.png</texture>
+</control>
+</control>
+<!-- Maps end -->
+
+	<control>
+		<description>MPEIUPDATE:7d91aa07_388c_427f_86dc_7d89eb5b5cad</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.7d91aa07_388c_427f_86dc_7d89eb5b5cad.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

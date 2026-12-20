@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+	<control>
+		<description>Time</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>630</posY>
+		<label>#time</label>
+		<align>right</align>
+		<font>font14bold</font>
+	</control>
+
+	<control Style="Label">
+		<description>Date</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>655</posY>
+		<label>#date</label>
+		<align>right</align>
+	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>#currentmodule</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>[window.isvisible(501)|window.isvisible(504)|window.isvisible(6)|window.isvisible(25)|window.isvisible(29050)|window.isvisible(29051)|window.isvisible(29052)|window.isvisible(29053)]+!window.isvisible(99207)</visible>
+	</control>
+
+
+</controls>
+</window>

@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>7992</id>
+    <defaultcontrol>50</defaultcontrol>
+	<define>#header.label:#myfilms.config.pluginname</define>
+    <allowoverlay>no</allowoverlay>
+	 <controls>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+        <control>
+		<description>Cover Preview</description>
+		<type>image</type>
+		<id>4560</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<zoomfromtop>yes</zoomfromtop>
+		<texture>#myfilms.cover.selectedpreview</texture>
+		<colordiffuse>60ffffff</colordiffuse>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="250" delay="250">hidden</animation>
+		<animation effect="fade" time="1">WindowClose</animation>	
+		<animation effect="fade" time="250">WindowOpen</animation>
+        </control>
+
+	<control>
+		<description>fanart overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>fanart_overlay.png</texture>
+		<colordiffuse>90ffffff</colordiffuse>
+		<visible>Control.isvisible(35)</visible>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.time.xml</import>
+
+	<control Style="Title16">
+		<description>my films header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>#header.label</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>my films header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_films.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control Style="Title16">
+			<type>fadelabel</type>
+			<description>Movie name</description>
+			<id>0</id>
+			<posX>290</posX>
+			<posY>125</posY>
+			<width>700</width>
+			<align>center</align>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<label>#myfilms.cover.currentmoviename</label>
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<description>Filter</description>
+			<id>0</id>
+			<posX>1204</posX>
+			<posY>110</posY>
+			<font>font13</font>
+			<align>right</align>
+			<label>#myfilms.cover.filterresolution (#selectedindex/#myfilms.cover.count)</label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Current Cover Label</description>
+			<type>label</type>
+			<label>Current Default</label>
+			<id>0</id>
+			<posX>75</posX>
+			<posY>110</posY>
+			<font>font13</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<visible>Control.HasFocus(50)</visible>
+		</control>
+			
+		<control Style="Title16">
+			<description>Cover Filename</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>290</posX>
+			<posY>567</posY>
+			<width>700</width>
+			<label>#myfilms.cover.selectedcovername</label>
+			<align>center</align>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Quality</description>
+			<type>label</type>
+			<label>#myfilms.cover.selectedcoverresolutionclass [#myfilms.cover.selectedcoverresolution] #myfilms.cover.selectedcoversize</label>
+			<id>0</id>
+			<posX>75</posX>
+			<posY>555</posY>
+			<font>font13</font>
+			<align>left</align>
+			<visible>string.equals(#myfilms.cover.selectedcoverresolution)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	<control>
+		<description>Thumbnailpanel background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>105</posY>
+		<width>1160</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<colordiffuse>95ffffff</colordiffuse>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<id>28</id>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>85</posX>
+				<posY>145</posY>
+				<width>1160</width>
+				<height>435</height>
+				<spinColor>ffffffff</spinColor>
+				<scrollOffset>0</scrollOffset>
+				<onleft>2</onleft>
+				<onup>50</onup>
+				<itemWidth>92</itemWidth>
+				<itemHeight>133</itemHeight>
+				<textureWidth>92</textureWidth>
+				<textureHeight>133</textureHeight>
+				<thumbWidth>88</thumbWidth>
+				<thumbHeight>129</thumbHeight>
+				<thumbPosX>1</thumbPosX>
+				<thumbPosY>1</thumbPosY>
+				<thumbZoom>no</thumbZoom>
+				<imageFolder>-</imageFolder>
+				<imageFolderFocus>-</imageFolderFocus>
+				<suffix>|</suffix>
+				<itemWidthBig>137</itemWidthBig>
+				<itemHeightBig>201</itemHeightBig>
+				<textureWidthBig>137</textureWidthBig>
+				<textureHeightBig>201</textureHeightBig>
+				<thumbWidthBig>133</thumbWidthBig>
+				<thumbHeightBig>197</thumbHeightBig>
+				<thumbPosXBig>1</thumbPosXBig>
+				<thumbPosYBig>1</thumbPosYBig>
+				<enableFocusZoom>no</enableFocusZoom>
+				<zoomXPixels>4</zoomXPixels>
+				<zoomYPixels>4</zoomYPixels>
+				<keepaspectratio>yes</keepaspectratio>
+				<hideUnfocusTexture>no</hideUnfocusTexture>
+				<renderFocusText>no</renderFocusText>
+				<renderUnfocusText>no</renderUnfocusText>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<spinPosX>1125</spinPosX>
+				<spinPosY>560</spinPosY>
+				<frameNoFocus>-</frameNoFocus>
+				<frameFocus>thumb_frame_video.png</frameFocus>
+			</control>
+
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<scrollOffset>3</scrollOffset>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<posX>88</posX>
+				<posY>190</posY>
+				<width>1180</width>
+				<height>720</height>
+				<spinPosX>1160</spinPosX>
+				<spinPosY>560</spinPosY>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<thumbWidth>135</thumbWidth>
+				<thumbHeight>200</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>
+				<itemWidth>160</itemWidth>
+				<itemHeight>230</itemHeight>
+				<textureWidth>158</textureWidth>
+				<textureHeight>230</textureHeight>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+				<showFrame>no</showFrame>
+				<textYOff>-2000</textYOff>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<keepaspectratio>yes</keepaspectratio>
+				<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+			</control>
+		</control>
+	</control>
+
+
+
+		<!--  ************** HIDDEN MENU *****************  -->    
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>1026</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+				<control>
+					<description>Change Layout</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Change Layout</label>
+					<onright>50</onright>
+				</control>
+				<control>
+					<description>Resolution Filter</description>
+					<type>button</type>
+					<id>12</id>
+					<label>Filter</label>
+					<onright>50</onright>
+				</control>
+				<control>
+					<description>Download Cover</description>
+					<type>button</type>
+					<id>13</id>
+					<label>Download</label>
+					<onright>50</onright>
+				</control>
+			</control>
+		</control>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+	</controls>
+</window>

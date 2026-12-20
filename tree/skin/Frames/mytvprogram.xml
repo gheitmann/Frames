@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>748</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>Television program header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>100748</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>television header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my tv.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<id>0</id>
+      		<description>Information background</description>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Number of Files Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<label>#itemcount #itemtype</label>
+		<visible>string.equals(#itemcount)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>10</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(10)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(10)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+      				<control>
+        				<description>Record</description>
+        				<type>button</type>
+        				<id>2</id>
+        				<onup>17</onup>
+        				<ondown>3</ondown>
+        				<onright>10</onright>
+        				<onleft>2</onleft>
+      				</control>
+
+      				<control>
+        				<description>Advanced Record</description>
+        				<type>button</type>
+        				<id>3</id>
+        				<label>1038</label>
+        				<onup>2</onup>
+        				<ondown>4</ondown>
+        				<onright>10</onright>
+        				<onleft>3</onleft>
+      				</control>
+
+      				<control>
+        				<description>Keep</description>
+        				<type>button</type>
+        				<id>4</id>
+        				<label>1042</label>
+        				<onup>2</onup>
+        				<ondown>6</ondown>
+        				<onright>10</onright>
+        				<onleft>4</onleft>
+      				</control>
+
+      				<control>
+        				<description>Quality</description>
+        				<type>button</type>
+        				<id>6</id>
+        				<label>882</label>
+        				<onup>4</onup>
+        				<ondown>7</ondown>
+        				<onright>10</onright>
+        				<onleft>6</onleft>
+      				</control>
+
+      				<control>
+        				<description>Episodes</description>
+        				<type>button</type>
+        				<id>7</id>
+        				<label>888</label>
+        				<onup>6</onup>
+        				<ondown>8</ondown>
+        				<onright>10</onright>
+        				<onleft>7</onleft>
+      				</control>
+
+      				<control>
+        				<description>PreRecord</description>
+        				<type>button</type>
+        				<id>8</id>
+        				<label>1444</label>
+        				<onup>7</onup>
+        				<ondown>9</ondown>
+        				<onright>10</onright>
+        				<onleft>8</onleft>
+      				</control>
+
+      				<control>
+        				<description>PostRecord</description>
+        				<type>button</type>
+        				<id>9</id>
+        				<label>1445</label>
+        				<onup>8</onup>
+        				<ondown>99</ondown>
+        				<onright>10</onright>
+        				<onleft>9</onleft>
+      				</control>
+
+    			</control>
+		</control>
+
+		<!--========================= MENU INFO ============================-->
+
+		<control Style="Label">
+			<description>Record Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.record.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.info.menu.record.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Advanced Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.advanced.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.info.menu.advanced.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Keep Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.keep.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.info.menu.keep.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Quality Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.quality.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(6)+!string.contains(#SkinTranslation.Translations.info.menu.quality.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Episodes Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.episodes.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(7)+!string.contains(#SkinTranslation.Translations.info.menu.episodes.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Pre Record Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.pre.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(8)+!string.contains(#SkinTranslation.Translations.info.menu.pre.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Post Record Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.post.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(9)+!string.contains(#SkinTranslation.Translations.info.menu.post.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+	</control>
+
+    	<control Style="Title16">
+      		<description>upcoming episodes label</description>
+      		<type>label</type>
+      		<id>11</id>
+      		<posX>572</posX>
+      		<posY>104</posY>
+      		<align>left</align>
+      		<width>600</width>
+      		<label>1203</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>group element</description>
+      		<type>group</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+
+      		<control>
+        		<description>upcoming episodes listcontrol</description>
+          		<type>listcontrol</type>
+          		<id>10</id>
+        	</control>
+    	</control>
+
+    	<control>
+      		<description>Selected channel thumb</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>75</posY>
+      		<width>153</width>
+      		<height>150</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<texture>#selectedthumb</texture>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Current program channel</description>
+      		<type>fadelabel</type>
+      		<id>16</id>
+      		<width>435</width>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<align>left</align>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Current program time</description>
+      		<id>14</id>
+      		<type>label</type>
+      		<posX>60</posX>
+      		<posY>255</posY>
+      		<width>300</width>
+      		<align>left</align>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Current program title</description>
+      		<type>fadelabel</type>
+      		<id>13</id>
+      		<posX>60</posX>
+      		<posY>225</posY>
+      		<width>440</width>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Program Genre</description>
+      		<type>label</type>
+      		<id>17</id>
+      		<width>440</width>
+      		<posX>60</posX>
+      		<posY>280</posY>
+      		<align>left</align>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+     		<posX>50</posX>
+      		<posY>305</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>EPG description</description>
+      		<type>textboxscrollup</type>
+      		<id>15</id>
+      		<posY>310</posY>
+      		<width>440</width>
+    		<height>330</height>
+      		<label>#TV.RecordedTV.Description</label>
+      		<visible>Control.HasFocus(10)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(10)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <import>common.overlay.xml</import>
+  </controls>
+</window>

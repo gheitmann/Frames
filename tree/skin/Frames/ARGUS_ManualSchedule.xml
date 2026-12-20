@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>49853</id>
+<defaultcontrol>11</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<description>BG</description>
+		<type>image</type>
+		<id>1</id>
+	</control>
+
+	<import>common.time.xml</import>
+
+	<control Style="Header">
+		<description>television label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>#SkinTranslation.Translations.Television.Label</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>television header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_my tv.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<type>image</type>
+		<id>4201</id>
+		<posX>160</posX>
+		<posY>668</posY>
+		<width>180</width>
+		<height>30</height>
+		<texture>ARGUS_logo.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	 </control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	 </control>
+
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>75</posX>
+		<posY>75</posY>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1)</layout>
+
+      <control>
+        <description>Record</description>
+        <type>button</type>
+        <id>11</id>
+        <label>682</label>
+        <onup>17</onup>
+        <ondown>22</ondown>
+      </control>
+      <control>
+        <description>Alert me</description>
+        <type>button</type>
+        <id>22</id>
+        <label>1040</label>
+      </control>
+      <control>
+        <description>Priority</description>
+        <type>button</type>
+        <id>10</id>
+        <label>991</label>
+      </control>
+      <control>
+        <description>Keep</description>
+        <type>button</type>
+        <id>21</id>
+        <label>1042</label>
+      </control>
+      <control>
+        <description>ReName</description>
+        <type>button</type>
+        <id>25</id>
+        <label>118</label>
+        <ondown>3</ondown>
+      </control>
+      </control>
+
+    <!-- ******** TV Group Select ******* -->
+
+    <control Style="Title14">
+      <description>Group</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>580</posX>
+      <posY>175</posY>
+	<width>250</width>
+      <label>971</label>
+      <align>center</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Group Select</description>
+      <type>spincontrol</type>
+      <id>12</id>
+      <posX>750</posX>
+      <posY>200</posY>
+        <align>right</align>
+      <textXOff>10</textXOff>
+      <showrange>no</showrange>
+      <orientation>Horizontal</orientation>
+      <onup>12</onup>
+      <ondown>16</ondown>
+      <onleft>3</onleft>
+      <onright>13</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <!-- ******** TV Channel Select ******* -->
+
+    <control Style="Title14">
+      <description>Channel</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>835</posX>
+      <posY>175</posY>
+	<width>250</width>
+      <label>602</label>
+      <align>center</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Channel Select</description>
+      <type>spincontrol</type>
+      <id>13</id>
+      <posX>1100</posX>
+      <posY>200</posY>
+        <align>right</align>
+      <textXOff>10</textXOff>
+      <showrange>no</showrange>
+      <orientation>Horizontal</orientation>
+      <onup>13</onup>
+      <ondown>16</ondown>
+      <onleft>12</onleft>
+      <onright>16</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- ******** On Date Select ******* -->
+
+    <control Style="Title14">
+      <description>On Date</description>
+      <type>label</type>
+      <id>23</id>
+      <posX>450</posX>
+      <posY>280</posY>
+	<width>250</width>
+      <label>636</label>
+      <align>center</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Day Select</description>
+      <type>spincontrol</type>
+      <id>16</id>
+      <posX>520</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>3</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>3</onleft>
+      <onright>17</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Month Select</description>
+      <type>spincontrol</type>
+      <id>17</id>
+      <posX>570</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>3</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <onleft>16</onleft>
+      <onright>18</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Year Select</description>
+      <type>spincontrol</type>
+      <id>18</id>
+      <posX>640</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>3</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>17</onleft>
+      <onright>15</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- ******** Time Select ******* -->
+
+    <control Style="Title">
+      <description>Start Time</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>710</posX>
+      <posY>280</posY>
+	<width>250</width>
+      <label>635</label>
+      <align>center</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Hours Select</description>
+      <type>spincontrol</type>
+      <id>15</id>
+      <posX>810</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>2</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>18</onleft>
+      <onright>14</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Minutes Select</description>
+      <type>spincontrol</type>
+      <id>14</id>
+      <posX>860</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>2</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>15</onleft>
+      <onright>20</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- ******** Duration Select ******* -->
+
+    <control Style="Title">
+      <description>Duration</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>970</posX>
+      <posY>280</posY>
+	<width>250</width>
+      <label>180</label>
+      <align>center</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Duration Hours</description>
+      <type>spincontrol</type>
+      <id>20</id>
+      <posX>1070</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>2</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>14</onleft>
+      <onright>19</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Duration Minutes</description>
+      <type>spincontrol</type>
+      <id>19</id>
+      <posX>1120</posX>
+      <posY>320</posY>
+      <showrange>no</showrange>
+      <digits>2</digits>
+      <orientation>vertical</orientation>
+      <onup>12</onup>
+      <ondown></ondown>
+      <onleft>20</onleft>
+      <onright>19</onright>
+      <textcolor>FFFFFFFF</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- ******** Days Select ******* -->
+
+    <control>
+      <description>select days</description>
+      <type>label</type>
+      <id>24</id>
+      <posX>40</posX>
+      <posY>620</posY>
+	<width>400</width>
+      <label>180</label>
+      <font>font10</font>
+      <textcolor>ffb1b1b1</textcolor>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>button group</description>
+		<type>group</type>
+		<posX>75</posX>
+		<posY>350</posY>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+		<layout>StackLayout(1)</layout>
+      <control>
+        <description>monday</description>
+        <type>checkbutton</type>
+        <id>3</id>
+        <label>11</label>
+        <onup>25</onup>
+        <ondown>4</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>tuesday</description>
+        <type>checkbutton</type>
+        <id>4</id>
+        <label>12</label>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>wednesday</description>
+        <type>checkbutton</type>
+        <id>5</id>
+        <label>13</label>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>thursday</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <label>14</label>
+        <onup>5</onup>
+        <ondown>7</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>friday</description>
+        <type>checkbutton</type>
+        <id>7</id>
+        <label>15</label>
+        <onup>6</onup>
+        <ondown>8</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>saturday</description>
+        <type>checkbutton</type>
+        <id>8</id>
+        <label>16</label>
+        <onup>7</onup>
+        <ondown>9</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+      <control>
+        <description>sunday</description>
+        <type>checkbutton</type>
+        <id>9</id>
+        <label>17</label>
+        <onup>8</onup>
+        <ondown>9</ondown>
+        <onleft>11</onleft>
+        <onright>12</onright>
+      </control>
+    </control>
+
+	<control>
+		<description>Horizontal seperator</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>430</posY>
+		<width>730</width>
+		<texture>seperator.png</texture>
+		<visible>Control.IsVisible(26)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <control>
+      <description>upcoming episodes listcontrol</description>
+      <type>listcontrol</type>
+      <id>26</id>
+	<posX>450</posX>
+    	<textXOff2>740</textXOff2>
+      <posY>432</posY>
+      <width>768</width>
+      <height>180</height>
+    	<spinPosX>470</spinPosX>
+      <onleft>11</onleft>
+      <onright>26</onright>
+      <onup>12</onup>
+      <ondown>26</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="Title14">
+      <description>Scheduled recordings</description>
+      <type>label</type>
+      <id>27</id>
+      <posX>470</posX>
+      <posY>400</posY>
+      <label>646</label>
+      <align>left</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>100</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.dialog.xml</import>
+
+    <control>
+      <description>No button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>680</posX>
+      <posY>413</posY>
+      <textalign>center</textalign>
+      <textXOff>0</textXOff>
+      <textYOff>0</textYOff>
+      <width>150</width>
+      <height>26</height>
+      <label>106</label>
+      <onleft>11</onleft>
+      <onright>11</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Yes button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>450</posX>
+      <posY>413</posY>
+      <textalign>center</textalign>
+      <textXOff>0</textXOff>
+      <textYOff>0</textYOff>
+      <width>150</width>
+      <height>26</height>
+      <label>107</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>11</onup>
+      <ondown>11</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>838</posX>
+      <posY>286</posY>
+      <texture>button_question.png</texture>
+      <width>30</width>
+      <height>30</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!-- *** Section Summary *** -->
+
+		<!-- *** Processor Gauge *** -->
+		<control>
+			<description>Processor Gauge</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>150</posY>
+			<width>170</width>
+			<height>170</height>
+			<align>center</align>
+			<valign>middle</valign>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#HTPCInfo.ProcessorGauge</texture>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Processor Gauge *** -->
+		<control>
+			<description>Processor Gauge Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>470</posX>
+			<posY>330</posY>
+			<width>170</width>
+			<label>#HTPCInfo.ProcessorCount processor core(s)</label>
+			<align>center</align>
+			<font>font12</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Processor Usage *** -->
+		<control Style="Title14">
+			<description>Processor Usage Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>190</posY>
+			<label>Usage</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Processor Usage</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>190</posY>
+			<width>330</width>
+			<label>#HTPCInfo.ProcessorUsage% (CPU) / #HTPCInfo.GPUSensorUsage0% (GPU)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Core Info *** -->
+		<control Style="Title14">
+			<description>Core Info Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>220</posY>
+			<label>Processor</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Core Info</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>220</posY>
+			<width>330</width>
+			<label>#HTPCInfo.SensorTemperatureCPU / #HTPCInfo.SensorVoltageCPU / #HTPCInfo.SensorFanCPU0 / #HTPCInfo.ProcessorCurrentClock</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Graphic Info *** -->
+		<control Style="Title14">
+			<description>Graphic Card Info Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>250</posY>
+			<label>Graphic Card</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Graphic Card Info</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>250</posY>
+			<width>330</width>
+			<label>#HTPCInfo.GPUSensorTemperature0 / #HTPCInfo.GPUSensorVoltage0 / #HTPCInfo.GPUSensorFan0 / #HTPCInfo.GPUSensorClock0</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Uptime Info *** -->
+		<control Style="Title14">
+			<description>Uptime Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>350</posY>
+			<label>Uptime</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Uptime Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>350</posY>
+			<width>330</width>
+			<label>#HTPCInfo.Uptime</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label Energy Consumption Info *** -->
+		<control Style="Title14">
+			<description>Energy Consumption Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>380</posY>
+			<label>Energy Consumption</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Energy Consumption Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>380</posY>
+			<width>330</width>
+			<label>#HTPCInfo.EnergyConsumptionPower (#HTPCInfo.EnergyConsumptionCost)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!-- *** Label S.M.A.R.T. *** -->
+		<control Style="Title14">
+			<description>status Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>650</posX>
+			<posY>440</posY>
+			<label>S.M.A.R.T. Status</label>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>status Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>440</posY>
+			<width>330</width>
+			<label>#HTPCInfo.Drive1SMARTDiskName - #HTPCInfo.Drive1SMARTHealthStatus (#HTPCInfo.Drive1SMARTHealthPercent)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>status Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>880</posX>
+			<posY>470</posY>
+			<width>330</width>
+			<label>#HTPCInfo.Drive2SMARTDiskName - #HTPCInfo.Drive2SMARTHealthStatus (#HTPCInfo.Drive2SMARTHealthPercent)</label>
+			<font>font14bold</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

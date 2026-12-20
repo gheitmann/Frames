@@ -1,0 +1,86 @@
+﻿<?xml	version="1.0"	encoding="utf-8"	standalone="yes"?>
+<window>
+<controls>
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<width>1280</width>
+		<height>720</height>
+		<texture>black.png</texture>
+		<colordiffuse>60ffffff</colordiffuse>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>390</posX>
+		<posY>280</posY>
+		<width>500</width>
+		<height>165</height>
+		<texture>dialog_background.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title14">
+		<description>Dialog Heading</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>410</posX>
+		<posY>287</posY>
+		<width>460</width>
+		<label>-</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>dialog line 1</description>
+		<type>fadelabel</type>
+		<id>2</id>
+		<posX>410</posX>
+		<posY>323</posY>
+		<width>470</width>
+		<label>-</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>dialog line 2</description>
+		<type>label</type>
+		<id>3</id>
+		<posX>410</posX>
+		<posY>344</posY>
+		<label>-</label>
+		<width>470</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>dialog line 3</description>
+		<type>label</type>
+		<id>4</id>
+		<posX>410</posX>
+		<posY>365</posY>
+		<label>-</label>
+		<width>470</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>dialog line 4</description>
+		<type>label</type>
+		<id>5</id>
+		<posX>410</posX>
+		<posY>386</posY>
+		<label>-</label>
+		<width>470</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	</controls>
+</window>

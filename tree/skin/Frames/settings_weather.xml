@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>17</id>
+  <defaultcontrol>21</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Weather settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my weather.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>100017</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control>
+		<description>Add Location</description>
+		<type>button</type>
+		<id>21</id>
+            	<posX>485</posX>
+            	<posY>200</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1650</label>
+		<onup>17</onup>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Remove Location</description>
+		<type>button</type>
+		<id>22</id>
+            	<posX>485</posX>
+            	<posY>242</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1651</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Default Location</description>
+		<type>menubutton</type>
+		<id>23</id>
+            	<posX>485</posX>
+            	<posY>284</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1652</label>
+		<mode>dialoglist</mode>
+		<dialogTitle>1652</dialogTitle>
+		<dialogShowNumbers>no</dialogShowNumbers>
+		<valueTextInButton align="right">yes</valueTextInButton>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Temperature Units</description>
+		<type>menubutton</type>
+		<id>24</id>
+            	<posX>485</posX>
+            	<posY>326</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1653</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Wind Speed Units</description>
+		<type>menubutton</type>
+		<id>25</id>
+            	<posX>485</posX>
+            	<posY>368</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1654</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	<control>
+		<description>Refresh Interval</description>
+		<type>menubutton</type>
+		<id>26</id>
+            	<posX>485</posX>
+            	<posY>410</posY>
+		<width>700</width>
+		<height>40</height>
+		<label>1655</label>
+		<spintype>int</spintype>
+		<valueSuffixText>1656</valueSuffixText>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.weather.add.Label</label>
+		<visible>Control.Hasfocus(21)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.add.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.weather.remove.Label</label>
+		<visible>Control.Hasfocus(22)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.remove.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>500</height>
+		<label>#SkinTranslation.Translations.settings.weather.default.Label</label>
+		<visible>Control.Hasfocus(23)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.default.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>500</height>
+		<label>#SkinTranslation.Translations.settings.weather.tempunit.Label</label>
+		<visible>Control.Hasfocus(24)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.tempunit.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>500</height>
+		<label>#SkinTranslation.Translations.settings.weather.windunit.Label</label>
+		<visible>Control.Hasfocus(25)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.windunit.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>500</height>
+		<label>#SkinTranslation.Translations.settings.weather.interval.Label</label>
+		<visible>Control.Hasfocus(26)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.weather.interval.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+     <import>common.overlay.xml</import>
+
+  </controls>
+</window>

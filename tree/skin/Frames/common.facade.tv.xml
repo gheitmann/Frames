@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<visible>facadeview.list</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Thumbnailpanel background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>105</posY>
+		<width>1160</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<colordiffuse>95ffffff</colordiffuse>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+
+		<control>
+			<description>Number of Files Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1204</posX>
+			<posY>575</posY>
+			<align>right</align>
+			<label>#itemcount #itemtype</label>
+			<visible>[facadeview.list | facadeview.album | facadeview.playlist] + Control.IsVisible(50) + string.equals(#itemcount)</visible>
+		</control>
+
+		<control>
+			<description>Number of Files Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>640</posX>
+			<posY>567</posY>
+			<align>center</align>
+			<font>font13</font>
+			<label>#itemcount #itemtype</label>
+			<visible>[facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip]+string.equals(#itemcount)</visible>
+		</control>
+
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onright>50</onright>
+			</control>
+
+ 			<control Style="Label10">
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>85</posX>
+				<posY>147</posY>
+				<width>1160</width>
+				<height>435</height>
+				<spinColor>ffffffff</spinColor>
+				<scrollOffset>0</scrollOffset>
+				<onleft>2</onleft>
+				<onup>50</onup>
+				<itemWidth>185</itemWidth>
+				<itemHeight>100</itemHeight>
+				<textureWidth>185</textureWidth>
+				<textureHeight>100</textureHeight>
+				<thumbWidth>80</thumbWidth>
+				<thumbHeight>80</thumbHeight>
+				<thumbPosX>1</thumbPosX>
+				<thumbPosY>1</thumbPosY>
+				<thumbZoom>no</thumbZoom>
+				<imageFolder>-</imageFolder>
+				<imageFolderFocus>-</imageFolderFocus>
+				<suffix>|</suffix>
+				<itemWidthBig>220</itemWidthBig>
+				<itemHeightBig>200</itemHeightBig>
+				<textureWidthBig>220</textureWidthBig>
+				<textureHeightBig>200</textureHeightBig>
+				<thumbWidthBig>180</thumbWidthBig>
+				<thumbHeightBig>180</thumbHeightBig>
+				<thumbPosXBig>1</thumbPosXBig>
+				<thumbPosYBig>1</thumbPosYBig>
+				<enableFocusZoom>no</enableFocusZoom>
+				<zoomXPixels>4</zoomXPixels>
+				<zoomYPixels>4</zoomYPixels>
+				<keepaspectratio>yes</keepaspectratio>
+				<hideUnfocusTexture>no</hideUnfocusTexture>
+				<renderFocusText>no</renderFocusText>
+				<renderUnfocusText>yes</renderUnfocusText>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<spinPosX>1125</spinPosX>
+				<spinPosY>560</spinPosY>
+				<frameNoFocus>-</frameNoFocus>
+				<frameFocus>thumb_frame_audio.png</frameFocus>
+				<font>font10</font>
+				<textYOff>-31</textYOff>
+				<textXOff>1</textXOff>
+			</control>
+
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<scrollOffset>2</scrollOffset>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<posX>85</posX>
+				<posY>200</posY>
+				<width>1180</width>
+				<height>720</height>
+				<spinPosX>1160</spinPosX>
+				<spinPosY>560</spinPosY>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<thumbWidth>190</thumbWidth>
+				<thumbHeight>190</thumbHeight>
+				<thumbPosX>4</thumbPosX>
+				<thumbPosY>4</thumbPosY>
+				<itemWidth>230</itemWidth>
+				<itemHeight>231</itemHeight>
+				<textureWidth>200</textureWidth>
+				<textureHeight>200</textureHeight>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png"></thumbs>
+				<InfoImage flipY="true" diffuse="Thumb_Mask.png"></InfoImage>
+				<showFrame>yes</showFrame>
+				<textYOff>-2000</textYOff>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<thumbAnimation effect="zoom" start="100,100" end="130,130" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="130,130" end="100,100" time="200">unfocus</thumbAnimation>
+			</control>
+
+		</control>
+	</control>
+
+</controls>
+</window>

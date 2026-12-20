@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!-- People List Layout -->
+	<control>
+		<description>Headshot</description>
+		<type>image</type>
+		<id>60</id>
+            	<posX>60</posX>
+            	<posY>75</posY>
+            	<width>205</width>
+            	<height>280</height>
+		<texture>#selectedthumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+            	<visible>facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+		
+	<control Style="Title16">
+		<description>Name</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>440</width>
+      		<label>#Trakt.Person.Name</label>
+            	<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Name,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Birthplace txt</description>
+		<type>label</type>
+		<label>#Trakt.Translation.Born.Label</label>
+            	<posX>275</posX>
+            	<posY>105</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Birthplace,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Birthplace</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Person.Birthplace</label>
+            	<posX>275</posX>
+            	<posY>127</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Birthplace,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Birthday txt</description>
+		<type>label</type>
+		<label>#Trakt.Translation.Birthday.Label</label>
+            	<posX>275</posX>
+            	<posY>157</posY>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Birthday,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Birthday Year</description>
+		<id>0</id>
+		<type>label</type>
+		<label>#Trakt.Person.Birthday</label>
+            	<posX>275</posX>
+            	<posY>179</posY>
+		<width>220</width>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Birthday,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Biography,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+	<control>
+		<description>Biography value</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+		<label>#Trakt.Person.Biography</label>
+		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#Trakt.Person.Biography,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+ </controls>
+</window>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>101</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.dialog.xml</import>
+
+
+    <control>
+      	<description>progress control</description>
+      	<type>progress</type>
+      	<id>20</id>
+      	<posX>401</posX>
+      	<posY>423</posY>
+      	<width>478</width>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+      	<fillheight>8</fillheight>
+    </control>
+
+    <control>
+      	<description>Cancel button</description>
+      	<type>button</type>
+      	<id>10</id>
+      	<posX>838</posX>
+      	<posY>286</posY>
+      	<textureFocus>osd_info_button_focus.png</textureFocus>
+      	<textureNoFocus>osd_info_button_focus.png</textureNoFocus>
+      	<width>30</width>
+      	<height>30</height>
+      	<label>-</label>
+      	<onleft>10</onleft>
+      	<onright>10</onright>
+      	<onup>10</onup>
+      	<ondown>10</ondown>
+      	<animation effect="fade" time="250">WindowOpen</animation>
+      	<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+  </controls>
+</window>

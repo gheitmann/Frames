@@ -1,0 +1,565 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7890</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#selecteditem:#Play.Current.Lastfm.CurrentStream</define>
+  <define>#usePlayFanart:Yes</define>
+  <controls>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<import>common.nowplaying.fanart.xml</import>
+	<import>common.time.xml</import>
+
+	<control Style="Header">
+		<description>last.fm header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>last.fm</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>last.fm header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_LastFmRadio.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>10</defaultcontrol>
+		<onexit>123</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>350</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(123)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(123)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(123)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1)</layout>
+
+    				<control>
+      					<description>start a stream</description>
+      					<type>button</type>
+      					<id>10</id>
+      					<label>34001</label>
+      					<onleft>15</onleft>
+      					<onright>123</onright>
+      					<onup>666</onup>
+      					<ondown>15</ondown>
+    				</control>
+
+      				<control>
+        				<description>choose artist</description>
+        				<type>button</type>
+        				<id>15</id>
+        				<label>133</label>
+        				<onleft>15</onleft>
+        				<onright>123</onright>
+        				<onup>10</onup>
+        				<ondown>20</ondown>
+      				</control>  
+
+      				<control>
+        				<description>choose tag</description>
+        				<type>button</type>
+        				<id>20</id>
+        				<label>Tags</label>
+        				<onleft>20</onleft>
+        				<onright>123</onright>
+        				<onup>15</onup>
+        				<ondown>30</ondown>
+      				</control>
+
+      				<control>
+        				<description>choose friend</description>
+        				<type>button</type>
+        				<id>30</id>
+        				<label>Friends</label>
+        				<onleft>30</onleft>
+        				<onright>123</onright>
+        				<onup>20</onup>
+        				<ondown>35</ondown>
+      				</control>
+
+      				<control>
+        				<description>toggle submit mode</description>
+        				<type>checkbutton</type>
+        				<id>35</id>
+        				<label>34014</label>
+        				<onleft>35</onleft>
+        				<onright>123</onright>
+       		 			<onup>30</onup>
+        				<ondown>40</ondown>
+        				<visible>true</visible>
+      				</control>
+
+      				<control>
+        				<description>toggle discovery mode</description>
+        				<type>checkbutton</type>
+        				<id>40</id>
+        				<label>34013</label>
+        				<onleft>40</onleft>
+        				<onright>123</onright>
+        				<onup>35</onup>
+        				<ondown>50</ondown>
+        				<visible>false</visible>
+      				</control>
+    			</control>
+		</control>
+
+		<!--========================= MENU INFO ============================-->
+
+		<control Style="Label">
+			<description>Start stream Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.stream.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(10)+!string.contains(#SkinTranslation.Translations.info.menu.stream.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Choose Artist Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.artist.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(15)+!string.contains(#SkinTranslation.Translations.info.menu.artist.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Choose tag Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.tag.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(20)+!string.contains(#SkinTranslation.Translations.info.menu.tag.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Choose friend Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.friend.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(30)+!string.contains(#SkinTranslation.Translations.info.menu.friend.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Submit mode Info</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>47</posX>
+			<posY>550</posY>
+			<label>#SkinTranslation.Translations.info.menu.submit.Label</label>
+			<width>270</width>
+			<height>150</height>
+			<visible>Control.Hasfocus(35)+!string.contains(#SkinTranslation.Translations.info.menu.submit.Label,.Label)+Skin.HasSetting(#skin.general.useinfotags)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+		</control>
+
+	</control>
+
+    	<control>
+      		<type>image</type>
+      		<description>artist art image</description>
+      		<id>112</id>
+      		<posX>60</posX>
+      		<posY>80</posY>
+      		<width>200</width>
+      		<height>200</height>
+      		<texture>#Play.Current.ArtistThumb</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control Style="Title14">
+            	<id>0</id>
+            	<description>title label</description>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>290</posY>
+            	<label>435</label>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<type>fadelabel</type>
+      		<description>track label</description>
+      		<id>0</id>
+      		<posX>165</posX>
+      		<posY>290</posY>
+      		<width>335</width>
+      		<label>#Play.Current.Title</label>
+      		<font>font14bold</font>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control Style="Label">
+            	<id>0</id>
+            	<description>album label</description>
+            	<type>fadelabel</type>
+            	<posX>60</posX>
+            	<posY>320</posY>
+            	<label>483</label>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>  
+   
+    	<control>
+      		<type>fadelabel</type>
+      		<description>album value</description>
+      		<id>0</id>
+      		<posX>165</posX>
+      		<posY>320</posY>
+      		<width>335</width>
+      		<label>#Play.Current.Album</label>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>artist value</description>
+      		<id>0</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<width>435</width>
+      		<label>#Play.Current.Artist</label>
+      		<textcolor>ff66bae3</textcolor>
+      		<font>font16bold</font>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<type>label</type>
+      		<description>stream label</description>
+      		<id>0</id>
+      		<posX>567</posX>
+      		<posY>104</posY>
+      		<width>620</width>
+      		<label>#Play.Current.Lastfm.CurrentStream</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>track progress label</description>
+      		<id>0</id>
+      		<posX>60</posX>
+      		<posY>670</posY>
+      		<label>#currentplaytime</label>
+            	<font>font11</font>
+            	<align>left</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>label</type>
+      		<description>track duration label</description>
+      		<id>0</id>
+      		<posX>490</posX>
+      		<posY>670</posY>
+      		<label>#trackduration</label>
+            	<font>font11</font>
+            	<align>right</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<id>0</id>
+            	<description>Progress background</description>
+            	<type>image</type>
+            	<posX>114</posX>
+            	<posY>674</posY>
+            	<width>319</width>
+            	<height>12</height>
+            	<texture>osd_progress_background.png</texture>
+      		<visible>Control.HasFocus(123)+player.hasmedia</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		
+	<control>
+            	<id>0</id>
+            	<description>progress bar</description>
+            	<type>progress</type>
+            	<posX>105</posX>
+            	<posY>678</posY>
+            	<width>338</width>
+            	<height>4</height>
+            	<texturebg>-</texturebg>
+            	<label>#percentage</label>
+      		<visible>Control.HasFocus(123)+player.hasmedia</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>350</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control> 
+
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>similar hint</description>
+      		<id>443</id>
+      		<posX>60</posX>
+      		<posY>355</posY>
+      		<label>34039</label>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123) + control.hastext(444)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control> 
+       
+    	<control>
+      		<type>textbox</type>
+      		<description>Similar artists box</description>
+      		<id>444</id>
+      		<posX>60</posX>
+      		<posY>385</posY>
+      		<width>440</width>
+    		<height>100</height>
+      		<label>#Play.Current.Lastfm.SimilarArtists</label>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<type>label</type>
+      		<description>tag hint</description>
+      		<id>332</id>
+      		<posX>60</posX>
+      		<posY>490</posY>
+      		<label>34041</label>
+      		<align>left</align>
+      		<visible>Control.HasFocus(123) + control.hastext(333)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+     
+    	<control>
+      		<type>textbox</type>
+      		<description>Track tags box</description>
+      		<id>333</id>
+      		<posX>60</posX>
+      		<posY>520</posY>
+      		<width>440</width>
+    		<height>100</height>
+      		<label>#Play.Current.Lastfm.TrackTags</label>
+      		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>listcontrol</type>
+      		<description>current playlist control</description>
+      		<id>123</id>
+      		<onleft>10</onleft>
+      		<onright>123</onright>
+      		<IconXOff>1000</IconXOff>
+      		<IconYOff>2</IconYOff>
+    		<textXOff>-20</textXOff>
+    		<textYOff>2</textYOff>
+    	</control>
+
+	<control>
+		<description>Info Icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>560</posX>
+		<posY>578</posY>
+		<width>22</width>
+		<height>22</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>!string.contains(#SkinTranslation.Translations.info.button.Label,.Label)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Info label</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>590</posX>
+		<posY>578</posY>
+		<width>420</width>
+		<label>#SkinTranslation.Translations.info.button.Label</label>
+		<align>left</align>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+		<visible>!string.contains(#SkinTranslation.Translations.info.button.Label,.Label)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(123)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

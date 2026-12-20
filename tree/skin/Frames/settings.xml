@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+    <import>settings.menu.xml</import>
+
+   	<control>
+      		<description>General settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_settings.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(3)</visible>
+    	</control>
+
+   	<control>
+      		<description>General screen image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(4)</visible>
+    	</control>
+
+   	<control>
+      		<description>TV settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my tv.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(10)|Control.HasFocus(10100)|Control.HasFocus(10101)</visible>
+    	</control>
+
+   	<control>
+      		<description>Pictures settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my pictures.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(7)</visible>
+    	</control>
+
+   	<control>
+      		<description>Video settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my videos.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(8)</visible>
+    	</control>
+
+   	<control>
+      		<description>DVD/Blu-ray settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my videos.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(9)|Control.HasFocus(21)</visible>
+    	</control>
+
+   	<control>
+      		<description>Music settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my music.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(6)</visible>
+    	</control>
+
+   	<control>
+      		<description>Weather settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my weather.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(12)</visible>
+    	</control>
+
+   	<control>
+      		<description>Mini Display settings/IFC settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>settings_screen.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(14)|Control.HasFocus(11)</visible>
+    	</control>
+
+   	<control>
+      		<description>Settings Locked image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>580</posX>
+      		<posY>190</posY>
+      		<width>538</width>
+      		<height>345</height>
+            	<texture>hover_SleepControl.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.HasFocus(20)</visible>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

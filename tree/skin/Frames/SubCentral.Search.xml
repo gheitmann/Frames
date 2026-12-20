@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+		<!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the search view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(102)</visible>". 
+		-->
+
+		<control>
+			<description>Number of Files Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1204</posX>
+			<posY>575</posY>
+			<align>right</align>
+			<font>font13</font>
+			<label>#itemcount</label>
+			<visible>Control.IsVisible(102)</visible>
+		</control>
+
+    		<control>
+      			<description>Listcontol background</description>
+      			<type>image</type>
+      			<id>0</id>
+      			<posX>537</posX>
+      			<posY>100</posY>
+      			<width>686</width>
+      			<height>509</height>
+      			<texture>listcontrol_bg.png</texture>
+			<visible>Control.IsVisible(102)</visible>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+    		</control>
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onleft>202</onleft>
+				<onright>202</onright>
+    				<textXOff>5</textXOff>
+				<textXOff3>50</textXOff3>
+    				<textYOff3>22</textYOff3>
+    				<IconXOff>5</IconXOff>
+				<visible>Control.IsVisible(102)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+		</control>
+
+    		<control Style="Title16">
+      			<description>subheader label</description>
+      			<type>label</type>
+      			<id>0</id>
+      			<posX>562</posX>
+      			<posY>104</posY>
+      			<width>620</width>
+      			<label>#SubCentral.Header.Label</label>
+      			<visible>Control.IsVisible(102)</visible>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+    		</control>
+
+        	<control>
+            		<id>0</id>
+            		<type>image</type>
+            		<posX>40</posX>
+            		<posY>20</posY>
+            		<width>480</width>
+            		<height>680</height>
+            		<texture>info_bg.png</texture>
+      			<colordiffuse>e0ffffff</colordiffuse>
+      			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+
+        	<control>
+            		<description>Season Poster</description>
+            		<type>image</type>
+            		<id>911</id>
+            		<posX>60</posX>
+            		<posY>75</posY>
+            		<width>205</width>
+            		<height>280</height>
+            		<texture>#SubCentral.Search.Media.Thumb</texture>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+
+		<control>
+			<description>Cover Art Default</description>
+			<type>image</type>
+			<id>0</id>
+            		<posX>60</posX>
+            		<posY>75</posY>
+            		<width>205</width>
+            		<height>280</height>
+			<texture>video_nothumb.png</texture>
+			<visible>Control.IsVisible(102)+!Control.HasThumb(911)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Label">
+			<type>label</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>105</posY>
+			<label>#SubCentral.Translation.From.Label</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>127</posY>
+			<width>230</width>
+			<label>#SubCentral.Search.Source.Name</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Label">
+			<type>label</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>157</posY>
+			<label>#SubCentral.Translation.SearchType.Label</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>179</posY>
+			<width>230</width>
+			<label>#SubCentral.Search.SearchType.NiceType</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>179</posY>
+			<width>230</width>
+			<label>#SubCentral.Search.SearchType.Text</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Title16">
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>60</posX>
+			<posY>25</posY>
+			<width>405</width>
+			<label>#SubCentral.Search.Media.Title</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Title16">
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>60</posX>
+			<posY>25</posY>
+			<width>405</width>
+			<label>#SubCentral.Search.Media.TitleWithYear</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+[String.Equals(#SubCentral.Search.SearchType.Type,MOVIE)|String.Equals(#SubCentral.Search.SearchType.Type,IMDb)]</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Title16">
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>60</posX>
+			<posY>25</posY>
+			<width>405</width>
+			<label>#SubCentral.Search.Media.TitleWithSE</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+String.Equals(#SubCentral.Search.SearchType.Type,TVSHOW)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>75</posY>
+			<width>220</width>
+			<label>#SubCentral.Search.Media.IMDb.ID.Text</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)+String.Equals(#SubCentral.Search.SearchType.Type,IMDb)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="Label">
+			<description>Media Files Key</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>335</posY>
+			<label>#SubCentral.Translation.MediaFiles.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+
+		<control>
+			<description>Media Files</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>60</posX>
+			<posY>365</posY>
+			<width>440</width>
+			<height>290</height>
+			<label>#SubCentral.Search.Files.AllNames</label>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    		<control>
+      			<description>Horizontal seperator</description>
+      			<type>image</type>
+      			<id>1</id>
+      			<posX>50</posX>
+      			<posY>360</posY>
+      			<width>455</width>
+      			<texture>seperator.png</texture>
+			<visible>Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+    		</control>
+
+		<control Style="Label">
+			<description>Media tags key</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>209</posY>
+			<label>#SubCentral.Translation.MediaTags.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Media tags</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>275</posX>
+			<posY>231</posY>
+			<width>230</width>
+			<label>#SubCentral.Search.Files.Tags</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

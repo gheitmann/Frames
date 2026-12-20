@@ -1,0 +1,1041 @@
+﻿<window>
+  <id>6101</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  
+  <controls>
+
+	<!-- Import Dummy Controls to handle visibility -->
+	<import>Anime3_Dummy.xml</import>
+	
+
+	<!-- ********************** BACKGROUNDS************************************** -->
+	<!-- Default Background -->
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control>
+		  <description>Fanart Background #1</description>
+		  <type>image</type>
+		  <id>524</id>
+		  <posX>0</posX>
+		  <posY>0</posY>
+		  <width>1280</width>
+		  <height>720</height>
+		  <dimColor>50ffffff</dimColor>
+		  <texture>#Anime3.Fanart.1</texture>
+		  <visible>[facadeview.list|facadeview.coverflow]+!Skin.HasSetting(#skin.general.fanart)</visible>
+		  <animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+		  <animation effect="fade" start="0" end="100" time="200">Visible</animation>
+		  <animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		  <!-- Do not modify the visibility for this component. It is handled by the plug-in. -->
+	</control>
+
+	<import>common.fanart.overlay.xml</import>
+	<import>common.time.xml</import>
+
+	<!-- ************************** TOP BAR ***********************************-->
+
+	<control Style="Header">
+		<description>MyAnime header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>My Anime 3</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>MyAnime header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_My Anime3.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>470</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>facadeview.list+Control.HasFocus(50)</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>390</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<colordiffuse>e0ffffff</colordiffuse>
+		<visible>Control.HasFocus(50)+facadeview.largeicons</visible>
+		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Current View</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>#Anime3.SimpleCurrentView (#selectedindex/#Anime3.GroupCount)</label>
+		<textcolor>ffb1b1b1</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		  <type>fadelabel</type>
+		  <description>Title  - series/groups in list mode</description>
+		  <id>640</id>
+		<posX>60</posX>
+		<posY>25</posY>
+		<width>440</width>
+		  <label>Groups: #Anime3.GroupFilter.GroupCount</label>
+		<visible>[control.isvisible(1250)]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+    <!-- *********************** FIND PANEL *********************************** -->
+    <!-- List / banner view -->
+
+	<control>
+		<description>background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>20</posY>
+		<width>320</width>
+		<height>79</height>
+		<texture>fileexplorer_bg.png</texture>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)</visible>
+	</control>
+
+	<control Style="Label">
+		<description>Find Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>550</posX>
+		<posY>25</posY>
+		<label>Find:</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)</visible>
+	</control>
+
+	<control>
+		<description>find text background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>605</posX>
+		<posY>27</posY>
+		<width>240</width>
+		<height>19</height>
+		<texture>rss_bg.png</texture>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)</visible>
+	</control>
+
+	<control>
+		<description>find text</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>610</posX>
+		<posY>25</posY>
+		<width>220</width>
+		<label>#Anime3.FindText</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)</visible>
+	</control>
+
+	<control>
+		<description>Find description *-key (T9)</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>550</posX>
+		<posY>53</posY>
+		<width>150</width>
+		<font>font10</font>
+		<label>*=#Anime3.FindAsteriskMode</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)+Control.IsVisible(3464)</visible>
+	</control>
+
+	<control>
+		<description>Find description #-key (T9)</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>700</posX>
+		<posY>53</posY>
+		<width>150</width>
+		<font>font10</font>
+		<label>#=#Anime3.FindSharpMode</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)+Control.IsVisible(3464)</visible>
+	</control>
+
+	<control>
+		<description>Find description C+W-key (text)</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>550</posX>
+		<posY>53</posY>
+		<width>160</width>
+		<font>font10</font>
+		<label>C+W=Start Word (#Anime3.FindStartWord)</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)+Control.IsVisible(3465)</visible>
+	</control>
+
+	<control>
+		<description>Find description tab-key (text)</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>53</posY>
+		<width>130</width>
+		<font>font10</font>
+		<label>TAB=Next Match</label>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)+Control.IsVisible(3465)</visible>
+	</control>
+
+	<control>
+		<description>Find description C+M-key</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>550</posX>
+		<posY>75</posY>
+		<label>C+M=Mode (#Anime3.FindMode)</label>
+		<font>font10</font>
+		<visible>[facadeview.list|facadeview.largeicons]+Control.IsVisible(3463)</visible>
+	</control>
+
+	<!--  ************** HIDDEN MENU *****************  -->
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>12</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+			<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+			<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+		  <control>
+			<description>Switch User</description>
+			<type>button</type>
+			<id>12</id>
+			<label>Switch User</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>17</onup>
+			<ondown>11</ondown>
+		  </control>
+		  <control>
+			<description>Change Layout</description>
+			<type>button</type>
+			<id>11</id>
+			<label>Change Layout</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>12</onup>
+			<ondown>4</ondown>
+		  </control>
+		  <control>
+			<description>Options</description>
+			<type>button</type>
+			<id>4</id>
+			<label>Options</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>11</onup>
+			<ondown>920</ondown>
+		  </control>
+		  <control>
+			<description>Continue Watching...</description>
+			<type>button</type>
+			<id>920</id>
+			<label>Continue Watching...</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>4</onup>
+			<ondown>921</ondown>
+		  </control>
+		  <control>
+			<description>Utilities</description>
+			<type>button</type>
+			<id>921</id>
+			<label>Utilities</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>920</onup>
+			<ondown>922</ondown>
+		  </control>
+			<control>
+				<description>Calendar</description>
+				<type>button</type>
+				<id>922</id>
+				<label>Calendar</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>921</onup>
+				<ondown>923</ondown>
+			</control>
+			<control>
+			  <description>Downloads</description>
+			  <type>button</type>
+			  <id>923</id>
+			  <label>Downloads</label>
+			  <onleft>50</onleft>
+			  <onright>50</onright>
+			  <onup>922</onup>
+			  <ondown>925</ondown>
+			</control>
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>925</id>
+				<label>Recommendations</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>923</onup>
+				<ondown>926</ondown>
+			</control>
+			<control>
+				<description>Something Random</description>
+				<type>button</type>
+				<id>926</id>
+				<label>Something Random</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>925</onup>
+				<ondown>99</ondown>
+			</control>
+		</control>
+	  </control>
+	</control>
+
+	  <!-- ***************************************** INFORMATION IN LIST VIEW ***************************************************************** -->
+	  <control Style="Title14">
+		<type>fadelabel</type>
+		<description>Title  - series/groups in list mode</description>
+		<id>640</id>
+            	<posX>60</posX>
+            	<posY>25</posY>
+            	<width>440</width>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+      		<align>left</align>
+		<label>#Anime3.Title</label>
+		<visible>[Control.IsVisible(1238)]+[Control.IsVisible(1235)]+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Title14">
+		<type>fadelabel</type>
+		<description>Title  - episode types in list mode</description>
+		<id>640</id>
+            	<posX>60</posX>
+            	<posY>25</posY>
+            	<width>440</width>
+		<scrollStartDelaySec>5</scrollStartDelaySec>
+		<wrapString> | </wrapString>
+      		<align>left</align>
+		<label>#Anime3.SeriesTitle</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+        <control>
+            	<description>Summary</description>
+            	<type>textboxscrollup</type>
+            	<id>631</id>
+            	<posY>365</posY>
+            	<width>440</width>
+            	<height>290</height>
+            	<label>#Anime3.Description</label>
+		<scrollStartDelaySec>12</scrollStartDelaySec>
+            	<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+
+	  <!-- *****************************************  GROUP/SERIES/EPISODE TYPES/EPISODES POSTER ( LIST LAYOUT) ***************************************************************** -->
+
+
+        <control>
+            	<description>Group Series Poster</description>
+            	<type>image</type>
+            	<id>46</id>
+            	<posX>60</posX>
+            	<posY>75</posY>
+            	<width>205</width>
+            	<height>280</height>
+            	<texture>#Anime3.GroupSeriesPoster</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+            	<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>			
+        </control>
+
+    	<control Style="Label">
+      		<description>Genre label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>275</posX>
+      		<posY>75</posY>
+      		<label>174</label>
+      		<align>left</align>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Series Group Genre label</description>
+      		<type>fadelabel</type>
+      		<id>0</id>
+            	<posX>275</posX>
+            	<posY>97</posY>
+            	<width>220</width>
+      		<label>#Anime3.SeriesGroup.Genre</label>
+      		<align>left</align>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	  <!-- *********************** GROUP/SERIES TYPES INFO LABELS ( LIST LAYOUT) ************************** -->
+
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>127</posY>
+      		<align>left</align>
+		<label>201</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>149</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Year</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+	  
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>179</posY>
+      		<align>left</align>
+		<label>Episodes:</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>201</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Episodes</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>231</posY>
+		<label>173</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>275</posX>
+            	<posY>253</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Rating (#Anime3.SeriesGroup.MyRating)</label>
+		<visible>[Control.IsVisible(1240)|Control.IsVisible(1237)|Control.IsVisible(1238)]+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <!-- ***************************************** THUMB / EPISODE (LIST LAYOUT) ***************************************************************** -->
+
+        <control>
+            	<description>Big Episode Thumb</description>
+            	<type>image</type>
+            	<id>67</id>
+            	<posX>125</posX>
+            	<posY>75</posY>            
+            	<width>303</width>
+		<height>170</height>
+            	<keepaspectratio>yes</keepaspectratio>
+            	<zoom>yes</zoom>            
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+		<texture>#Anime3.Episode.Image</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>50</posX>
+      		<posY>390</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+		<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>        
+
+        <control>
+            	<description>Description (Group / Series)</description>
+            	<type>textboxscrollup</type>
+            	<id>631</id>
+            	<posY>395</posY>
+            	<width>440</width>
+            	<height>255</height>
+		<label>#Anime3.Episode.Description</label>
+		<scrollStartDelaySec>10</scrollStartDelaySec>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	  <!-- *********************** EPISODE INFO LABELS ( LIST LAYOUT) ************************** -->
+
+        <control Style="Title14">
+		<description>SeriesTypeLabel</description>
+            	<type>fadelabel</type>
+            	<label>#Anime3.Episode.EpisodeName</label>
+            	<id>0</id>
+            	<posX>60</posX>
+            	<posY>25</posY>
+            	<width>440</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Title14">
+            	<id>0</id>
+            	<label>#Anime3.Episode.SeriesTypeLabel</label>
+            	<type>label</type>
+            	<posX>570</posX>
+            	<posY>104</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<id>0</id>
+            	<label>Air Date</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>280</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+	
+	<control>
+            	<id>0</id>
+            	<label>#Anime3.Episode.AirDate</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>280</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<id>0</id>
+            	<label>173</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>305</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>0</id>
+            	<label>#Anime3.Episode.Rating</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>305</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<id>0</id>
+            	<label>299</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>330</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>0</id>
+            	<label>#Anime3.Episode.Length</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>330</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control Style="Label">
+            	<id>0</id>
+            	<label>863</label>
+            	<type>label</type>
+            	<posX>60</posX>
+            	<posY>355</posY>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+        <control>
+            	<id>0</id>
+            	<label>#Anime3.Episode.FileInfo</label>
+            	<type>label</type>
+            	<posX>180</posX>
+            	<posY>355</posY>
+		<width>320</width>
+            	<visible>control.isvisible(1239)+facadeview.list+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<!-- LOGOS -->
+
+	<control>
+		<description>Logos</description>
+		<type>image</type>
+		<id>66</id>
+		<posX>60</posX>
+		<posY>664</posY>
+		<width>650</width>
+		<height>40</height>
+		<texture>#Anime3.Logos</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<spaceBetweenItems>0</spaceBetweenItems>
+		<visible>Control.IsVisible(1239)+Control.IsVisible(1244)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	  <!-- *****************************************INFORMATION IN WIDE BANNER VIEW***************************************************************** -->
+
+		<control Style="Title14">
+			<description>Title (Wide Banners)</description>
+			<type>label</type>
+			<id>640</id>
+			<posX>55</posX>
+			<posY>25</posY>
+			<width>340</width>
+			<label>#Anime3.Title</label>
+			<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+    		<control>
+      			<description>Horizontal seperator</description>
+      			<type>image</type>
+      			<id>1</id>
+      			<posX>50</posX>
+      			<posY>305</posY>
+      			<width>360</width>
+      			<texture>seperator.png</texture>
+		  	<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>	
+    		</control>
+
+		<control>
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>632</id>
+			<posX>55</posX>
+			<posY>310</posY>
+			<width>370</width>
+			<height>330</height>
+			<label>#Anime3.Description</label>
+			<scrollStartDelaySec>10</scrollStartDelaySec>			
+			<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+
+	  <!-- *****************************************INFORMATION IN FILMSTRIP VIEW***************************************************************** -->
+
+		<control Style="Title16">
+            		<description>Title (Filmstrip)</description>
+            		<type>label</type>
+            		<id>0</id>
+            		<posX>640</posX>
+            		<posY>126</posY>
+			<align>center</align>
+            		<label>#Anime3.Title</label>
+            		<visible>facadeview.filmstrip|facadeview.coverflow</visible>           
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+        	</control>
+
+	  <!-- *********************** SERIES INFO LABELS  (WIDEBANNERS LAYOUT)************************** -->
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>55</posX>
+			<posY>75</posY>
+			<width>150</width>
+			<height>215</height>
+			<texture>#Anime3.GroupSeriesPoster</texture>
+      			<keepaspectratio>yes</keepaspectratio>
+			<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      			<animation effect="fade" time="250">WindowOpen</animation>
+      			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>231</posY>
+		<label>173</label>
+		<visible>!facadeview.list+Control.IsVisible(1242)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>253</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Rating (#Anime3.SeriesGroup.MyRating)</label>
+		<visible>!facadeview.list+Control.IsVisible(1242)+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>127</posY>
+      		<align>left</align>
+		<label>201</label>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>149</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Year</label>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+	  
+	  <control Style="Label">
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>179</posY>
+      		<align>left</align>
+		<label>Episodes:</label>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  <control>
+		<type>label</type>
+		<id>0</id>
+            	<posX>210</posX>
+            	<posY>201</posY>
+		<width>220</width>
+		<label>#Anime3.SeriesGroup.Episodes</label>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+    	<control Style="Label">
+      		<description>Genre label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>210</posX>
+      		<posY>75</posY>
+      		<label>174</label>
+      		<align>left</align>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Series Group Genre label</description>
+      		<type>fadelabel</type>
+      		<id>0</id>
+            	<posX>210</posX>
+            	<posY>97</posY>
+            	<width>210</width>
+      		<label>#Anime3.SeriesGroup.Genre</label>
+      		<align>left</align>
+		<visible>facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Fave Icon (Wide Banners View)</description>
+		<id>611</id>
+		<type>image</type>
+		<posX>390</posX>
+		<posY>25</posY>
+		<width>30</width>
+		<height>30</height>
+		<texture>MyAnime3/anime3_heart1_48.png</texture>
+		<visible>Control.IsVisible(1245)+facadeview.largeicons+Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	  </control>
+
+	  
+	<!-- *********************** FAVE AND MISSING ICONS ************************** -->
+	
+	<control>
+		<description>Fave Icon (List View)</description>
+		<id>601</id>
+		<type>image</type>
+		<posX>475</posX>
+		<posY>25</posY>
+		<width>30</width>
+		<height>30</height>
+		<texture>MyAnime3/anime3_heart1_48.png</texture>
+		<visible>Control.IsVisible(1245)+facadeview.list+Control.HasFocus(50)+[Control.IsVisible(1237)|Control.IsVisible(1238)|Control.IsVisible(1240)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Missing Icon (List View)</description>
+		<id>602</id>
+		<type>image</type>
+		<posX>470</posX>
+		<posY>665</posY>
+		<width>30</width>
+		<height>30</height>
+		<texture>MyAnime3/anime3_ex_48.png</texture>
+		<visible>Control.IsVisible(1246)+facadeview.list+Control.HasFocus(50)+[Control.IsVisible(1237)|Control.IsVisible(1238)|Control.IsVisible(1240)]</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>Anime3_Facade.xml</import>	
+	<import>Anime3_QueueStatus.xml</import>
+	<import>Anime3_SkinSettings.xml</import>
+	<import>common.overlay.xml</import>
+
+	<control>
+		<description>MPEIUPDATE:3d1787e3-d584-4e62-8530-cc79716c63dc</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.3d1787e3-d584-4e62-8530-cc79716c63dc.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  </controls>
+</window>

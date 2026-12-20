@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>512</id>
+    <defaultcontrol>4</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <control>
+            <id>0</id>
+            <type>image</type>
+            <colordiffuse>60ffffff</colordiffuse>
+            <width>1280</width>
+            <height>720</height>
+            <texture>black.png</texture>
+        </control>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+            <control>
+                <id>0</id>
+                <type>image</type>
+                <posX>390</posX>
+                <posY>500</posY>
+                <width>500</width>
+                <height>160</height>
+                <texture>dialog_background.png</texture>
+            </control>
+            <control Style="Title14">
+                <id>3</id>
+                <description>Heading text label</description>
+                <type>label</type>
+                <posX>410</posX>
+                <posY>507</posY>
+                <width>460</width>
+                <label>181</label>
+            </control>
+            <control>
+                <id>4</id>
+                <description>Notify button</description>
+                <type>button</type>
+                <onleft>4</onleft>
+                <onright>4</onright>
+                <onup>4</onup>
+                <ondown>4</ondown>
+                <posX>838</posX>
+                <posY>506</posY>
+                <width>30</width>
+                <height>30</height>
+                <textureFocus>button_notify.png</textureFocus>
+                <textureNoFocus>button_notify.png</textureNoFocus>
+                <label>-</label>
+            </control>
+            <control>
+                <id>6</id>
+                <description>textarea</description>
+                <type>textbox</type>
+                <onleft>4</onleft>
+                <onright>4</onright>
+                <onup>4</onup>
+                <ondown>4</ondown>
+                <posX>410</posX>
+                <posY>555</posY>
+                <width>460</width>
+                <height>80</height>
+                <spinPosX>800</spinPosX>
+                <spinPosY>635</spinPosY>
+                <label>-</label>
+            </control>
+        </control>
+    </controls>
+</window>

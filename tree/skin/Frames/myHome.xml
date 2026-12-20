@@ -1,0 +1,587 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>0</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>MediaPortal header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>MediaPortal</label>
+		<align>right</align>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>MediaPortal header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>MP-logo.png</texture>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MyHome frame</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>105</posY>
+		<width>1180</width>
+		<height>483</height>
+		<texture>thumbnailpanel_bg.png</texture>
+		<colordiffuse>95ffffff</colordiffuse>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Home">
+		<description>Menu</description>
+		<type>menu</type>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+		<id>50</id>
+		<posX>600</posX>
+		<posY>140</posY>
+		<width>550</width>
+		<textcolor>ffffffff</textcolor>
+		<dimColor>80ffffff</dimColor>
+		<buttonTextXOff>0</buttonTextXOff>
+		<buttonTextYOff>10</buttonTextYOff>
+		<buttonOffset>28</buttonOffset>
+ 	 	<buttonFont>font24</buttonFont>
+		<buttonHeight>60</buttonHeight>
+		<spaceBetweenButtons>8</spaceBetweenButtons>
+		<numberOfButtons>5</numberOfButtons>
+		<textureButtonFocus>-</textureButtonFocus>
+		<textureButtonNoFocus>-</textureButtonNoFocus>
+		<hoverX>150</hoverX>
+		<hoverY>220</hoverY>
+		<hoverWidth>300</hoverWidth>
+		<hoverHeight>250</hoverHeight>
+		<hoverKeepAspectratio>yes</hoverKeepAspectratio>
+		<scrollTime>120</scrollTime>
+		<scrollTimeMin>50</scrollTimeMin>
+		<textureBackground>emtpy.png</textureBackground>
+		<onright>13</onright>
+		<onleft>99</onleft>
+	</control>
+
+<!-- SideBAR Buttons -->
+
+	<control>
+		<description>Shutdown button</description>
+		<type>button</type>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+		<id>10</id>
+		<posX>1225</posX>
+		<posY>450</posY>
+		<width>45</width>
+		<height>45</height>
+		<textureFocus>shutdown_button_focus.png</textureFocus>
+		<textureNoFocus>shutdown_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<action>99</action>
+		<onleft>50</onleft>
+		<onright>50</onright>
+		<onup>12</onup>
+		<ondown>14</ondown>
+	</control>
+
+	<control Style="Label">
+		<description>Shutdown Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1210</posX>
+		<posY>465</posY>
+		<width>500</width>
+		<label>1030</label>
+		<align>right</align>
+		<visible>Control.HasFocus(10)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>videowallpaper button</description>
+		<type>button</type>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+		<id>11</id>
+		<posX>1225</posX>
+		<posY>290</posY>
+		<width>45</width>
+		<height>45</height>
+		<textureFocus>tvdesktop_button_focus.png</textureFocus>
+		<textureNoFocus>tvdesktop_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<action>101</action>
+		<onleft>50</onleft>
+		<onright>50</onright>
+		<onup>13</onup>
+		<ondown>12</ondown>
+	</control>
+
+	<control Style="Label">
+		<description>Videowallpaper Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1210</posX>
+		<posY>305</posY>
+		<width>500</width>
+		<label>Video Wallpaper</label>
+		<align>right</align>
+		<visible>Control.HasFocus(11)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>basichome button button</description>
+		<type>button</type>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+		<id>12</id>
+		<posX>1225</posX>
+		<posY>370</posY>
+		<width>45</width>
+		<height>45</height>
+		<textureFocus>basichome_button_focus.png</textureFocus>
+		<textureNoFocus>basichome_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<action>115</action>
+		<onleft>50</onleft>
+		<onright>50</onright>
+		<onup>11</onup>
+		<ondown>10</ondown>
+	</control>
+
+	<control Style="Label">
+		<description>Basichome Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1210</posX>
+		<posY>385</posY>
+		<width>500</width>
+		<label>Basichome</label>
+		<align>right</align>
+		<visible>Control.HasFocus(12)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Exit button</description>
+		<type>button</type>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+		<id>13</id>
+		<posX>1225</posX>
+		<posY>210</posY>
+		<width>45</width>
+		<height>45</height>
+		<textureFocus>exit_button_focus.png</textureFocus>
+		<textureNoFocus>exit_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<action>97</action>
+		<onleft>50</onleft>
+		<onright>50</onright>
+		<onup>13</onup>
+		<ondown>11</ondown>
+	</control>
+
+	<control Style="Label">
+		<description>Exit Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1210</posX>
+		<posY>225</posY>
+		<width>500</width>
+		<label>1057</label>
+		<align>right</align>
+		<visible>Control.HasFocus(13)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:a49a6155_3deb_448a_b519_e701ba02b8e3</description>
+		<type>button</type>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" time="250">WindowClose</animation>
+		<id>14</id>
+		<posX>1225</posX>
+		<posY>530</posY>
+		<width>45</width>
+		<height>45</height>
+		<textureFocus>download_button_focus.png</textureFocus>
+		<textureNoFocus>download_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<onleft>50</onleft>
+		<onright>50</onright>
+		<onup>10</onup>
+		<ondown>14</ondown>
+		<visible>string.equals(#mpei.a49a6155_3deb_448a_b519_e701ba02b8e3.haveupdate,true)</visible>
+	</control>
+
+	<control Style="Label">
+		<description>Update Label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1210</posX>
+		<posY>545</posY>
+		<width>500</width>
+		<label>14018</label>
+		<align>right</align>
+		<visible>Control.HasFocus(14)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+
+
+		<!-- *** WorldWeather *** -->
+
+	<control>
+		<description>Weather image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>64</width>
+		<height>64</height>
+		<texture>#WorldWeather.TodayIconImage</texture>
+		<visible>plugin.isenabled(World Weather)+!plugin.isenabled(BBC Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Location</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>20</posY>
+		<width>500</width>
+		<label>#WorldWeather.Location</label>
+		<visible>plugin.isenabled(World Weather)+!plugin.isenabled(BBC Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Condition</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>42</posY>
+		<width>500</width>
+		<label>#WorldWeather.TodayCondition</label>
+		<visible>plugin.isenabled(World Weather)+!plugin.isenabled(BBC Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Temperature</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>64</posY>
+		<width>500</width>
+		<label>#WorldWeather.TodayTemperature</label>
+		<visible>plugin.isenabled(World Weather)+!plugin.isenabled(BBC Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+		<!-- *** Infoservice/BBCWeather *** -->
+
+	<control>
+		<description>Weather image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>64</width>
+		<height>64</height>
+		<texture>#infoservice.weather.today.img.big.fullpath</texture>
+		<visible>plugin.isenabled(InfoService)+plugin.isenabled(BBC Weather)+!string.contains(#infoservice.weather.today.temp,n/a)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Location</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>20</posY>
+		<width>500</width>
+		<label>#infoservice.weather.location</label>
+		<visible>plugin.isenabled(InfoService)+plugin.isenabled(BBC Weather)+!string.contains(#infoservice.weather.today.temp,n/a)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Condition</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>42</posY>
+		<width>500</width>
+		<label>#infoservice.weather.today.condition</label>
+		<visible>plugin.isenabled(InfoService)+plugin.isenabled(BBC Weather)+!string.contains(#infoservice.weather.today.temp,n/a)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temperature</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>64</posY>
+		<width>500</width>
+		<textcolor>ff66bae3</textcolor>
+		<label>#infoservice.weather.today.temp</label>
+		<visible>plugin.isenabled(InfoService)+plugin.isenabled(BBC Weather)+!string.contains(#infoservice.weather.today.temp,n/a)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+		<!-- *** yrWeather *** -->
+
+	<control>
+		<description>Weather image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>20</posY>
+		<width>64</width>
+		<height>64</height>
+		<texture>#yrWeather.defaultLocation.weatherIcon</texture>
+		<visible>plugin.isenabled(yrWeather)+!plugin.isenabled(BBC Weather)+!plugin.isenabled(World Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Location</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>20</posY>
+		<width>500</width>
+		<label>#yrWeather.defaultLocation.location</label>
+		<visible>plugin.isenabled(yrWeather)+!plugin.isenabled(BBC Weather)+!plugin.isenabled(World Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>Condition</description>
+		<type>textbox</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>42</posY>
+		<width>500</width>
+		<label>#yrWeather.defaultLocation.weatherDescription</label>
+		<visible>plugin.isenabled(yrWeather)+!plugin.isenabled(BBC Weather)+!plugin.isenabled(World Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Temperature</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>115</posX>
+		<posY>64</posY>
+		<width>500</width>
+		<textcolor>ff66bae3</textcolor>
+		<label>#yrWeather.defaultLocation.temperature</label>
+		<visible>plugin.isenabled(yrWeather)+!plugin.isenabled(BBC Weather)+!plugin.isenabled(World Weather)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+
+		<!-- *** Infoservice Feed *** -->
+
+	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>690</posY>
+		<width>1280</width>
+		<height>30</height>
+		<texture>rss_bg.png</texture>
+		<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+		<animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time="400" delay="100">WindowOpen</animation>
+		<animation effect="slide" end="0,100" tween="quadratic" easing="in" time="400" delay="150">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>RSS Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>690</posY>
+		<width>40</width>
+		<height>30</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_infoservice.png</texture>
+		<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+		<animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time="400" delay="100">WindowOpen</animation>
+		<animation effect="slide" end="0,100" tween="quadratic" easing="in" time="400" delay="150">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>RSS Items</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>692</posY>
+		<width>1220</width>
+		<label>#infoservice.feed.titles</label>
+		<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+		<animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time="400" delay="100">WindowOpen</animation>
+		<animation effect="slide" end="0,100" tween="quadratic" easing="in" time="400" delay="150">WindowClose</animation>
+	</control>
+
+		<!-- *** WorldWeather Feed *** -->
+
+<!--	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>690</posY>
+		<width>1280</width>
+		<height>30</height>
+		<texture>rss_bg.png</texture>
+		<visible>plugin.isenabled(World Weather)+!string.equals(#WorldWeather.Feed,)+!string.contains(#WorldWeather.Feed,WorldWeather.Feed)+!plugin.isenabled(InfoService)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>RSS Icon</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>690</posY>
+		<width>40</width>
+		<height>30</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_worldweather.png</texture>
+		<visible>plugin.isenabled(World Weather)+!string.equals(#WorldWeather.Feed,)+!string.contains(#WorldWeather.Feed,WorldWeather.Feed)+!plugin.isenabled(InfoService)</visible>
+		<animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time="400" delay="100">WindowOpen</animation>
+		<animation effect="slide" end="0,100" tween="quadratic" easing="in" time="400" delay="150">WindowClose</animation>
+	</control>
+
+	<control Style="Label">
+		<description>RSS Items</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>692</posY>
+		<width>1220</width>
+		<label>#WorldWeather.Feed</label>
+		<visible>plugin.isenabled(World Weather)+!string.equals(#WorldWeather.Feed,)+!string.contains(#WorldWeather.Feed,WorldWeather.Feed)+!plugin.isenabled(InfoService)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>-->
+
+	<control>
+		<description>MPEIUPDATE:a49a6155_3deb_448a_b519_e701ba02b8e3</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>string.equals(#mpei.a49a6155_3deb_448a_b519_e701ba02b8e3.haveupdate,true)</visible>
+		<animation effect="fade" time="300">WindowOpen</animation>
+		<animation effect="fade" time="300">WindowClose</animation>
+		<animation effect="zoom" start="20,20" end="100,100" center="640,360" time="250">WindowOpen</animation>
+		<animation effect="zoom" start="100,100" end="1,1" center="640,360" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.home.xml</import>
+
+</controls>
+</window>

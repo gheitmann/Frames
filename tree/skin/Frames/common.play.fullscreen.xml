@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+	<control>
+		<description>row 1 label</description>
+		<type>label</type>
+		<id>10</id>
+		<posX>233</posX>
+		<posY>618</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<label>-</label>
+		<visible>Control.IsVisible(10)</visible>
+	</control>
+
+	<control>
+		<description>row 2 label</description>
+		<type>label</type>
+		<id>11</id>
+		<posX>233</posX>
+		<posY>638</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<label>-</label>
+	</control>
+
+	<control>
+		<description>row 3 label</description>
+		<type>label</type>
+		<id>12</id>
+		<posX>233</posX>
+		<posY>663</posY>
+		<height>20</height>
+		<width>90</width>
+		<font>font12</font>
+		<align>center</align>
+		<label>-</label>
+	</control>
+
+<!-- common volume gfx -->
+
+	<control>
+		<type>image</type>
+		<id>1</id>
+		<posX>562</posX>
+		<posY>50</posY>
+		<width>156</width>
+		<height>100</height>
+		<texture>fullscreen_volume_bg.png</texture>
+		<colordiffuse>a0ffffff</colordiffuse>
+		<visible>[Control.IsVisible(501)|Control.IsVisible(500)]+!Control.IsVisible(550)</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>500</id>
+		<posX>610</posX>
+		<posY>80</posY>
+		<width>70</width>
+		<height>70</height>
+		<texture>volume.states.mute.png</texture>
+		<visible>no</visible>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>1</id>
+		<posX>610</posX>
+		<posY>80</posY>
+		<width>70</width>
+		<height>70</height>
+		<texture>volume.png</texture>
+		<visible>Control.IsVisible(501)+!Control.IsVisible(500)</visible>
+	</control>
+
+	<control>
+		<type>volumebar</type>
+		<id>501</id>
+		<posX>640</posX>
+		<posY>65</posY>
+		<align>center</align>
+		<height>13</height>
+		<imageHeight>3</imageHeight>
+		<texture>volume.states.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<visible>no</visible>
+	</control>
+
+</controls>
+</window>

@@ -1,0 +1,409 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file should contain the details view
+-->
+<window>
+	<id>10099</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+  <controls>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1001</id>
+      		<width>1280</width>
+      		<height>720</height>
+      		<texture>background.png</texture>
+    	</control>
+
+        <control>
+            	<id>0</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+         </control>
+
+        <control>
+            	<id>0</id>
+            	<description>picture overlay 2</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+      		<colordiffuse>ffffffff</colordiffuse>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+         </control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>410</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+	<control Style="Title16">
+		<description>videoinfo header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>25</posY>
+		<label>Details</label>
+      		<align>Left</align>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+    <!--            :: MAIN DETAILS ::            -->
+
+	<control>
+      		<description>No image</description>
+		<animation effect="fade" time="100">WindowOpen</animation>
+		<animation effect="fade" time="100">WindowClose</animation>
+		<id>0</id>
+		<type>image</type>
+		<posX>125</posX>
+		<posY>75</posY>
+		<width>230</width>
+		<height>290</height>
+		<visible>Control.IsVisible(1001)+!control.hasthumb(63)</visible>
+		<texture>video_nothumb.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Cover Art</description>
+      		<type>image</type>
+      		<id>63</id>
+      		<posX>80</posX>
+      		<posY>75</posY>
+        	<width>290</width>
+	    	<height>290</height>
+      		<texture>#detailcover</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <!-- Details Box -->
+
+    	<control Style="Label">
+      		<description>Genre label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>178</posY>
+      		<label>174</label>
+      		<align>left</align>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Genres</description>
+		<type>label</type>
+		<id>68</id>
+		<posX>620</posX>
+		<posY>178</posY>
+		<width>590</width>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<label>#detailgenres</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<type>imagelist</type>
+      		<id>101</id>
+      		<posX>470</posX>
+      		<posY>150</posY>
+      		<width>220</width>
+      		<height>18</height>
+      		<textureWidth>16</textureWidth>
+      		<textureHeight>14</textureHeight>
+      	<subitems>
+        	<subitem>stargrey.png</subitem>
+        	<subitem>starblue.png</subitem>
+      	</subitems>
+      		<orientation>horizontal</orientation>
+      		<align>left</align>
+      		<imagesToDraw>5</imagesToDraw>
+      		<percentage>#starrating</percentage>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>382</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+	  	<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+	
+    	<control>
+      		<description>Summary</description>
+      		<type>textboxscrollup</type>
+      		<id>62</id>
+      		<posX>470</posX>
+     		<posY>387</posY>
+      		<width>730</width>
+      		<height>180</height>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<label>#detailsummary</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Rated label</description>
+      		<type>label</type>
+      		<label>Rated</label>
+      		<id>0</id>
+      		<posX>470</posX>
+		<posY>205</posY>
+      		<align>left</align>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Rated</description>
+      		<type>label</type>
+      		<label>#detailrated</label>
+      		<id>69</id>
+		<posX>620</posX>
+		<posY>205</posY>
+		<width>590</width>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>DVD Available</description>
+      		<type>label</type>
+      		<label>DVD</label>
+      		<id>0</id>
+		<posX>470</posX>
+		<posY>286</posY>
+      		<align>left</align>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>DVD Available</description>
+      		<type>label</type>
+      		<label>#detaildvdavail</label>
+      		<id>70</id>
+		<posX>620</posX>
+		<posY>286</posY>
+		<width>580</width>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>actors</description>
+      		<type>label</type>
+      		<label>Actors</label>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>232</posY>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>actors</description>
+      		<type>fadelabel</type>
+      		<label>#detailcast</label>
+      		<id>0</id>
+      		<posX>620</posX>
+      		<posY>232</posY>
+      		<width>590</width>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>year</description>
+      		<type>label</type>
+      		<label>Year</label>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>259</posY>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>year</description>
+      		<type>label</type>
+      		<label>#detailyear - #detailruntime Min.</label>
+      		<id>61</id>
+      		<posX>620</posX>
+      		<posY>259</posY>
+      		<width>590</width>
+      		<visible>Control.IsVisible(1001)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Bluray Available</description>
+      		<type>label</type>
+      		<label>Bluray</label>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>313</posY>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailblurayavailable,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Bluray Available</description>
+      		<type>label</type>
+      		<label>#detailblurayavailable</label>
+      		<id>71</id>
+      		<posX>620</posX>
+      		<posY>313</posY>
+      		<width>590</width>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailblurayavailable,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Instant Available</description>
+      		<type>label</type>
+      		<label>Instant</label>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>340</posY>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Instant Available</description>
+      		<type>label</type>
+      		<label>#detailinstavailablefrom</label>
+      		<id>72</id>
+      		<posX>620</posX>
+      		<posY>340</posY>
+      		<width>590</width>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Instant Available</description>
+      		<type>label</type>
+      		<label>To</label>
+      		<id>0</id>
+      		<posX>800</posX>
+      		<posY>340</posY>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Instant Available</description>
+      		<type>label</type>
+      		<label>#detailinstavailableto</label>
+      		<id>73</id>
+      		<posX>920</posX>
+      		<posY>340</posY>
+      		<width>590</width>
+      		<visible>Control.IsVisible(1001)+!string.equals(#detailinstavailablefrom,N/A)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Bluray Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>40</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<texture>logos/BLURAY.png</texture>
+      		<visible>!Control.IsVisible(50)+string.equals(#blurayvideo,True)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>DVD Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>100</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<texture>logos/dvd.png</texture>
+      		<visible>!Control.IsVisible(50)+string.equals(#dvdvideo,True)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Instant Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>160</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<texture>InstantView.png</texture>
+      		<visible>!Control.IsVisible(50)+string.equals(#instantvideo,True)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+  </controls>
+</window>

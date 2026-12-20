@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>8765</id>
+<defaultcontrol>3</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>MediaSlayer header</description>
+		<type>label</type>
+		<id>2</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>2</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>MediaSlayer header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_mediaslayer.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>picture overlay</description>
+		<type>image</type>
+		<posX>448</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control>
+			<description>action menu background</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<layout>StackLayout(1)</layout>
+
+			<control>
+				<description>Rip Disc</description>
+				<type>button</type>
+				<id>3</id>
+				<label>Rip Disk</label>
+				<onleft>3</onleft>
+				<onright>25</onright>
+				<onup>17</onup>
+				<ondown>4</ondown>
+			</control>
+
+			<control>
+				<description>About</description>
+				<type>button</type>
+				<id>4</id>
+				<label>About</label>
+				<onleft>4</onleft>
+				<onright>25</onright>
+				<onup>3</onup>
+				<ondown>10</ondown>
+			</control>
+
+			<control>
+				<description>hidden</description>
+				<type>button</type>
+				<id>100</id>
+				<label></label>
+				<visible>no</visible>
+			</control>
+
+			<control>
+				<description>art</description>
+				<type>checkbutton</type>
+				<id>10</id>
+				<label>Get Cover Art</label>
+				<onleft>10</onleft>
+				<onright>25</onright>
+				<onup>4</onup>
+				<ondown>19</ondown>
+			</control>
+
+			<control>
+				<description>eject</description>
+				<type>checkbutton</type>
+				<id>19</id>
+				<label>Eject Disc</label>
+				<onleft>19</onleft>
+				<onright>25</onright>
+				<onup>10</onup>
+				<ondown>9</ondown>
+			</control>
+
+			<control>
+				<description>target</description>
+				<type>button</type>
+				<id>9</id>
+				<label>Music</label>
+				<onleft>9</onleft>
+				<onright>25</onright>
+				<onup>19</onup>
+				<ondown>14</ondown>
+			</control>
+
+			<control>
+				<description>format</description>
+				<type>button</type>
+				<id>14</id>
+				<label>Ogg Vorbis</label>
+				<onleft>14</onleft>
+				<onright>25</onright>
+				<onup>9</onup>
+				<ondown>24</ondown>
+			</control>
+
+			<control>
+				<description>target</description>
+				<type>button</type>
+				<id>24</id>
+				<label>Video</label>
+				<onleft>24</onleft>
+				<onright>25</onright>				
+				<onup>14</onup>
+				<ondown>18</ondown>
+			</control>
+
+			<control>
+				<description>DVD mode</description>
+				<type>button</type>
+				<id>18</id>
+				<label>Full Disc</label>
+				<onleft>18</onleft>
+				<onright>25</onright>
+				<onup>24</onup>
+				<ondown>99999</ondown>
+			</control>
+
+					<control>
+						<description>MPEIUPDATE:69112b44_af64_4198_a2ad_5a8dc682cb3a</description>
+						<type>button</type>
+						<id>99999</id>
+						<label>#MPEI.Translation.UpdateAvailable.Label</label>
+						<onup>18</onup>
+						<ondown>99</ondown>
+						<onleft>99999</onleft>
+						<visible>string.equals(#mpei.69112b44_af64_4198_a2ad_5a8dc682cb3a.haveupdate,true)</visible>
+					</control>
+
+		</control>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>172</posY>
+		<width>505</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+		<visible>Control.IsVisible(8)</visible>
+	</control>
+
+	<control>
+		<type>progress</type>
+		<description>track progress</description>
+		<id>8</id>
+		<posX>460</posX>
+		<posY>172</posY>
+		<width>527</width>
+		<height>12</height>
+		<texturebg>-</texturebg>
+		<lefttexture>osd_progress_left.png</lefttexture>
+		<midtexture>osd_progress_mid.png</midtexture>
+		<righttexture>osd_progress_right.png</righttexture>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>1</id>
+		<posX>470</posX>
+		<posY>217</posY>
+		<width>505</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+		<visible>Control.IsVisible(12)</visible>
+	</control>
+
+	<control>
+		<type>progress</type>
+		<description>tot progress</description>
+		<id>12</id>
+		<posX>460</posX>
+		<posY>217</posY>
+		<width>527</width>
+		<height>12</height>
+		<texturebg>-</texturebg>
+		<lefttexture>osd_progress_left.png</lefttexture>
+		<midtexture>osd_progress_mid.png</midtexture>
+		<righttexture>osd_progress_right.png</righttexture>
+	</control>
+
+	<control Style="Title14">
+		<description>Artist header</description>
+		<type>label</type>
+		<id>15</id>
+		<posX>470</posX>
+		<posY>235</posY>
+		<label>171</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Artist name</description>
+		<type>label</type>
+		<id>6</id>
+		<posX>590</posX>
+		<posY>235</posY>
+		<font>font14bold</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<label>
+		</label>
+	</control>
+
+	<control Style="Title14">
+		<description>Album header</description>
+		<type>label</type>
+		<id>16</id>
+		<posX>470</posX>
+		<posY>265</posY>
+		<label>170</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Album name</description>
+		<type>fadelabel</type>
+		<id>7</id>
+		<posX>590</posX>
+		<posY>265</posY>
+		<font>font14bold</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<label>
+		</label>
+	</control>
+
+	<control>
+		<description>text label - STATUS</description>
+		<type>fadelabel</type>
+		<id>5</id>
+		<posX>470</posX>
+		<posY>145</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<label>
+		</label>
+	</control>
+
+	<control>
+		<description>text label - TOTAL STATUS</description>
+		<type>fadelabel</type>
+		<id>13</id>
+		<posX>470</posX>
+		<posY>190</posY>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<label>
+		</label>
+	</control>
+
+	<control>
+		<description>Album Art background</description>
+		<type>image</type>
+		<id>21</id>
+		<posX>360</posX>
+		<posY>216</posY>
+		<width>320</width>
+		<height>320</height>
+		<texture>-</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Album Art</description>
+		<type>image</type>
+		<id>20</id>
+		<posX>940</posX>
+		<posY>247</posY>
+		<width>250</width>
+		<height>250</height>
+		<texture>-</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie image background</description>
+		<type>image</type>
+		<id>23</id>
+		<posX>360</posX>
+		<posY>216</posY>
+		<width>320</width>
+		<height>450</height>
+		<texture>-</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Movie image</description>
+		<type>image</type>
+		<id>22</id>
+		<posX>940</posX>
+		<posY>247</posY>
+		<width>206</width>
+		<height>297</height>
+		<texture>-</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>spin control</description>
+		<type>spincontrol</type>
+		<id>25</id>
+		<posX>941</posX>
+		<posY>582</posY>
+		<onup>3</onup>
+		<ondown>99</ondown>
+		<onleft>25</onleft>
+		<onright>3</onright>
+		<align>left</align>
+		<textcolor>white</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>   
+	</control>
+
+	<control>
+		<description>textarea</description>
+		<type>textbox</type>
+		<id>26</id>
+		<posX>470</posX>
+		<posY>300</posY>
+		<width>400</width>
+		<onup>3</onup>
+		<ondown>99</ondown>
+		<onleft>3</onleft>
+		<onright>26</onright>
+		<height>300</height>
+		<spinPosX>470</spinPosX>
+		<spinPosY>582</spinPosY>
+		<align>left</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:69112b44_af64_4198_a2ad_5a8dc682cb3a</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.69112b44_af64_4198_a2ad_5a8dc682cb3a.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

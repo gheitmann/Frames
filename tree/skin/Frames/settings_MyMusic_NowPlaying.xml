@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1013</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>Picture settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_my music.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>4540</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    <control Style="Label">
+      <description>Dynamic content label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>150</posY>
+      <label>300175</label>
+    </control>
+    <control>
+      <description>Disable internet lookup for coverart</description>
+      <type>checkbutton</type>
+      <id>2</id>
+      <label>300176</label>
+      <posX>485</posX>
+      <posY>180</posY>
+      <width>700</width>
+      <onup>17</onup>
+    </control>
+    <control>
+      <description>Disable Interent lookups for best albums tracks</description>
+      <type>checkbutton</type>
+      <id>3</id>
+      <label>300177</label>
+      <posX>485</posX>
+      <posY>220</posY>
+      <width>700</width>
+      
+    </control>
+    <control>
+      <description>Disable interent lookups for track suggestions</description>
+      <type>checkbutton</type>
+      <id>4</id>
+      <label>300178</label>
+      <posX>485</posX>
+      <posY>260</posY>
+      <width>700</width>
+      
+    </control>
+    <control>
+      <description>Switch artists</description>
+      <type>checkbutton</type>
+      <id>5</id>
+      <label>300179</label>
+      <posX>485</posX>
+      <posY>300</posY>
+      <width>700</width>     
+    </control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>340</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <control Style="Label">
+      <description>VuMeter label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>345</posY>
+      <label>300180</label>
+    </control>
+    <control>
+      <description>VUMeter button</description>
+      <type>button</type>
+      <id>6</id>
+      <label>#vumeter</label>
+      <posX>485</posX>
+      <posY>375</posY>
+      <ondown>99</ondown>
+      <width>700</width>
+    </control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.audio.nowplaying.coverart.Label</label>
+		<visible>Control.Hasfocus(2)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.audio.nowplaying.coverart.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.audio.nowplaying.albumtracks.Label</label>
+		<visible>Control.Hasfocus(3)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.audio.nowplaying.albumtracks.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.audio.nowplaying.suggestions.Label</label>
+		<visible>Control.Hasfocus(4)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.audio.nowplaying.suggestions.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.audio.nowplaying.switch.Label</label>
+		<visible>Control.Hasfocus(5)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.audio.nowplaying.switch.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.audio.nowplaying.vumeter.Label</label>
+		<visible>Control.Hasfocus(6)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.audio.nowplaying.vumeter.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+     <import>common.overlay.xml</import>
+
+  </controls>
+</window>

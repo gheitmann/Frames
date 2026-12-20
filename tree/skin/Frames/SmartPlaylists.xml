@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>45678</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.time.xml</import>
+
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>Smart Playlist header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Smart Playlists</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>music header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_smart playlists.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Listcontol background</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>537</posX>
+      		<posY>100</posY>
+      		<width>686</width>
+      		<height>509</height>
+      		<texture>listcontrol_bg.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+      				<control>
+        				<description>Execute smart playlist</description>
+        				<type>button</type>
+        				<id>2</id>
+        				<label>Select smart playlist</label>
+        				<onup>17</onup>
+					<ondown>3</ondown>
+					<onright>50</onright>
+      				</control>	  
+      				<control>
+        				<description>Add all to playlist</description>
+        				<type>button</type>
+        				<id>3</id>
+        				<label>4557</label>
+					<onup>2</onup>
+					<ondown>4</ondown>
+					<onright>50</onright>
+      				</control>
+      				<control>
+        				<description>History</description>
+        				<type>button</type>
+        				<id>4</id>
+        				<label>History</label>
+					<onup>3</onup>
+					<ondown>5</ondown>
+					<onright>50</onright>
+      				</control>
+      				<control>
+        				<description>Jump to my music</description>
+        				<type>button</type>
+        				<id>5</id>
+        				<label>2</label>
+					<onup>4</onup>
+					<ondown>6</ondown>
+					<onright>50</onright>
+      				</control>
+      				<control>
+        				<description>Jump to playing now</description>
+        				<type>button</type>
+        				<id>6</id>
+        				<label>4540</label>
+					<onup>5</onup>
+					<ondown>99999</ondown>
+					<onright>50</onright>
+      				</control>
+					<control>
+						<description>MPEIUPDATE:b3480c46_34a1_45b9_982a_463323c8ab80</description>
+						<type>button</type>
+						<id>99999</id>
+						<label>#MPEI.Translation.UpdateAvailable.Label</label>
+						<onup>6</onup>
+						<ondown>99</ondown>
+						<onright>50</onright>
+						<visible>string.equals(#mpei.b3480c46_34a1_45b9_982a_463323c8ab80.haveupdate,true)</visible>
+					</control>
+	       		</control>
+      		</control>
+
+
+    	<control>
+      		<description>Total Playlist Duration</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>1204</posX>
+      		<posY>109</posY>
+      		<label>Playlist Duration : #runtime</label>
+		<align>right</align>
+		<font>font13</font>
+    	</control>
+
+	<control>
+      		<description>Track count</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>1204</posX>
+      		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+      		<label>Tracks : #itemcount</label>
+    	</control>
+
+	<control>
+		<description>MPEIUPDATE:b3480c46_34a1_45b9_982a_463323c8ab80</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.b3480c46_34a1_45b9_982a_463323c8ab80.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    <import>common.facade.music.xml</import>
+    <import>common.overlay.xml</import>
+
+  </controls>
+</window>

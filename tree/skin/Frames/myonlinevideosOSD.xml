@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4759</id>
+  <defaultcontrol>990</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+	<control>
+		<description>OSD background</description>
+		<type>image</type>
+		<id>992</id>
+		<posX>200</posX>
+		<posY>502</posY>
+		<width>880</width>
+		<height>146</height>
+		<texture>osd_bg.png</texture>
+	</control>
+
+	<control>
+		<description>Movie Preview</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>220</posX>
+		<posY>516</posY>
+		<width>100</width>
+		<height>80</height>
+		<texture>#Play.Current.Thumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+	</control>
+
+	<control>
+		<description>OSD logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1018</posX>
+		<posY>510</posY>
+		<width>50</width>
+		<height>40</height>
+		<texture>hover_onlinevideos.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+    	<control>
+      		<description>Site icon</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>665</posX>
+      		<posY>558</posY>
+      		<texture>#Play.Current.OnlineVideos.SiteIcon</texture>
+      		<align>right</align>
+      		<width>250</width>
+      		<height>40</height>
+      		<keepaspectratio>yes</keepaspectratio>
+    	</control>
+
+	<control Style="Title16">
+		<type>label</type>
+		<id>0</id>
+		<description>time</description>
+		<posX>890</posX>
+		<posY>532</posY>
+		<width>144</width>
+		<align>center</align>
+		<label>#time</label>
+	</control>
+
+	<control Style="Title16">
+		<description>Movie name</description>
+		<id>36</id>
+		<type>fadelabel</type>
+		<width>535</width>
+		<height>24</height>
+		<posX>335</posX>
+		<posY>514</posY>
+		<label>#Play.Current.Title</label>
+	</control>
+
+	<control>
+		<description>Plot</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<posX>350</posX>
+		<posY>245</posY>
+		<width>580</width>
+		<height>205</height>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>	<seperator>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+		<label>#Play.Current.Plot</label>
+	</control>
+
+	<control>
+		<description>Info bg</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>340</posX>
+		<posY>200</posY>
+		<width>600</width>
+		<height>300</height>
+		<texture>osd_bg_info.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Info logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>890</posX>
+		<posY>208</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>[Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]]|[!Skin.HasSetting(#skin.general.expanded)+Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Info Menu focus</description>
+		<type>button</type>
+		<id>991</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<textureFocus>osd_info_button_focus.png</textureFocus>
+		<textureNoFocus>osd_info_button_nofocus.png</textureNoFocus>
+		<label>-</label>
+		<font>-</font>
+		<onleft>991</onleft>
+		<onright>991</onright>
+		<onup>990</onup>
+		<ondown>990</ondown>
+	</control>
+
+	<control>
+		<description>Info focus</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>875</posX>
+		<posY>518</posY>
+		<width>26</width>
+		<height>26</height>
+		<texture>osd_info_button_focus.png</texture>
+		<visible>Skin.HasSetting(#skin.general.expanded)+[Control.HasFocus(990)|Control.HasFocus(991)]</visible>
+	</control>
+
+	<control>
+		<description>Trigger button</description>
+		<posY>584</posY>
+		<type>button</type>
+		<id>990</id>
+		<label>-</label>
+		<textureFocus>-</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<onup>991</onup>
+		<ondown>991</ondown>
+		<onright>221</onright>
+		<onleft>991</onleft>
+	</control>
+
+	<import>common.progressbar.onlinevideos.xml</import>
+	<import>common.osd.xml</import>
+
+  </controls>
+</window>

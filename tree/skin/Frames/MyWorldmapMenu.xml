@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>10235</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>426</posX>
+      <posY>180</posY>
+      <width>428</width>
+      <height>342</height>
+      <texture>context_background.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control Style="Title14">
+      <description>Search...</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>445</posX>
+      <posY>188</posY>
+      <label>Search...</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Search address or Location using Yahoo!</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>429</posX>
+      <posY>250</posY>
+      <width>422</width>
+      <height>38</height>
+      <label>Address or location</label>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>17</onup>
+      <ondown>3</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>   
+
+    <control>
+      <description>Search placename using Geonames.org</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>429</posX>
+      <posY>290</posY>
+      <width>422</width>
+      <height>38</height>
+      <label>Placename</label>
+      <onleft>3</onleft>
+      <onright>3</onright>
+      <onup>2</onup>
+      <ondown>5</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>   
+
+    <control>
+      <description>Last Search Result</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>429</posX>
+      <posY>330</posY>
+      <width>422</width>
+      <height>38</height>
+      <label>Last Search Result</label>
+      <onleft>5</onleft>
+      <onright>5</onright>
+      <onup>3</onup>
+      <ondown>6</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>   
+
+    <control>
+      <description>Placemarks</description>
+      <type>button</type>
+      <id>6</id>
+      <posX>429</posX>
+      <posY>370</posY>
+      <width>422</width>
+      <height>38</height>
+      <label>Placemarks</label>
+      <onleft>6</onleft>
+      <onright>6</onright>
+      <onup>5</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>   
+
+    <control>
+      <description>Choose a maptype</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>429</posX>
+      <posY>410</posY>
+      <width>422</width>
+      <height>38</height>
+      <label>Choose maptype</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>6</onup>
+      <ondown>2</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>   
+    
+  </controls>
+</window>

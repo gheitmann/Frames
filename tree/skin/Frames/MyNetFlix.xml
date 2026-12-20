@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<window>
+  <id>10099</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    
+    <import>common.time.xml</import>
+
+    	<control>
+      		<id>1</id>
+      		<description>background image</description>
+      		<type>image</type>
+    	</control>
+
+	<control Style="Header">
+		<description>netflix header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+      		<label>NetFlix</label>
+      		<align>right</align>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>netflix header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_netflix.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>40</posX>
+            	<posY>20</posY>
+            	<width>470</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<visible>[facadeview.list|facadeview.album] + Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+    	<control Style="Label">
+      		<description>Year txt</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>95</posY>
+      		<label>201</label>
+      		<align>left</align>
+      		<visible>facadeview.list + control.hasfocus(50)+string.equals(#year)+!string.equals(#year,1900)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+    	<control>
+      		<description>Year</description>
+      		<type>label</type>
+      		<id>22</id>
+      		<posX>275</posX>
+      		<posY>117</posY>
+      		<width>220</width>
+      		<visible>facadeview.list + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<label>#movieyear</label>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Runtime txt</description>
+      		<type>label</type>
+      		<id>1</id>
+      		<posX>275</posX>
+      		<posY>147</posY>
+      		<label>299</label>
+      		<visible>facadeview.list + control.hasfocus(50)+string.equals(#runtime)+!string.equals(#runtime,0)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Runtime</description>
+      		<type>label</type>
+      		<id>15</id>
+      		<posX>275</posX>
+      		<posY>169</posY>
+      		<width>220</width>
+      		<visible>facadeview.list + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      		<label>#movieruntime</label>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Rated</description>
+      		<type>label</type>
+      		<label>Rated</label>
+      		<id>17</id>
+      		<posX>275</posX>
+      		<posY>199</posY>
+      		<width>220</width>
+      		<visible>facadeview.list + control.hasfocus(50)+!string.equals(#movierated,)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Rated</description>
+      		<type>label</type>
+      		<id>16</id>
+      		<posX>275</posX>
+      		<posY>221</posY>
+      		<width>220</width>
+      		<label>#movierated</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+   	<control Style="Label">
+      		<description>Available txt</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>275</posX>
+      		<posY>251</posY>
+      		<label>Available</label>
+      		<align>left</align>
+      		<visible>facadeview.list + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Available</description>
+      		<type>fadelabel</type>
+      		<id>26</id>
+      		<posX>275</posX>
+      		<posY>273</posY>
+      		<width>220</width>
+      		<label>#availability</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>50</posX>
+      		<posY>360</posY>
+      		<width>445</width>
+      		<texture>seperator.png</texture>
+      		<visible>facadeview.list + control.hasfocus(50)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Year</description>
+      		<type>label</type>
+      		<id>22</id>
+		<posX>280</posX>
+
+		<posY>556</posY>
+      		<visible>[facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+control.hasfocus(50)</visible>
+      		<label>#movieyear - #movieruntime</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title14">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>60</posX>
+      		<posY>25</posY>
+      		<width>435</width>
+      		<label>#selecteditem</label>
+      		<align>left</align>
+      		<visible>facadeview.list + Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Title16">
+      		<description>Selected item Label</description>
+      		<type>fadelabel</type>
+      		<id>1</id>
+      		<posX>290</posX>
+      		<posY>125</posY>
+      		<width>700</width>
+      		<label>#selecteditem</label>
+      		<align>center</align>
+      		<visible>facadeview.filmstrip | facadeview.smallicons | facadeview.largeicons | facadeview.coverflow</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+
+    <!--            :: MENU ::            -->
+
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>18</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>50</buttonwidth>
+		<buttonheight>720</buttonheight>
+		<dimColor>ffffffff</dimColor>
+
+		<control>
+			<description>action menu background</description>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+      			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+			<type>group</type>
+        		<animation effect="slide" time="150" start="-300,0" reversible="false">visible</animation>
+        		<animation effect="slide" time="150" end="-300,0" reversible="false">hidden</animation>
+        		<visible>!Control.HasFocus(50)</visible>
+
+			<control Style="MenuHeader">
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<layout>StackLayout(1, Vertical, true)</layout>
+
+        			<control>
+          				<description>Netflix Top Picks</description>
+          				<type>button</type>
+          				<id>18</id>
+          				<label>NetFlix Top Picks</label>
+          				<onleft>18</onleft>
+          				<onright>50</onright>
+          				<onup>17</onup>
+          				<ondown>2</ondown>
+        			</control>
+
+        			<control>
+          				<description>View DVD Queue</description>
+          				<type>button</type>
+          				<id>2</id>
+          				<label>DVD Queue</label>
+          				<onleft>2</onleft>
+          				<onright>50</onright>
+          				<onup>18</onup>
+          				<ondown>14</ondown>
+        			</control>
+
+        			<control>
+          				<description>Sort Button</description>
+          				<type>sortbutton</type>
+          				<id>14</id>
+          				<label></label>
+          				<onright>50</onright>
+          				<onleft>14</onleft>
+          				<onup>2</onup>
+          				<ondown>3</ondown>
+			        </control>
+
+        			<control>
+          				<description>View Instant Queue</description>
+          				<type>button</type>
+          				<id>3</id>
+          				<label>Instant Queue</label>
+          				<onright>50</onright>
+          				<onleft>3</onleft>
+          				<onup>14</onup>
+          				<ondown>9</ondown>
+        			</control>
+
+        			<control>
+          				<description>Sort Button</description>
+          				<type>sortbutton</type>
+          				<id>9</id>
+          				<label></label>
+          				<onright>50</onright>
+          				<onleft>9</onleft>
+          				<onup>3</onup>
+          				<ondown>5</ondown>
+        			</control>
+
+        			<control>
+          				<description>View Movies At Home</description>
+          				<type>button</type>
+          				<id>5</id>
+          				<label>DVD's At Home</label>
+          				<onright>50</onright>
+          				<onleft>5</onleft>
+          				<onup>9</onup>
+          				<ondown>6</ondown>
+        			</control>
+
+        			<control>
+          				<description>View History</description>
+          				<type>button</type>
+          				<id>6</id>
+          				<label>Rental History</label>
+          				<onright>50</onright>
+          				<onleft>6</onleft>
+          				<onup>5</onup>
+          				<ondown>7</ondown>
+        			</control>
+
+        			<control>
+          				<description>Recommendations</description>
+          				<type>button</type>
+          				<id>7</id>
+          				<label>Recommendations</label>
+          				<onright>50</onright>
+          				<onleft>7</onleft>
+          				<onup>6</onup>
+          				<ondown>12</ondown>
+        			</control>
+
+        			<control>
+          				<description>Ratings</description>
+          				<type>button</type>
+          				<id>12</id>
+          				<label>My Ratings</label>
+          				<onright>50</onright>
+          				<onleft>12</onleft>
+          				<onup>7</onup>
+          				<ondown>4</ondown>
+        			</control>
+
+        			<control>
+          				<description>Search</description>
+          				<type>button</type>
+          				<id>4</id>
+          				<label>Search</label>
+          				<onright>50</onright>
+          				<onleft>4</onleft>
+          				<onup>12</onup>
+          				<ondown>8</ondown>
+        			</control>
+
+        			<control>
+          				<description>New Releases</description>
+          				<type>button</type>
+          				<id>8</id>
+          				<label>New Releases</label>
+          				<onright>50</onright>
+          				<onleft>8</onleft>
+          				<onup>4</onup>
+          				<ondown>10</ondown>
+        			</control>
+
+        			<control>
+          				<description>Upcoming Releases</description>
+          				<type>button</type>
+          				<id>10</id>
+          				<label>Upcoming Releases</label>
+          				<onright>50</onright>
+          				<onleft>10</onleft>
+          				<onup>8</onup>
+          				<ondown>11</ondown>
+        			</control>
+
+        			<control>
+          				<description>Switch View</description>
+          				<type>button</type>
+          				<id>11</id>
+          				<label>Switch View</label>
+          				<onright>50</onright>
+          				<onleft>11</onleft>
+          				<onup>10</onup>
+          				<ondown>18</ondown>
+        			</control>
+
+	       		</control>
+      		</control>
+    	</control>
+
+	<control>
+      		<description>No image</description>
+		<animation effect="fade" time="100">WindowOpen</animation>
+		<animation effect="fade" time="100">WindowClose</animation>
+		<id>0</id>
+		<type>image</type>
+		<posX>60</posX>
+		<posY>75</posY>
+		<width>205</width>
+		<height>280</height>
+		<visible>facadeview.list + Control.HasFocus(50)+!control.hasthumb(500)</visible>
+		<texture>video_nothumb.png</texture>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+    	<control>
+      		<description>Cover Art</description>
+      		<type>image</type>
+      		<id>63</id>
+      		<posX>60</posX>
+      		<posY>75</posY>
+        	<width>205</width>
+	    	<height>280</height>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<texture>#detailcover</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+		<visible>facadeview.list + Control.HasFocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<type>imagelist</type>
+      		<id>0</id>
+      		<posX>275</posX>
+      		<posY>75</posY>
+      		<width>220</width>
+      		<height>18</height>
+      		<textureWidth>16</textureWidth>
+      		<textureHeight>14</textureHeight>
+      	<subitems>
+        	<subitem>stargrey.png</subitem>
+        	<subitem>starblue.png</subitem>
+      	</subitems>
+      		<orientation>horizontal</orientation>
+      		<align>left</align>
+      		<imagesToDraw>5</imagesToDraw>
+      		<percentage>#starrating</percentage>
+      		<visible>facadeview.list+Control.HasFocus(50)+!string.equals(#movierated,)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <import>NetFlix.facade.xml</import>
+
+    		<control>
+      		<description>Moviecount</description>
+      		<type>label</type>
+      		<label>#movieof/#moviecount Movies</label>
+      		<id>0</id>
+		<posX>1204</posX>
+		<posY>575</posY>
+		<align>right</align>
+		<font>font13</font>
+      		<visible>facadeview.list+Control.IsVisible(50)</visible>
+    	</control>
+
+    	<control>
+      		<description>Moviecount</description>
+      		<type>label</type>
+      		<label>#movieof/#moviecount Movies</label>
+      		<id>0</id>
+		<posX>640</posX>
+		<posY>567</posY>
+      		<align>center</align>
+		<font>font13</font>
+      		<visible>[facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    	</control>
+
+    	<control Style="Label">
+      		<description>UserName</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>60</posX>
+      		<posY>450</posY>
+      		<label>User</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+    
+    	<control>
+      		<description>User Name</description>
+      		<type>label</type>
+      		<id>23</id>
+      		<posX>160</posX>
+      		<posY>450</posY>
+      		<width>330</width>
+      		<label>#username</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control Style="Label">
+      		<description>Preference</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>60</posX>
+      		<posY>475</posY>
+      		<label>Preference</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Preference</description>
+      		<type>label</type>
+      		<id>24</id>
+      		<posX>160</posX>
+      		<posY>475</posY>
+      		<width>330</width>
+      		<label>#preference</label>
+      		<visible>facadeview.list+control.hasfocus(50)</visible>
+      		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Bluray Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>40</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<texture>logos/BLURAY.png</texture>
+      		<visible>facadeview.list+control.hasfocus(50)+string.equals(#blurayvideo,True)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>DVD Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>100</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<texture>logos/dvd.png</texture>
+      		<visible>facadeview.list+control.hasfocus(50)+string.equals(#dvdvideo,True)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    	<control>
+      		<description>Instant Logo</description>
+      		<type>image</type>
+      		<id>1</id>
+		<posX>160</posX>
+		<posY>665</posY>
+		<width>65</width>
+		<height>35</height>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<texture>InstantView.png</texture>
+      		<visible>facadeview.list+control.hasfocus(50)+string.equals(#instantvideo,True)</visible>
+       		<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <import>MyNetFlixDetails.xml</import>
+
+	<control>
+		<description>action menu button closed</description>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+      		<width>30</width>
+		<texture>left_menu_close.png</texture>
+		<visible>Control.HasFocus(50)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  </controls>
+</window>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	
+	<controls>
+
+		<!-- *** GeoClock *** -->
+
+	<control Style="Label">
+		<description>Timezone</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>470</posX>
+		<posY>123</posY>
+		<width>730</width>
+      		<align>center</align>
+		<label>#WorldWeather.LocationTimezoneDescription</label>
+		<visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>GeoClock image</description>
+		<type>image</type>
+		<id>0</id>
+      		<posY>167</posY>
+      		<posX>450</posX>
+      		<width>768</width>
+      		<height>432</height>
+		<texture>#WorldWeather.ImageGeoClock</texture>
+		<visible>string.equals(#WorldWeather.View,GeoClock)</visible>
+      		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+	</controls>
+</window>

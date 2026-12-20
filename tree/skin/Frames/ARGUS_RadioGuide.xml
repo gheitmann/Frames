@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>762</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+	<include condition="#skin.guide.rows">ARGUS_RadioGuide_10rows.xml</include>
+	<include condition="#(not(#skin.guide.rows))">ARGUS_RadioGuide_8rows.xml</include>
+	<import>common.overlay.guide.xml</import>
+
+</controls>
+</window>

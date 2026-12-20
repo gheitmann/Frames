@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<defaultcontrol>91</defaultcontrol>
+<controls>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<visible allowhiddenfocus="true">Control.HasFocus(91) | Control.HasFocus(92) | Control.HasFocus(93) | Control.HasFocus(94) | Control.HasFocus(95)</visible>
+
+		<control>
+			<description>Back button</description>
+			<type>button</type>
+			<id>91</id>
+			<posX>1230</posX>
+			<posY>210</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>back_button_focus.png</textureFocus>
+			<textureNoFocus>back_button_nofocus.png</textureNoFocus>
+			<action>10</action>
+			<label>-</label>
+			<onright>91</onright>
+			<onup>91</onup>
+			<ondown>92</ondown>
+		</control>
+
+		<control>
+			<description>basichome button button</description>
+			<type>button</type>
+			<id>92</id>
+			<posX>1230</posX>
+			<posY>290</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>basichome_button_focus.png</textureFocus>
+			<textureNoFocus>basichome_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<action>115</action>
+			<onright>92</onright>
+			<onup>91</onup>
+			<ondown>93</ondown>
+		</control>
+
+		<control>
+			<description>Minimize button</description>
+			<type>button</type>
+			<id>93</id>
+			<posX>1230</posX>
+			<posY>370</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>minimize_button_focus.png</textureFocus>
+			<textureNoFocus>minimize_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<action>18</action>
+			<onright>93</onright>
+			<onup>92</onup>
+			<ondown>94</ondown>
+		</control>
+
+		<control>
+			<description>Exit button</description>
+			<type>button</type>
+			<id>94</id>
+			<posX>1230</posX>
+			<posY>450</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>exit_button_focus.png</textureFocus>
+			<textureNoFocus>exit_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<action>97</action>
+			<onright>94</onright>
+			<onup>93</onup>
+			<ondown>95</ondown>
+		</control>
+
+		<control>
+			<description>MPEIUPDATE:a49a6155_3deb_448a_b519_e701ba02b8e3</description>
+			<type>button</type>
+			<id>95</id>
+			<posX>1230</posX>
+			<posY>530</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>download_button_focus.png</textureFocus>
+			<textureNoFocus>download_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<onright>95</onright>
+			<onup>94</onup>
+			<ondown>99</ondown>
+			<visible>string.equals(#mpei.a49a6155_3deb_448a_b519_e701ba02b8e3.haveupdate,true)</visible>
+		</control>
+
+	</control>
+
+</controls>
+</window>

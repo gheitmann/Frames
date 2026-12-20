@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>29054</id>
+  <defaultcontrol>990</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+
+    <import>common.progressbar.video.xml</import>
+    <import>common.play.fullscreen.xml</import>
+
+   	<control>
+		<description>Nowplaying fullscreen background</description>
+		<type>image</type>
+		<id>117</id>
+		<posX>0</posX>
+		<posY>620</posY>
+		<width>1280</width>
+		<height>100</height>
+		<texture>rss_bg.png</texture>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+      		<colordiffuse>e0ffffff</colordiffuse>
+	</control>
+
+	<control Style="Title14">
+		<id>171</id>
+		<description>Now Playing Label</description>
+		<type>fadelabel</type>
+		<posX>40</posX>
+		<posY>630</posY>
+		<label>4540</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+	</control>
+
+	<control Style="Label">
+		<id>0</id>
+		<description>title label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>660</posY>
+		<label>369</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Video Title Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>660</posY>
+		<label>#Youtube.fm.NowPlaying.Video.Title</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+	</control>
+
+	<control Style="Label">
+		<id>0</id>
+		<description>artist label</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>685</posY>
+		<label>484</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Artist Title Value</description>
+		<type>fadelabel</type>
+		<posX>160</posX>
+		<posY>685</posY>
+		<label>#Youtube.fm.NowPlaying.Artist.Name</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowTitle, true )</visible>
+	</control>
+
+	<control Style="Title14">
+		<id>172</id>
+		<description>Playing Next Label</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>630</posY>
+		<align>right</align>
+		<label>4541</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowNextTitle, true )</visible>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Next Video Title Value</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>660</posY>
+		<align>right</align>
+		<label>#Youtube.fm.Next.Video.Title</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowNextTitle, true )</visible>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Next Artist Title Value</description>
+		<type>fadelabel</type>
+		<posX>1240</posX>
+		<posY>685</posY>
+		<align>right</align>
+		<label>#Youtube.fm.Next.Artist.Name</label>
+		<visible>string.equals(#Youtube.fm.FullScreen.ShowNextTitle, true )</visible>
+	</control>
+
+  </controls>
+</window>

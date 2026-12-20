@@ -1,0 +1,677 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<window>
+<id>82341</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+  <define>#usePlayFanart:Yes</define>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>1</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>music header</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>Pandora Music Box</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>pandora header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_pandora.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>No Fanart image</description>
+		<type>image</type>
+		<id>1</id>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<posX>470</posX>
+		<posY>144</posY>
+		<width>768</width>
+		<height>432</height>
+		<texture>hover_pandora.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<align>center</align>
+	</control>
+
+	<control>
+		<id>1</id>
+		<description>Fanart overlay</description>
+		<type>image</type>
+		<posX>468</posX>
+		<posY>104</posY>
+		<width>772</width>
+		<height>512</height>
+		<texture>lyrics_overlay.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>pandora.autofanart.xml</import>
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>20</posX>
+		<posY>20</posY>
+		<width>430</width>
+		<height>680</height>
+		<texture>info_bg.png</texture>
+		<animation effect="Fade" time="400">WindowOpen</animation>
+		<animation effect="Fade" time="300">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Current Station</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>40</posX>
+		<posY>25</posY>
+		<label>#PandoraMusicBox.CurrentStation.Name</label>
+		<align>Left</align>
+		<width>400</width>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Pandora Logo</description>
+		<type>image</type>
+		<texture>pandora_logo.png</texture>
+		<posX>108</posX>
+		<posY>628</posY>
+		<width>259</width>
+		<height>26</height>
+		<align>center</align>
+		<keepaspectratio>yes</keepaspectratio>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>Progress background</description>
+		<type>image</type>
+		<posX>94</posX>
+		<posY>674</posY>
+		<width>279</width>
+		<height>12</height>
+		<texture>osd_progress_background.png</texture>
+		<visible>player.hasmedia</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>progress bar</description>
+		<type>progress</type>
+		<posX>85</posX>
+		<posY>678</posY>
+		<width>298</width>
+		<height>4</height>
+		<texturebg>-</texturebg>
+		<visible>player.hasmedia</visible>
+		<label>#percentage</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>GROUP: Buttons</description>
+		<type>group</type>
+		<dimColor>0xffffffff</dimColor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+
+	<!-- Album Art -->
+
+	<control>
+		<description>History 4 Image</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History4.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>530</posY>
+		<width>80</width>
+		<height>80</height>
+			<align>center</align>
+		<visible>!String.Equals(#PandoraMusicBox.History4.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 4 Image - Advertisement</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History4.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>530</posY>
+		<width>80</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		<visible>String.Equals(#PandoraMusicBox.History4.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 3 Image</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History3.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>420</posY>
+		<width>80</width>
+		<height>80</height>
+			<align>center</align>
+		<visible>!String.Equals(#PandoraMusicBox.History3.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 3 Image - Advertisement</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History3.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>420</posY>
+		<width>80</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		<visible>String.Equals(#PandoraMusicBox.History3.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 2 Image</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History2.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>310</posY>
+		<width>80</width>
+		<height>80</height>
+			<align>center</align>
+		<visible>!String.Equals(#PandoraMusicBox.History2.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 2 Image - Advertisement</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History2.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>310</posY>
+		<width>80</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		<visible>String.Equals(#PandoraMusicBox.History2.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 1 Image</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History1.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>200</posY>
+		<width>80</width>
+		<height>80</height>
+			<align>center</align>
+		<visible>!String.Equals(#PandoraMusicBox.History1.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 1 Image - Advertisement</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.History1.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>200</posY>
+		<width>80</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		<visible>String.Equals(#PandoraMusicBox.History1.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>Current Song Image</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.Current.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>90</posY>
+		<width>80</width>
+		<height>80</height>
+			<align>center</align>
+		<visible>!String.Equals(#PandoraMusicBox.Current.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>Current Song Image - Advertisement</description>
+		<type>image</type>
+		<texture>#PandoraMusicBox.Current.ArtworkURL</texture>
+		<posX>45</posX>
+		<posY>90</posY>
+		<width>80</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+			<align>center</align>
+		<visible>String.Equals(#PandoraMusicBox.Current.IsAdvertisement,True)</visible>
+	</control>
+
+	<!-- Buttons -->
+	<control>
+		<description>History Song 4 Button</description>
+		<type>button</type>
+		<id>6</id>
+		<label></label>
+		<posX>35</posX>
+		<posY>520</posY>
+		<width>400</width>
+		<height>100</height>
+		<onleft>6</onleft>
+		<onright>6</onright>
+		<ondown>6</ondown>
+		<onup>5</onup>
+		<textureNoFocus>overlay_bg.png</textureNoFocus>
+		<textureFocus>overlay_bg.png</textureFocus>
+	</control>
+
+	<control>
+		<description>History Song 3 Button</description>
+		<type>button</type>
+		<id>5</id>
+		<label></label>
+		<posX>35</posX>
+		<posY>410</posY>
+		<width>400</width>
+		<height>100</height>
+		<onleft>5</onleft>
+		<onright>5</onright>
+		<ondown>6</ondown>
+		<onup>4</onup>
+		<textureNoFocus>overlay_bg.png</textureNoFocus>
+		<textureFocus>overlay_bg.png</textureFocus>
+	</control>
+
+	<control>
+		<description>History Song 2 Button</description>
+		<type>button</type>
+		<id>4</id>
+		<label></label>
+		<posX>35</posX>
+		<posY>300</posY>
+		<width>400</width>
+		<height>100</height>
+		<onleft>4</onleft>
+		<onright>4</onright>
+		<ondown>5</ondown>
+		<onup>3</onup>
+		<textureNoFocus>overlay_bg.png</textureNoFocus>
+		<textureFocus>overlay_bg.png</textureFocus>
+	</control>
+
+	<control>
+		<description>History Song 1 Button</description>
+		<type>button</type>
+		<id>3</id>
+		<label></label>
+		<posX>35</posX>
+		<posY>190</posY>
+		<width>400</width>
+		<height>100</height>
+		<onleft>3</onleft>
+		<onright>3</onright>
+		<ondown>4</ondown>
+		<onup>2</onup>
+		<textureNoFocus>overlay_bg.png</textureNoFocus>
+		<textureFocus>overlay_bg.png</textureFocus>
+	</control>
+
+	<control>
+		<description>Current Song Button</description>
+		<type>button</type>
+		<id>2</id>
+		<label></label>
+		<posX>35</posX>
+		<posY>80</posY>
+		<width>400</width>
+		<height>100</height>
+		<onleft>2</onleft>
+		<onright>2</onright>
+		<ondown>3</ondown>
+		<onup>17</onup>
+		<textureNoFocus>overlay_bg.png</textureNoFocus>
+		<textureFocus>overlay_bg.png</textureFocus>
+	</control>
+
+	<!-- Song Labels -->
+	<control>
+		<description>History 4 Title</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History4.Title</label>
+		<posX>140</posX>
+		<posY>530</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(6)</visible>
+	</control>
+	<control>
+		<description>History 4 Title Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History4.Title</label>
+		<posX>140</posX>
+		<posY>530</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(6)</visible>
+	</control>
+
+	<control>
+		<description>History 4 Artist</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History4.Artist</label>
+		<posX>140</posX>
+		<posY>560</posY>
+		<width>250</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(6)+!String.Equals(#PandoraMusicBox.History4.IsAdvertisement,True)</visible>
+	</control>
+	<control>
+		<description>History 4 Artist Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History4.Artist</label>
+		<posX>140</posX>
+		<posY>560</posY>
+		<width>250</width>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(6)+!String.Equals(#PandoraMusicBox.History4.IsAdvertisement,True)</visible>
+	</control>
+
+
+	<control>
+		<description>History 3 Title</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History3.Title</label>
+		<posX>140</posX>
+		<posY>420</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(5)</visible>
+	</control>
+	<control>
+		<description>History 3 Title Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History3.Title</label>
+		<posX>140</posX>
+		<posY>420</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(5)</visible>
+	</control>
+
+	<control>
+		<description>History 3 Artist</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History3.Artist</label>
+		<posX>140</posX>
+		<posY>450</posY>
+		<width>250</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(5)+!String.Equals(#PandoraMusicBox.History3.IsAdvertisement,True)</visible>
+	</control>
+	<control>
+		<description>History 3 Artist Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History3.Artist</label>
+		<posX>140</posX>
+		<posY>450</posY>
+		<width>250</width>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(5)+!String.Equals(#PandoraMusicBox.History3.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 2 Title</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History2.Title</label>
+		<posX>140</posX>
+		<posY>310</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(4)</visible>
+	</control>
+	<control>
+		<description>History 2 Title Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History2.Title</label>
+		<posX>140</posX>
+		<posY>310</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(4)</visible>
+	</control>
+
+	<control>
+		<description>History 2 Artist</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History2.Artist</label>
+		<posX>140</posX>
+		<posY>340</posY>
+		<width>250</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(4)+!String.Equals(#PandoraMusicBox.History2.IsAdvertisement,True)</visible>
+	</control>
+	<control>
+		<description>History 2 Artist Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History2.Artist</label>
+		<posX>140</posX>
+		<posY>340</posY>
+		<width>250</width>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(4)+!String.Equals(#PandoraMusicBox.History2.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 1 Title</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History1.Title</label>
+		<posX>140</posX>
+		<posY>200</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(3)</visible>
+	</control>
+	<control>
+		<description>History 1 Title Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History1.Title</label>
+		<posX>140</posX>
+		<posY>200</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(3)</visible>
+	</control>
+
+	<control>
+		<description>History 1 Artist</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.History1.Artist</label>
+		<posX>140</posX>
+		<posY>230</posY>
+		<width>250</width>
+		<textcolor>ffb1b1b1</textcolor>
+		<visible>!Control.HasFocus(3)+!String.Equals(#PandoraMusicBox.History1.IsAdvertisement,True)</visible>
+	</control>
+	<control>
+		<description>History 1 Artist Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.History1.Artist</label>
+		<posX>140</posX>
+		<posY>230</posY>
+		<width>250</width>
+		<textcolor>ffffffff</textcolor>
+		<visible>Control.HasFocus(3)+!String.Equals(#PandoraMusicBox.History1.IsAdvertisement,True)</visible>
+	</control>
+
+	<control Style="Title14">
+		<description>Current Title</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.Current.Title</label>
+		<posX>140</posX>
+		<posY>90</posY>
+		<width>250</width>
+		<visible>!Control.HasFocus(2)</visible>
+	</control>
+	<control>
+		<description>Current Title Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.Current.Title</label>
+		<posX>140</posX>
+		<posY>90</posY>
+		<width>250</width>
+		<font>font14bold</font>
+		<visible>Control.HasFocus(2)</visible>
+	</control>
+
+	<control Style="Label">
+		<description>Current Artist</description>
+		<type>label</type>
+		<label>#PandoraMusicBox.Current.Artist</label>
+		<posX>140</posX>
+		<posY>120</posY>
+		<width>250</width>
+		<visible>!Control.HasFocus(2)+!String.Equals(#PandoraMusicBox.Current.IsAdvertisement,True)</visible>
+	</control>
+	<control>
+		<description>Current Artist Scrolling</description>
+		<type>fadelabel</type>
+		<label>#PandoraMusicBox.Current.Artist</label>
+		<posX>140</posX>
+		<posY>120</posY>
+		<width>250</width>
+		<visible>Control.HasFocus(2)+!String.Equals(#PandoraMusicBox.Current.IsAdvertisement,True)</visible>
+	</control>
+
+	<control>
+		<description>History 4 Rating</description>
+		<type>image</type>
+		<texture>pandora_rating_#PandoraMusicBox.History4.Rating.png</texture>
+		<posX>390</posX>
+		<posY>530</posY>
+		<width>37</width>
+		<height>37</height>
+	</control>
+
+	<control>
+		<description>History 3 Rating</description>
+		<type>image</type>
+		<texture>pandora_rating_#PandoraMusicBox.History3.Rating.png</texture>
+		<posX>390</posX>
+		<posY>420</posY>
+		<width>37</width>
+		<height>37</height>
+	</control>
+
+	<control>
+		<description>History 2 Rating</description>
+		<type>image</type>
+		<texture>pandora_rating_#PandoraMusicBox.History2.Rating.png</texture>
+		<posX>390</posX>
+		<posY>310</posY>
+		<width>37</width>
+		<height>37</height>
+	</control>
+
+	<control>
+		<description>History 1 Rating</description>
+		<type>image</type>
+		<texture>pandora_rating_#PandoraMusicBox.History1.Rating.png</texture>
+		<posX>390</posX>
+		<posY>200</posY>
+		<width>37</width>
+		<height>37</height>
+	</control>
+
+	<control>
+		<description>Current Song Rating</description>
+		<type>image</type>
+		<texture>pandora_rating_#PandoraMusicBox.Current.Rating.png</texture>
+		<posX>390</posX>
+		<posY>90</posY>
+		<width>37</width>
+		<height>37</height>
+	</control>
+	</control>
+
+	<control>
+		<description>Pause Indicator</description>
+		<type>image</type>
+		<texture>pause.png</texture>
+		<posX>40</posX>
+		<posY>667</posY>
+		<width>28</width>
+		<height>28</height>
+		<visible>player.paused</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Dummy Working Label</description>
+		<type>label</type>
+		<id>13</id>
+		<label></label>
+	</control>
+
+	<control>
+		<description>Working Animation</description>
+		<type>animation</type>
+		<posX>550</posX>
+		<posY>150</posY>
+		<width>96</width>
+		<height>96</height>
+		<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+		<Duration>0:0:01.5</Duration>
+		<keepaspectratio>yes</keepaspectratio>
+		<visible>Control.IsVisible(13)</visible>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:f5dc626a_f1f2_42ff_93a6_81652bbf17ae</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.f5dc626a_f1f2_42ff_93a6_81652bbf17ae.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+  </controls>
+</window>

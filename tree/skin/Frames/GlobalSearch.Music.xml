@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>30885</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<import>common.time.xml</import>
+
+	<control>
+		<id>0</id>
+		<description>background image</description>
+		<type>image</type>
+	</control>
+
+	<control Style="Header">
+		<description>Global Search header</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>#GlobalSearch.Translation.MusicSearch.Label</label>
+		<align>right</align>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<description>music header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+		<width>100</width>
+		<height>80</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_search music.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control Style="Title16">
+		<description>Searchresults label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>567</posX>
+		<posY>104</posY>
+		<width>620</width>
+		<label>283</label>
+		<visible>Control.IsVisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>Listcontol background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>537</posX>
+		<posY>100</posY>
+		<width>686</width>
+		<height>509</height>
+		<texture>listcontrol_bg.png</texture>
+		<visible>Control.IsVisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+		<control>
+			<description>action menu background</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>350</width>
+			<texture>left_menu_bg.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>action menu button open</description>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>30</width>
+			<texture>left_menu_open.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="MenuHeader">
+			<type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+
+			<control>
+				<description>Heading text label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>47</posX>
+				<posY>40</posY>
+				<label>924</label>
+			</control>
+		
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>30</posX>
+				<posY>122</posY>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<layout>StackLayout(1, Vertical, true)</layout>
+		
+					<control>
+						<id>2</id>
+						<description>Searchphrase to use</description>
+						<type>button</type>
+						<onleft>2</onleft>
+						<onright>50</onright>
+						<onup>17</onup>
+						<ondown>7</ondown>
+						<label>#GlobalSearch.Translation.SearchPhrase.Label</label>
+					</control>
+
+					<control>
+						<id>7</id>
+						<description>Search History</description>
+						<type>button</type>
+						<onleft>7</onleft>
+						<onright>50</onright>
+						<onup>2</onup>
+						<ondown>6</ondown>
+						<label>#GlobalSearch.Translation.SearchHistory.Label</label>
+					</control>
+
+					<control>
+						<id>6</id>
+						<description>Search fields (Song, Album, Artist, etc.)</description>
+						<type>button</type>
+						<onleft>6</onleft>
+						<onright>50</onright>
+						<onup>7</onup>
+						<ondown>3</ondown>
+						<label>#GlobalSearch.Translation.SearchFields.Label</label>
+					</control>
+
+					<control>
+						<id>3</id>
+						<description>Case sensitivity</description>
+						<type>checkbutton</type>
+						<onleft>3</onleft>
+						<onright>50</onright>
+						<onup>6</onup>
+						<ondown>10</ondown>
+						<label>#GlobalSearch.Translation.CaseSensitive.Label</label>
+					</control>
+
+					<control>
+						<id>10</id>
+						<description>Searchtype (start, contain, end)</description>
+						<type>button</type>
+						<onleft>10</onleft>
+						<onright>50</onright>
+						<onup>3</onup>
+						<ondown>8</ondown>
+				 		<label>#GlobalSearch.Translation.SearchType.Label</label>
+					</control>
+
+					<control>
+						<id>8</id>
+						<description>Jump to (my) music</description>
+						<type>button</type>
+						<onleft>8</onleft>
+						<onright>50</onright>
+						<hyperlink>501</hyperlink>
+						<label>2</label>
+					</control>
+
+					<control>
+						<id>9</id>
+						<description>Jump to playing now</description>
+						<type>button</type>
+						<onleft>9</onleft>
+						<onright>50</onright>
+						<label>4540</label>
+						<visible>Player.HasAudio</visible>
+					</control>
+
+					<control>
+						<id>11</id>
+						<description>Lyrics</description>
+						<type>button</type>
+						<onleft>11</onleft>
+						<onright>50</onright>
+						<hyperlink>90478</hyperlink>
+						<label>#SkinTranslation.Translations.mylyrics.Label</label>
+						<visible>plugin.isenabled(My Lyrics)+Player.HasAudio</visible>
+					</control>
+					<control>
+						<description>MPEIUPDATE:fac44102_7190_4006_b7aa_60d0e7c17638</description>
+						<type>button</type>
+						<id>99999</id>
+						<label>#MPEI.Translation.UpdateAvailable.Label</label>
+						<onleft>99999</onleft>
+						<visible>string.equals(#mpei.fac44102_7190_4006_b7aa_60d0e7c17638.haveupdate,true)</visible>
+					</control>
+					
+	</control>
+</control>
+
+		<control>
+		<description>composite control consisting of a list control</description>
+		<type>facadeview</type>
+		<id>50</id>
+		<control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+				<IconXOff>1000</IconXOff>
+				<IconYOff>2</IconYOff>
+				<textXOff>-20</textXOff>
+				<textYOff>6</textYOff>
+				<onleft>2</onleft>
+		</control>
+	</control>
+
+	<control>
+		<description>MPEIUPDATE:fac44102_7190_4006_b7aa_60d0e7c17638</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1230</posX>
+		<posY>632</posY>
+		<width>40</width>
+		<height>40</height>
+		<texture>extension_update.png</texture>
+		<visible>string.equals(#mpei.fac44102_7190_4006_b7aa_60d0e7c17638.haveupdate,true)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<import>common.overlay.xml</import>
+
+</controls>
+</window>

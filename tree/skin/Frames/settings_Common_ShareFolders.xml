@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1000</id>
+  <defaultcontrol>43</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>no</rememberLastFocusedControl>
+  <controls>
+
+    <import>common.time.xml</import>
+
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+    	</control>
+
+    	<control Style="Header">
+      		<description>Settings Text Label</description>
+ 		<type>label</type>
+		<id>1</id>
+		<posX>1120</posX>
+		<posY>30</posY>
+		<label>5</label>
+      		<align>right</align>
+    	</control>
+
+	<control>
+		<id>1</id>
+		<description>Settings header logo</description>
+		<type>image</type>
+		<posX>1130</posX>
+		<posY>15</posY>
+      		<width>100</width>
+      		<height>80</height>
+      		<keepaspectratio>yes</keepaspectratio>
+		<texture>hover_settings.png</texture>
+	</control>
+
+   	<control>
+      		<description>Map settings image</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>450</posX>
+      		<posY>144</posY>
+      		<width>768</width>
+      		<height>432</height>
+            	<texture>hover_file explorer.png</texture>
+      		<keepaspectratio>yes</keepaspectratio>
+      		<align>center</align>
+    	</control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+       <control>
+            	<id>1</id>
+            	<description>picture overlay</description>
+            	<type>image</type>
+            	<posX>448</posX>
+            	<posY>104</posY>
+            	<width>772</width>
+            	<height>512</height>
+            	<texture>lyrics_overlay.png</texture>
+        </control>
+
+    	<control Style="Title14">
+      		<description>Options label</description>
+      		<type>label</type>
+      		<id>0</id>
+      		<posX>470</posX>
+      		<posY>109</posY>
+      		<label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+	<control>
+		<description>Current Module Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1209</posX>
+		<posY>677</posY>
+		<align>right</align>
+		<label>300071</label>
+      		<font>font12</font>
+		<textcolor>ffb1b1b1</textcolor>
+	</control>
+
+        <control>
+            	<id>0</id>
+            	<type>image</type>
+            	<posX>20</posX>
+            	<posY>20</posY>
+            	<width>400</width>
+            	<height>680</height>
+            	<texture>info_bg.png</texture>
+      		<colordiffuse>e0ffffff</colordiffuse>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+    <!--     *******************************************************************************************  -->
+    <!--     *************************     BUTTONS ADD, REMOVE ETC.     ********************************  -->
+    <!--     *******************************************************************************************  -->
+
+    <control>
+      <description>Add/Remove/Edit</description>
+      <type>group</type>
+      <posX>485</posX>
+      <posY>345</posY>
+      <layout>GridLayout(2,2,10,5)</layout>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <description>Add</description>
+        <type>button</type>
+        <id>3</id>
+        <label>300063</label>
+        <onup>43</onup>
+        <width>345</width>
+      </control>
+      <control>
+        <description>Remove</description>
+        <type>button</type>
+        <id>4</id>
+        <label>300064</label>
+        <width>345</width>
+        <ondown>40</ondown>
+      </control>
+      <control>
+        <description>Edit</description>
+        <type>button</type>
+        <id>5</id>
+        <label>2076</label>
+        <onup>43</onup>
+        <width>345</width>
+      </control>
+      <control>
+        <description>Default</description>
+        <type>button</type>
+        <id>6</id>
+        <label>886</label>
+        <ondown>40</ondown>
+        <width>345</width>
+      </control>
+    </control>
+    <!--     *******************************************************************************************  -->
+    <!--     *************************          SHARE FOLDER LIST       ********************************  -->
+    <!--     *******************************************************************************************  -->
+
+    <control Style="Label">
+      <description>Folders label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>150</posY>
+      <label>300071</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Share folders listcontrol</description>
+      <type>listcontrol</type>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      <id>43</id>
+      <posX>485</posX>
+      <posY>180</posY>
+      <width>345</width>
+      <height>160</height>
+			<IconXOff>1000</IconXOff>
+			<IconYOff>2</IconYOff>
+			<textXOff>-20</textXOff>
+			<textYOff>0</textYOff>
+    	<textureHeight>34</textureHeight>
+      <onleft>3</onleft>
+      <onright>3</onright>
+      <onup>17</onup>
+      <ondown>3</ondown>
+    </control>
+    <!--     *******************************************************************************************  -->
+    <!--     *************************      SHARE FOLDER PROPERTIES     ********************************  -->
+    <!--     *******************************************************************************************  -->
+
+    <control Style="Label">
+      <description>Folder info label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>845</posX>
+      <posY>150</posY>
+      <label>300072</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!--Labels for values-->
+    <control>
+      <description>Folder Properties Label</description>
+      <type>group</type>
+      <posX>845</posX>
+      <posY>180</posY>
+      <layout>StackLayout(35, Vertical, true)</layout>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <description>Share Name label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>245</width>
+        <label>853</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Share folder label</description>
+        <type>fadelabel</type>
+        <id>1</id>
+        <width>245</width>
+        <label>300073</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Default layout label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>245</width>
+        <label>300074</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Pincode label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>245</width>
+        <label>300075</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+			<control>
+        <description>Thumbs</description>
+        <type>label</type>
+        <id>1</id>
+        <width>245</width>
+        <label>300222</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+			<control>
+        <description>Each folder is movie</description>
+        <type>label</type>
+        <id>1</id>
+        <width>245</width>
+        <label>300223</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+    </control>
+    <!-- Values-->
+    <control>
+      <description>Folder Properties values</description>
+      <type>group</type>
+      <posX>1010</posX>
+      <posY>180</posY>
+      <layout>StackLayout(35, Vertical, true)</layout>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <description>Share Name label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#folderName</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Share folder label</description>
+        <type>fadelabel</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#folder</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Default layout label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#layout</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+        <description>Pincode label</description>
+        <type>label</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#pinCode</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+			<control>
+        <description>Thumbs</description>
+        <type>label</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#createThumb</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+			<control>
+        <description>Movie folder</description>
+        <type>label</type>
+        <id>1</id>
+        <width>345</width>
+        <label>#eachFolderIsMovie</label>
+        <font>font11</font>
+        <textcolor>ffffffff</textcolor>
+      </control>
+    </control>
+    <!--     *******************************************************************************************  -->
+    <!--     ****************************      FOLDER OPTIONS GROUP     ********************************  -->
+    <!--     *******************************************************************************************  -->
+
+    	<control>
+      		<description>Horizontal seperator</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<posX>470</posX>
+      		<posY>424</posY>
+      		<width>730</width>
+      		<texture>seperator.png</texture>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    	</control>
+
+    <control Style="Label">
+      <description>Options group label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>429</posY>
+      <width>500</width>
+      <label>496</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Remember last folder On/Off</description>
+      <type>checkbutton</type>
+      <id>40</id>
+      <label>300076</label>
+      <posX>485</posX>
+      <posY>459</posY>
+      <width>700</width>
+      <onup>5</onup>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Add  optical drives On/Off</description>
+      <type>checkbutton</type>
+      <id>41</id>
+      <label>300077</label>
+      <posX>485</posX>
+      <posY>497</posY>
+      <width>700</width>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Auto switch removables On/Off</description>
+      <type>checkbutton</type>
+      <id>42</id>
+      <label>300078</label>
+      <posX>485</posX>
+      <posY>535</posY>
+      <width>700</width>
+      <ondown>40</ondown>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+	<control Style="Title14">
+		<id>0</id>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>25</posY>
+		<width>440</width>
+		<label>922</label>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.folders.folders.Label</label>
+		<visible>Control.Hasfocus(43)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.folders.folders.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.folders.buttons.Label</label>
+		<visible>[Control.Hasfocus(3)|Control.Hasfocus(4)|Control.Hasfocus(5)|Control.Hasfocus(6)]+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.folders.buttons.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.folders.last.Label</label>
+		<visible>Control.Hasfocus(40)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.folders.last.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.folders.optical.Label</label>
+		<visible>Control.Hasfocus(41)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.folders.optical.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+	<control>
+		<id>0</id>
+		<type>textbox</type>
+		<posX>40</posX>
+		<posY>80</posY>
+		<width>370</width>
+		<height>400</height>
+		<label>#SkinTranslation.Translations.settings.common.folders.removable.Label</label>
+		<visible>Control.Hasfocus(42)+!string.contains(#SkinTranslation.Translations.#SkinTranslation.Translations.settings.common.folders.removable.Label,.Label)</visible>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+      		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+     <import>common.overlay.xml</import>
+
+  </controls>
+</window>
