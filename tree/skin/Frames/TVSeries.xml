@@ -167,5 +167,17 @@
       		<animation effect="fade" time="250">WindowClose</animation>
 	</control>
 
+    
+    <control>
+      <description>compatibility stub: loadingImage</description>
+      <type>image</type>
+      <id>526</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
     </controls>
 </window>
