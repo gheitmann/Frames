@@ -8,7 +8,7 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Frames-1.4.3.4-MP139.mpe1`, 39,644,707 bytes, 2,482 files |
+| Package | `Frames-1.4.3.5-MP139.mpe1`, 39,644,707 bytes, 2,482 files |
 | Extension GUID | `a49a6155-3deb-448a-b519-e701ba02b8e3` |
 | SHA-256 | `d400bfcdc910394c4fbe5e7783d3c2b70c91b65b32cfb974a78f14b629f9b2df` |
 | Static audit | 402 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 8 unresolved texture names are plugin/fallback assets |
@@ -45,6 +45,7 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
   longer logs a missing control id for Frames. P4 sweep after standalone
   install into both portable clients: FritzBox window 464554871 opens on x64
   and x86, 0 missing controls, 0 skin errors.
+- 1.4.3.5: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.4.3.4: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: the Layout and Switch View buttons are menubutton controls (controls 2 and 5), Refresh stays control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Frames. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - 1.4.3.3: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
   controls (9 `headerText`, 101-110 `starimage1-10`) from the plugin layout;
@@ -71,6 +72,6 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Frames-1.4.3.4-MP139.mpe1`, then select **Frames** in the skin settings.
+`Frames-1.4.3.5-MP139.mpe1`, then select **Frames** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
