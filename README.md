@@ -8,9 +8,9 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Frames-1.4.3.2-MP139.mpe1`, 39,644,403 bytes, 2,482 files |
+| Package | `Frames-1.4.3.3-MP139.mpe1`, 39,644,608 bytes, 2,482 files |
 | Extension GUID | `a49a6155-3deb-448a-b519-e701ba02b8e3` |
-| SHA-256 | `1803d7e4a25fbcc626ca063cd38c3f22966700015988b9c3475b36892b3b0c0a` |
+| SHA-256 | `e218aef2500ff883437498bed67759a31028f476c4d949e1c792e34266133bdc` |
 | Static audit | 402 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 8 unresolved texture names are plugin/fallback assets |
 | Client test | x64: `Main: Skin is Frames using theme Skin default`; Basic Home renders weather (Berlin 6 C overcast), MediaPortal header, 8-icon menu and clock/date, no missing textures; x86 loads the same skin with baseline-only log |
 
@@ -31,8 +31,8 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
   missing control ids against Frames' own older layouts: WebBrowser via the
   Avalon/Mustayaluca packages (`webbrowser.xml`), FritzBox
   (`FritzManager.xml:4711`), MPEIPlugin (`myextensions2.xml:10,11`),
-  MyEmulators (`myEmulators.xml:9,101-110`), MyFilms (`MyFilms.xml:22,2002,
-  2003,2012`), MyPrograms (`myprograms.xml:3`), ShowTimes
+  MyFilms (`MyFilms.xml:22,2002,2003,2012`), MyPrograms (`myprograms.xml:3`),
+  ShowTimes
   (`ShowTimesGUI.xml:51-53,55,56`). Those plugin packages keep their own
   layouts until the Frames layouts define the controls.
 - 1.4.3.1: `RadioTime.xml` gains the Fast Presets button (control 11,
@@ -45,6 +45,11 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
   longer logs a missing control id for Frames. P4 sweep after standalone
   install into both portable clients: FritzBox window 464554871 opens on x64
   and x86, 0 missing controls, 0 skin errors.
+- 1.4.3.3: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
+  controls (9 `headerText`, 101-110 `starimage1-10`) from the plugin layout;
+  MyEmulators no longer logs missing control ids for Frames. P4 sweep after
+  standalone install into both portable clients: MyEmulators window 50910 opens
+  on x64 and x86, 0 missing controls, 0 skin errors.
 - Standalone install removes 19 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 9 `MyTorrents-Frames-original-screens/`
@@ -65,6 +70,6 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Frames-1.4.3.2-MP139.mpe1`, then select **Frames** in the skin settings.
+`Frames-1.4.3.3-MP139.mpe1`, then select **Frames** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
