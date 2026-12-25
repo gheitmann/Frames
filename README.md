@@ -8,9 +8,9 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Frames-1.4.3.1-MP139.mpe1`, 39,644,315 bytes, 2,482 files |
+| Package | `Frames-1.4.3.2-MP139.mpe1`, 39,644,403 bytes, 2,482 files |
 | Extension GUID | `a49a6155-3deb-448a-b519-e701ba02b8e3` |
-| SHA-256 | `3ce50421a526a3b30263c64e0a9b4fa052d1b26e1d3f4dddb214a7bd8f908abb` |
+| SHA-256 | `1803d7e4a25fbcc626ca063cd38c3f22966700015988b9c3475b36892b3b0c0a` |
 | Static audit | 402 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 8 unresolved texture names are plugin/fallback assets |
 | Client test | x64: `Main: Skin is Frames using theme Skin default`; Basic Home renders weather (Berlin 6 C overcast), MediaPortal header, 8-icon menu and clock/date, no missing textures; x86 loads the same skin with baseline-only log |
 
@@ -40,6 +40,11 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
   MPEI update button, taken from the RadioTime plugin's own Frames layout;
   RadioTime no longer logs missing controls. P4 sweep x64 53/56 (same three
   pre-existing sweep failures), x86 56/56, 0 skin errors.
+- 1.4.3.2: `FritzManager.xml` carries the FritzBox Feed label control (id 4711,
+  property `headerLabel`) from the FritzBox plugin's Frames layout; FritzBox no
+  longer logs a missing control id for Frames. P4 sweep after standalone
+  install into both portable clients: FritzBox window 464554871 opens on x64
+  and x86, 0 missing controls, 0 skin errors.
 - Standalone install removes 19 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 9 `MyTorrents-Frames-original-screens/`
@@ -60,6 +65,6 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Frames-1.4.3.1-MP139.mpe1`, then select **Frames** in the skin settings.
+`Frames-1.4.3.2-MP139.mpe1`, then select **Frames** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
