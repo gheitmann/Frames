@@ -509,7 +509,7 @@
 
 	<control>
 		<description>Genre value</description>
-		<type>label</type>
+		<type>textboxscrollup</type>
 		<id>40</id>
 		<posX>275</posX>
 		<posY>117</posY>
