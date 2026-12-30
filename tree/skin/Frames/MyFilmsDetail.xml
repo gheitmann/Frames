@@ -20,7 +20,7 @@
     	</control>
 
     	<control>
-      		<id>1</id>
+      		<id>0</id>
       		<description>background image</description>
       		<type>image</type>
     	</control>
@@ -91,7 +91,7 @@
 	</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>my films header logo</description>
 		<type>image</type>
 		<posX>1130</posX>
@@ -152,7 +152,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>Config Name</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>1209</posX>
 		<posY>677</posY>
       		<width>620</width>
@@ -358,7 +358,7 @@
 
 		<control>
 			<description>action menu background</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>0</posY>
@@ -370,7 +370,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>action menu button open</description>
 			<type>image</type>
 			<posX>0</posX>
@@ -391,7 +391,7 @@
 			<control Style="MenuHeader">
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>47</posX>
 				<posY>40</posY>
 				<label>924</label>
@@ -624,7 +624,7 @@
 	<control>
 		<description>TitleValue</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>150</posY>
 		<font>font16bold</font>
@@ -637,7 +637,7 @@
 
 	<control>
 		<type>imagelist</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>470</posX>
 		<posY>187</posY>
 		<width>289</width>
@@ -659,7 +659,7 @@
 	<control>
 		<description>RatingValue</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>680</posX>
 		<posY>185</posY>
 		<label>(#myfilms.db.rating.value)</label>
@@ -684,7 +684,7 @@
 	<control>
 		<description>DurationValue</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>970</posX>
 		<posY>212</posY>
 		<label>#myfilms.db.length.value #myfilms.db.length.unit</label>
@@ -709,7 +709,7 @@
 	<control>
 		<description>Year Value</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>212</posY>
 		<label>#myfilms.db.year.value</label>
@@ -733,7 +733,7 @@
 	<control>
 		<description>Director Value</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>237</posY>
 		<label>#myfilms.db.director.value</label>
@@ -757,7 +757,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>User Display Item 1 Value</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>262</posY>
 		<label>#myfilms.user.detailsitem1.value</label>
@@ -780,7 +780,7 @@
 	<control>
 		<description>User Display Item 2 Value</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>287</posY>
 		<label>#myfilms.user.detailsitem2.value</label>
@@ -803,7 +803,7 @@
 	<control>
 		<description>User Display Item 3 Value</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>312</posY>
 		<label>#myfilms.user.detailsitem3.value</label>
@@ -827,7 +827,7 @@
 	<control>
 		<description>User Display Item 4 Value</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>337</posY>
 		<label>#myfilms.user.detailsitem4.value</label>
@@ -851,7 +851,7 @@
 	<control>
 		<description>User Display Item 5 Value</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>362</posY>
 		<label>#myfilms.user.detailsitem5.value</label>
@@ -888,7 +888,7 @@
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>470</posX>
       		<posY>465</posY>
       		<width>730</width>
@@ -928,7 +928,7 @@ Detailmenu for Description
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>470</posX>
       		<posY>262</posY>
       		<width>730</width>
@@ -941,7 +941,7 @@ Detailmenu for Description
 	<control>
 		<description>description</description>
 		<type>textboxscrollup</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>470</posX>
 		<posY>265</posY>
 		<width>730</width>
@@ -969,7 +969,7 @@ Detailmenu for Comments
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>470</posX>
       		<posY>262</posY>
       		<width>730</width>
@@ -982,7 +982,7 @@ Detailmenu for Comments
 	<control>
 		<description>comments value</description>
 		<type>textboxscrollup</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>470</posX>
 		<posY>267</posY>
 		<width>730</width>
@@ -1010,7 +1010,7 @@ Detailmenu for Actors
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>470</posX>
       		<posY>262</posY>
       		<width>730</width>
@@ -1023,7 +1023,7 @@ Detailmenu for Actors
 	<control>
 		<description>Actors Value</description>
 		<type>textboxscrollup</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>470</posX>
 		<posY>265</posY>
 		<width>730</width>
@@ -1037,7 +1037,7 @@ Detailmenu for Actors
 	<control>
 		<description>Actors Value</description>
 		<type>textboxscrollup</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>470</posX>
 		<posY>265</posY>
 		<width>730</width>
@@ -1223,7 +1223,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>237</posY>
 		<label>#myfilms.db.videoformat.value</label>
@@ -1244,7 +1244,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>262</posY>
 		<label>#myfilms.db.videobitrate.value kbit/sec.</label>
@@ -1265,7 +1265,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>287</posY>
 		<label>#myfilms.db.resolution.value</label>
@@ -1287,7 +1287,7 @@ Detailmenu for technical details
 	<control>
 		<description>Aspect ratio for AMC4</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>287</posY>
 		<label>#myfilms.db.aspectratio.value</label>
@@ -1299,7 +1299,7 @@ Detailmenu for technical details
 	<control>
 		<description>Calculated aspect ratio for AMC3</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>287</posY>
 		<label>#myfilms.db.calc.aspectratio.value</label>
@@ -1321,7 +1321,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>312</posY>
 		<label>#myfilms.db.framerate.value fps</label>
@@ -1342,7 +1342,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>312</posY>
 		<label>#myfilms.db.calc.imageformat.value</label>
@@ -1363,7 +1363,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>337</posY>
 		<label>#myfilms.db.audioformat.value</label>
@@ -1384,7 +1384,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>362</posY>
 		<label>#myfilms.db.audiobitrate.value kbit/sec.</label>
@@ -1405,7 +1405,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>387</posY>
 		<label>No. #myfilms.db.number.value</label>
@@ -1426,7 +1426,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>387</posY>
 		<label>#myfilms.db.checked.value</label>
@@ -1447,7 +1447,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>412</posY>
 		<label>#myfilms.db.date.value</label>
@@ -1468,7 +1468,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>412</posY>
 		<label>#myfilms.db.dateadded.value</label>
@@ -1489,7 +1489,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>437</posY>
 		<label>#myfilms.db.mediatype.value</label>
@@ -1510,7 +1510,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>437</posY>
 		<label>#myfilms.db.medialabel.value</label>
@@ -1531,7 +1531,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>462</posY>
 		<label>#myfilms.db.size.value MB</label>
@@ -1552,7 +1552,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1000</posX>
 		<posY>462</posY>
 		<label>#myfilms.db.disks.value</label>
@@ -1565,7 +1565,7 @@ Detailmenu for technical details
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>470</posX>
       		<posY>487</posY>
       		<width>730</width>
@@ -1587,7 +1587,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>495</posY>
 		<width>590</width>
@@ -1608,7 +1608,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>520</posY>
 		<label>#myfilms.user.source.value</label>
@@ -1629,7 +1629,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>620</posX>
 		<posY>545</posY>
 		<label>#myfilms.db.borrower.value</label>
@@ -1710,7 +1710,7 @@ Detailmenu for technical details
 	<control>
 		<description>Video/Audio Format</description>
 		<type>textbox</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>55</posX>
 		<posY>560</posY>
 		<label>#myfilms.db.mediatype.value | #myfilms.db.calc.format.value | #myfilms.db.resolution.value@#myfilms.db.framerate.value fps | #myfilms.db.size.value MB in #myfilms.db.disks.value File(s)</label>
@@ -1794,7 +1794,7 @@ Detailmenu for technical details
    	<control>
 		<description>Fanart fullscreen</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>0</posX>
 		<posY>590</posY>
 		<width>1280</width>
@@ -1822,7 +1822,7 @@ Detailmenu for technical details
 	<control>
 		<type>label</type>
 		<description>Year and Category (FullColor Fanart View)</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>30</posX>
 		<posY>665</posY>
 		<width>1220</width>
@@ -1835,7 +1835,7 @@ Detailmenu for technical details
 	<control>
 		<type>label</type>
 		<description>Runtime and rating (FullColor Fanart View)</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>30</posX>
 		<posY>690</posY>
 		<width>1220</width>
@@ -1848,7 +1848,7 @@ Detailmenu for technical details
 
 	<control>
 		<type>imagelist</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>550</posX>
 		<posY>630</posY>
 		<width>240</width>
@@ -1885,7 +1885,7 @@ Detailmenu for technical details
 
 	<control>
 		<description>action menu button closed</description>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>0</posY>

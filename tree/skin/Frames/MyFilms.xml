@@ -19,7 +19,7 @@
 	</settings>
 
     	<control>
-      		<id>1</id>
+      		<id>0</id>
       		<description>background image</description>
       		<type>image</type>
     	</control>
@@ -186,7 +186,7 @@
 	</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>my films header logo</description>
 		<type>image</type>
 		<posX>1130</posX>
@@ -397,7 +397,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>Config Name</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>1209</posX>
 		<posY>677</posY>
       		<width>620</width>
@@ -447,7 +447,7 @@
 
 		<control>
 			<description>action menu background</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>0</posY>
@@ -459,7 +459,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>action menu button open</description>
 			<type>image</type>
 			<posX>0</posX>
@@ -480,7 +480,7 @@
 			<control Style="MenuHeader">
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>47</posX>
 				<posY>40</posY>
 				<label>924</label>
@@ -651,7 +651,7 @@
 
     	<control>
       		<type>imagelist</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>275</posX>
       		<posY>75</posY>
       		<width>220</width>
@@ -689,7 +689,7 @@
     	<control>
       		<description>Horizontal seperator</description>
       		<type>image</type>
-      		<id>1</id>
+      		<id>0</id>
       		<posX>50</posX>
       		<posY>360</posY>
       		<width>445</width>
@@ -765,7 +765,7 @@
 	<control>
 		<type>label</type>
 		<description>year</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>275</posX>
 		<posY>169</posY>
 		<label>#myfilms.db.year.value</label>
@@ -792,7 +792,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>category</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>275</posX>
 		<posY>117</posY>
 		<width>220</width>
@@ -820,7 +820,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>User Item1</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>275</posX>
 		<posY>221</posY>
 		<width>220</width>
@@ -848,7 +848,7 @@
 	<control>
 		<type>fadelabel</type>
 		<description>User Item2</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>275</posX>
 		<posY>268</posY>
 		<width>220</width>
@@ -981,7 +981,7 @@
 
 	<control>
 		<description>action menu button closed</description>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>0</posY>
@@ -995,7 +995,7 @@
 	<control>
 		<description>MPEIUPDATE:ceddd4d1_4cac_4846_9af5_f4daee1bbddc</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>
