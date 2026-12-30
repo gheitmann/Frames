@@ -160,7 +160,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>action menu button open</description>
 			<type>image</type>
 			<posX>0</posX>
@@ -181,7 +181,7 @@
 			<control Style="MenuHeader">
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>47</posX>
 				<posY>40</posY>
 				<label>924</label>
@@ -469,7 +469,7 @@
 	<control>
 		<description>Horizontal seperator</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>50</posX>
 		<posY>360</posY>
 		<width>445</width>
@@ -911,7 +911,7 @@
 	<control>
 		<description>MPEIUPDATE:2286bc38_f79f_423c_8e63_fd01221bc843</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>

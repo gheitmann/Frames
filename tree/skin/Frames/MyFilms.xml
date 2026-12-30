@@ -1046,7 +1046,7 @@
     <control>
       <description>compat stub 2003</description>
       <type>image</type>
-      <id>2003</id>
+      <id>0</id>
       <posX>-10</posX>
       <posY>-10</posY>
       <width>1</width>

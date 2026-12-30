@@ -27,7 +27,7 @@
 	</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>FRITZ!Box Manager header logo</description>
 		<type>image</type>
 		<posX>1130</posX>
@@ -68,7 +68,7 @@
 
 		<control>
 			<description>action menu background</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>0</posY>
@@ -80,7 +80,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>action menu button open</description>
 			<type>image</type>
 			<posX>0</posX>
@@ -101,7 +101,7 @@
 			<control Style="MenuHeader">
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>47</posX>
 				<posY>40</posY>
 				<label>924</label>
@@ -347,7 +347,7 @@
 
 	<control>
 		<description>action menu button closed</description>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>0</posY>
@@ -361,7 +361,7 @@
 	<control>
 		<description>MPEIUPDATE:8cb6bbc2-5473-4a63-a8f9-e0bec7c8c81c</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>
@@ -380,7 +380,7 @@
      <posY>133</posY>
      <width>333</width>
      <height>64</height>
-     <font>TitanLight14</font>
+     <font>font14</font>
      <label></label>
      <visible>yes</visible>
      <align>center</align>

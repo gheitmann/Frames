@@ -1922,7 +1922,7 @@ Detailmenu for technical details
       <fadetime>1000</fadetime>
       <loop>yes</loop>
       <align>center</align>
-      <valign>center</valign>
+      <valign>middle</valign>
       <randomize>true</randomize>
       <visible>Control.isvisible(45)+Control.HasFocus(10001)</visible>
       <animation effect="fade" time="250">visiblechange</animation>
@@ -1996,7 +1996,7 @@ Detailmenu for technical details
   <control>
     <description>compatibility stub: ImgID2003</description>
     <type>image</type>
-    <id>2003</id>
+    <id>0</id>
     <posX>-10</posX>
     <posY>-10</posY>
     <width>1</width>

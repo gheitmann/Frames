@@ -169,7 +169,7 @@ multiple view modes.
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>moving pictures header logo</description>
 			<type>image</type>
 			<posX>1130</posX>
@@ -293,7 +293,7 @@ multiple view modes.
 	<control>
 		<description>MPEIUPDATE:284fc21c-86e3-4346-bf31-9e38c75e0242</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>

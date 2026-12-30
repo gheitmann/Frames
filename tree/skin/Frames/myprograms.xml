@@ -26,7 +26,7 @@
 	</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>MyPrograms header logo</description>
 		<type>image</type>
 		<posX>1130</posX>
@@ -67,7 +67,7 @@
 
 		<control>
 			<description>action menu background</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>0</posY>
@@ -79,7 +79,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<description>action menu button open</description>
 			<type>image</type>
 			<posX>0</posX>
@@ -100,7 +100,7 @@
 			<control Style="MenuHeader">
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>47</posX>
 				<posY>40</posY>
 				<label>924</label>
@@ -226,7 +226,7 @@
 
 	<control>
 		<description>action menu button closed</description>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>0</posY>
@@ -240,7 +240,7 @@
 	<control>
 		<description>MPEIUPDATE:8dc93193-b6f2-49ab-bba8-ced6baf203c2</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>

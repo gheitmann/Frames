@@ -115,7 +115,7 @@
 	</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<description>TV Series header logo</description>
 		<type>image</type>
 		<posX>1130</posX>
@@ -156,7 +156,7 @@
 	<control>
 		<description>MPEIUPDATE:5e2777c3_966c_407f_b5a9_e51205b70b3e</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1230</posX>
 		<posY>632</posY>
 		<width>40</width>
