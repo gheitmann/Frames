@@ -87,7 +87,7 @@ multiple view modes.
 		</control>
 
 		<control>
-			<id>0</id>
+			<id>50</id>
 			<description>background image</description>
 			<type>image</type>
 		</control>
