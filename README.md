@@ -16,9 +16,9 @@ animated frame overlays, HTPCInfo/weather media and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Frames-1.4.3.5-MP139.mpe1`, 39,644,707 bytes, 2,482 files |
+| Package | `Frames-1.4.5.2-MP139.mpe1`, 39,647,770 bytes, 2,484 files |
 | Extension GUID | `a49a6155-3deb-448a-b519-e701ba02b8e3` |
-| SHA-256 | `d400bfcdc910394c4fbe5e7783d3c2b70c91b65b32cfb974a78f14b629f9b2df` |
+| SHA-256 | `4e1b8ff34dd730f2e13559f4e384ca8b1c75a57913fab8918d137cac2f6e9b30` |
 | Static audit | 402 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 8 unresolved texture names are plugin/fallback assets |
 | Client test | x64: `Main: Skin is Frames using theme Skin default`; Basic Home renders weather (Berlin 6 C overcast), MediaPortal header, 8-icon menu and clock/date, no missing textures; x86 loads the same skin with baseline-only log |
 
