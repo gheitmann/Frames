@@ -1,5 +1,13 @@
 # Frames for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/frames
+- Original author(s): Lbr_Lion
+- Licence: No licence information was published in the original extension listing; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Frames** skin (1.4.2.0 by lbr_lion) to MediaPortal 1.39,
 x86 and x64. Frames is a 1280x720 skin with the Yellow and Green themes,
 animated frame overlays, HTPCInfo/weather media and plugin window skins.
